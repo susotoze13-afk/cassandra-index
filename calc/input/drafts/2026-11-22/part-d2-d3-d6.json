@@ -1,0 +1,846 @@
+{
+  "week": "2026-11-22",
+  "criteria": {
+    "D2.1": {
+      "value": 0.33,
+      "covered": true,
+      "regions": [
+        "middle-east",
+        "north-america"
+      ],
+      "sources": [
+        {
+          "url": "https://tass.com/world/2222845",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.hindustantimes.com/world-news/trump-seeks-permanent-deal-to-block-iran-s-nuclear-ambitions-says-regime-change-was-never-a-goal-101795277905457.html",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D2.2": {
+      "value": 1,
+      "covered": true,
+      "regions": [
+        "middle-east",
+        "north-america"
+      ],
+      "sources": [
+        {
+          "url": "https://tass.com/world/2222845",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.theguardian.com/us-news/2026/nov/21/vance-trump-iran-nuclear-weapon",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D2.3": {
+      "value": 0,
+      "covered": true,
+      "regions": [],
+      "sources": [
+        {
+          "url": "https://tass.com/world/2222845",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.hindustantimes.com/world-news/usiran-nuclear-talks-hit-deadlock-over-enriched-uranium-stockpile-military-escalation-feared-101795265100861.html",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ],
+      "_measuredZero": true
+    },
+    "D2.4": {
+      "value": 0,
+      "covered": true,
+      "regions": [],
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/us-news/2026/nov/21/vance-trump-iran-nuclear-weapon",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.hindustantimes.com/world-news/trump-seeks-permanent-deal-to-block-iran-s-nuclear-ambitions-says-regime-change-was-never-a-goal-101795277905457.html",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://tass.com/world/2222845",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ],
+      "_measuredZero": true
+    },
+    "D2.5": {
+      "value": 0,
+      "covered": true,
+      "regions": [],
+      "sources": [
+        {
+          "url": "https://www.hindustantimes.com/world-news/trump-seeks-permanent-deal-to-block-iran-s-nuclear-ambitions-says-regime-change-was-never-a-goal-101795277905457.html",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.al-monitor.com/originals/2026/11/araqchi-says-iran-wants-diplomacy-end-war-trump-says-terms-unacceptable",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://tass.com/world/2222845",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ],
+      "_measuredZero": true
+    },
+    "D3.1": {
+      "value": 0,
+      "covered": true,
+      "regions": [],
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/world/2026/11/21/zelensky-suggests-new-round-peace-talks-could-happen-during-g-20-summit/",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.al-monitor.com/originals/2026/11/trump-cites-good-talks-putin-ukraine-holds-back-security-guarantees",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://tass.com/world/2222979",
+          "date": "2026-11-22",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ],
+      "_measuredZero": true
+    },
+    "D3.2": {
+      "value": 0.67,
+      "covered": true,
+      "regions": [
+        "middle-east",
+        "north-america"
+      ],
+      "sources": [
+        {
+          "url": "https://tass.com/world/2222921",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.hindustantimes.com/world-news/usiran-nuclear-talks-hit-deadlock-over-enriched-uranium-stockpile-military-escalation-feared-101795265100861.html",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.al-monitor.com/originals/2026/11/araqchi-says-iran-wants-diplomacy-end-war-trump-says-terms-unacceptable",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D3.3": {
+      "events": [
+        2,
+        1,
+        1
+      ],
+      "covered": true,
+      "regions": [
+        "east-asia",
+        "middle-east",
+        "eu-north-europe",
+        "russia-belarus"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/law/2026/nov/19/myanmar-ruling-new-relevance-genocide-convention-messages-israel",
+          "date": "2026-11-19",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/nov/18/israel-construction-contracts-e1-west-bank-settlement-uk-sanctions",
+          "date": "2026-11-18",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.straitstimes.com/world/europe/russias-wildberries-ceo-steps-down-days-after-eu-sanctions-media-report",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168853",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "primary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D3.4": {
+      "value": 0.67,
+      "covered": true,
+      "regions": [
+        "east-asia",
+        "russia-belarus",
+        "ukraine-moldova",
+        "north-america",
+        "central-asia"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aa.com.tr/en/world/a-new-era-of-great-power-diplomacy-what-trump-xi-putin-summit-reveals/4132268",
+          "date": "2026-11-20",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://tass.com/world/2222979",
+          "date": "2026-11-22",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.washingtonpost.com/world/2026/11/21/zelensky-suggests-new-round-peace-talks-could-happen-during-g-20-summit/",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.al-monitor.com/originals/2026/11/trump-cites-good-talks-putin-ukraine-holds-back-security-guarantees",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D3.5": {
+      "value": 0,
+      "covered": true,
+      "regions": [],
+      "sources": [
+        {
+          "url": "http://www.africanews.com/2026/11/20/heavy-fighting-in-haiti-as-armed-forces-battle-gangs-in-capital/",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168853",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "primary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D6.1": {
+      "value": 0,
+      "covered": true,
+      "regions": [
+        "balkans",
+        "eu-north-europe"
+      ],
+      "sources": [
+        {
+          "url": "http://www.africanews.com/2026/11/20/tunisian-rights-activist-sihem-bensedrine-sentenced-to-5-years-in-prison/",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://belta.by/world/view/vo-frantsii-v-aktsijah-protesta-21-nojabrja-prinjali-uchastie-bolee-80-tys-chelovek-812022-2026/",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ],
+      "_measuredZero": true
+    },
+    "D6.2": {
+      "value": 0.67,
+      "covered": true,
+      "regions": [
+        "middle-east",
+        "ukraine-moldova",
+        "africa",
+        "south-caucasus"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/world/2026/nov/21/displaced-families-gaza-winter-misery",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "http://www.africanews.com/2026/11/20/ukraine-kyiv-metro-stations-become-overnight-shelters-amid-air-raids/",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "http://www.africanews.com/2026/11/21/around-700000-displaced-by-volatile-conflict-in-southern-ethiopia/",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://civil.ge/archives/761224",
+          "date": "2026-11-19",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://civil.ge/archives/761520",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168846",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "primary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D6.3": {
+      "value": 0,
+      "covered": true,
+      "regions": [],
+      "sources": [
+        {
+          "url": "https://www.straitstimes.com/world/europe/russias-wildberries-ceo-steps-down-days-after-eu-sanctions-media-report",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.hindustantimes.com/world-news/us-news/companies-use-trump-tariff-refunds-for-bonuses-instead-of-paying-back-consumers-report-101795310765409.html",
+          "date": "2026-11-22",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://belta.by/world/view/fitso-zajavil-ob-otkaze-slovakii-uchastvovat-v-kredite-es-dlja-ukrainy-812026-2026/",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ],
+      "_measuredZero": true
+    },
+    "D6.4": {
+      "value": 0,
+      "covered": true,
+      "regions": [],
+      "sources": [
+        {
+          "url": "http://www.africanews.com/2026/11/20/ukraine-kyiv-metro-stations-become-overnight-shelters-amid-air-raids/",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://belta.by/world/view/fitso-zajavil-ob-otkaze-slovakii-uchastvovat-v-kredite-es-dlja-ukrainy-812026-2026/",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ],
+      "_measuredZero": true
+    }
+  },
+  "sources": [
+    {
+      "id": "aa-apec-peace",
+      "title": {
+        "ru": "Новая эра дипломатии великих держав: что раскрыл саммит Трамп—Си—Путин",
+        "en": "A new era of great-power diplomacy? What Trump-Xi-Putin summit reveals"
+      },
+      "domain": "aa.com.tr",
+      "url": "https://www.aa.com.tr/en/world/a-new-era-of-great-power-diplomacy-what-trump-xi-putin-summit-reveals/4132268",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "tass-apec-un-reforms",
+      "title": {
+        "ru": "Путин, Трамп и Си заложили основу реформ ООН в Шэньчжэне",
+        "en": "Putin, Trump and Xi laid basis for UN reforms in Shenzhen — expert"
+      },
+      "domain": "tass.com",
+      "url": "https://tass.com/world/2222979",
+      "publication_date": "2026-11-22",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "guardian-myanmar-icj",
+      "title": {
+        "ru": "Решение по Мьянме придало новую актуальность конвенции о геноциде",
+        "en": "Myanmar ruling gives new relevance to genocide convention and is ‘full of messages’ for Israel"
+      },
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/law/2026/nov/19/myanmar-ruling-new-relevance-genocide-convention-messages-israel",
+      "publication_date": "2026-11-19",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "un-rohingya-refugees",
+      "title": {
+        "ru": "Президент ГА ООН обратился к беженцам-рохинджи после геноцида",
+        "en": "‘You will not be alone’: General Assembly President tells Rohingya refugees after genocide ruling"
+      },
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168853",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "tass-hormuz-reopen",
+      "title": {
+        "ru": "Открытие Ормуза не обсуждается, пока требования Ирана не выполнены",
+        "en": "Reopening Strait of Hormuz off table until Iran’s demands are met — foreign minister"
+      },
+      "domain": "tass.com",
+      "url": "https://tass.com/world/2222921",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "washingtonpost-zelensky-g20",
+      "title": {
+        "ru": "Зеленский: новый раунд мирных переговоров может пройти на G-20",
+        "en": "Zelensky suggests new round of peace talks could happen during G-20 summit"
+      },
+      "domain": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/world/2026/11/21/zelensky-suggests-new-round-peace-talks-could-happen-during-g-20-summit/",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "guardian-gaza-displaced",
+      "title": {
+        "ru": "Перемещённые семьи в Газе готовятся к новому испытанию",
+        "en": "‘We ​are tired from all this suffering’: displaced families in Gaza brace for another winter of misery"
+      },
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/world/2026/nov/21/displaced-families-gaza-winter-misery",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "africanews-ethiopia-displaced",
+      "title": {
+        "ru": "Около 700 тыс. перемещены конфликтом на юге Эфиопии",
+        "en": "Around 700,000 displaced by volatile conflict in southern Ethiopia"
+      },
+      "domain": "africanews.com",
+      "url": "http://www.africanews.com/2026/11/21/around-700000-displaced-by-volatile-conflict-in-southern-ethiopia/",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "africanews-kyiv-shelters",
+      "title": {
+        "ru": "Станции киевского метро стали ночлежками",
+        "en": "Ukraine: Kyiv metro stations become overnight shelters amid air raids"
+      },
+      "domain": "africanews.com",
+      "url": "http://www.africanews.com/2026/11/20/ukraine-kyiv-metro-stations-become-overnight-shelters-amid-air-raids/",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "tass-iran-npt",
+      "title": {
+        "ru": "Иран фактически больше не член ДНЯО после ударов по ядерным объектам",
+        "en": "Iran actually no longer NPT member after strikes on its nuclear facilities — MP"
+      },
+      "domain": "tass.com",
+      "url": "https://tass.com/world/2222845",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "hindustantimes-trump-nuclear",
+      "title": {
+        "ru": "Трамп ищет «постоянную» сделку для блокировки ядерных амбиций Ирана",
+        "en": "Trump seeks ‘permanent’ deal to block Iran’s nuclear ambitions; says regime change was never a goal"
+      },
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/world-news/trump-seeks-permanent-deal-to-block-iran-s-nuclear-ambitions-says-regime-change-was-never-a-goal-101795277905457.html",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "guardian-vance-nuclear",
+      "title": {
+        "ru": "Вэнс не поддержал заявление Трампа о том, что Иран был близок к ядерному оружию",
+        "en": "Vance stops short of endorsing Trump’s claim that Iran was close to nuclear weapon"
+      },
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/us-news/2026/nov/21/vance-trump-iran-nuclear-weapon",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "hindustantimes-iran-deadlock",
+      "title": {
+        "ru": "Ядерные переговоры США—Иран упёрлись в тупик",
+        "en": "US-Iran nuclear talks hit deadlock over enriched uranium stockpile, military escalation feared"
+      },
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/world-news/usiran-nuclear-talks-hit-deadlock-over-enriched-uranium-stockpile-military-escalation-feared-101795265100861.html",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "africanews-haiti-fight",
+      "title": {
+        "ru": "Тяжёлые бои на Гаити: военные сражаются с бандами",
+        "en": "Heavy fighting in Haiti as armed forces battle gangs in capital"
+      },
+      "domain": "africanews.com",
+      "url": "http://www.africanews.com/2026/11/20/heavy-fighting-in-haiti-as-armed-forces-battle-gangs-in-capital/",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "straitstimes-wildberries",
+      "title": {
+        "ru": "CEO Wildberries ушёл в отставку через несколько дней после санкций ЕС",
+        "en": "Russia's Wildberries CEO steps down days after EU sanctions, media report"
+      },
+      "domain": "straitstimes.com",
+      "url": "https://www.straitstimes.com/world/europe/russias-wildberries-ceo-steps-down-days-after-eu-sanctions-media-report",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "guardian-uk-israel-sanctions",
+      "title": {
+        "ru": "Израиль отложил контракты на строительство после санкций Великобритании",
+        "en": "Israel delays building contracts for West Bank settlement after UK sanctions"
+      },
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/world/2026/nov/18/israel-construction-contracts-e1-west-bank-settlement-uk-sanctions",
+      "publication_date": "2026-11-18",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "hindustantimes-tariff-refunds",
+      "title": {
+        "ru": "Компании используют возвраты по тарифам Трампа для премий",
+        "en": "Companies use Trump tariff refunds for bonuses instead of paying back consumers: Report"
+      },
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/world-news/us-news/companies-use-trump-tariff-refunds-for-bonuses-instead-of-paying-back-consumers-report-101795310765409.html",
+      "publication_date": "2026-11-22",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "al-monitor-iran-diplomacy",
+      "title": {
+        "ru": "Арачи: Иран хочет дипломатии для завершения войны",
+        "en": "Araqchi says Iran wants diplomacy to end war, Trump says terms unacceptable"
+      },
+      "domain": "al-monitor.com",
+      "url": "https://www.al-monitor.com/originals/2026/11/araqchi-says-iran-wants-diplomacy-end-war-trump-says-terms-unacceptable",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "al-monitor-trump-putin",
+      "title": {
+        "ru": "Трамп: хорошие переговоры с Путиным по Украине",
+        "en": "Trump cites good talks with Putin on Ukraine, holds back on security guarantees"
+      },
+      "domain": "al-monitor.com",
+      "url": "https://www.al-monitor.com/originals/2026/11/trump-cites-good-talks-putin-ukraine-holds-back-security-guarantees",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "civil-georgia-tbilisi-blast",
+      "title": {
+        "ru": "Смертельный взрыв в жилом доме Тбилиси",
+        "en": "Deadly Blast in Tbilisi's Residential Building Claims Six Lives"
+      },
+      "domain": "civil.ge",
+      "url": "https://civil.ge/archives/761224",
+      "publication_date": "2026-11-19",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "civil-georgia-mourning",
+      "title": {
+        "ru": "Грузия объявила 22 ноября днём траура после взрыва в Тбилиси",
+        "en": "Georgia Declares November 22 Day of Mourning After Tbilisi Blast Kills Six, Including Two Minors"
+      },
+      "domain": "civil.ge",
+      "url": "https://civil.ge/archives/761520",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "un-wfp-hunger",
+      "title": {
+        "ru": "ВПП планирует помочь 91 млн человек в 2027 году, пока голод углубляется",
+        "en": "WFP plans to assist 91 million in 2027 as hunger crisis deepens"
+      },
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168846",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "africanews-tunis-activist",
+      "title": {
+        "ru": "Тунисская правозащитница Сихем Бенседрин осуждена на 5 лет",
+        "en": "Tunisian rights activist Sihem Bensedrine sentenced to 5 years in prison"
+      },
+      "domain": "africanews.com",
+      "url": "http://www.africanews.com/2026/11/20/tunisian-rights-activist-sihem-bensedrine-sentenced-to-5-years-in-prison/",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "belta-france-protest",
+      "title": {
+        "ru": "Во Франции в акциях протеста 21 ноября приняли участие более 80 тыс. человек",
+        "en": "Во Франции в акциях протеста 21 ноября приняли участие более 80 тыс. человек"
+      },
+      "domain": "belta.by",
+      "url": "https://belta.by/world/view/vo-frantsii-v-aktsijah-protesta-21-nojabrja-prinjali-uchastie-bolee-80-tys-chelovek-812022-2026/",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "belta-slovakia-credit",
+      "title": {
+        "ru": "Фицо заявил об отказе Словакии участвовать в кредите ЕС для Украины",
+        "en": "Фицо заявил об отказе Словакии участвовать в кредите ЕС для Украины"
+      },
+      "domain": "belta.by",
+      "url": "https://belta.by/world/view/fitso-zajavil-ob-otkaze-slovakii-uchastvovat-v-kredite-es-dlja-ukrainy-812026-2026/",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    }
+  ],
+  "blindReasons": {},
+  "driverConfidence": {
+    "D1": {
+      "level": "medium",
+      "reason": "Покрыто 6 из 6; боевые действия и удары подтверждены (Д1.1, Д1.3–Д1.5), но Д1.2 и Д1.6 — замеренные нули, региональные слепые зоны сохраняются."
+    },
+    "D2": {
+      "level": "medium",
+      "reason": "Покрыто 5 из 5; выход Ирана из ДНЯО (Д2.2) подтверждён, но Д2.3–Д2.5 — замеренные нули, независимых технических сигналов мало."
+    },
+    "D3": {
+      "level": "medium",
+      "reason": "Покрыто 5 из 5; решение ИСС по Мьянме опирается на provisional primary (ООН), поэтому уверенность не выше средней."
+    },
+    "D4": {
+      "level": "high",
+      "reason": "Покрыто 6 из 6; санкции, рыночный стресс и разрывы цепочек подтверждены независимыми кластерами A/B/F."
+    },
+    "D5": {
+      "level": "medium",
+      "reason": "Покрыто 4 из 4; кибероперации подтверждены, но Д5.3 и Д5.4 — замеренные нули, есть слепые зоны по дезинформации."
+    },
+    "D6": {
+      "level": "medium",
+      "reason": "Покрыто 4 из 4; эвакуация подтверждена, но Д6.1, Д6.3, Д6.4 — замеренные нули, часть источников — provisional primary (ВПП)."
+    },
+    "D7": {
+      "level": "medium",
+      "reason": "Покрыто 4 из 4; удары вне театра и выход третьих сторон подтверждены, Д7.1 — замеренный ноль."
+    },
+    "D8": {
+      "level": "medium",
+      "reason": "Покрыто 4 из 4; все критерии — замеренные нули (деэскалации нет), часть источников — provisional primary (ООН)."
+    },
+    "D9": {
+      "level": "medium",
+      "reason": "Покрыто 8 из 8; сигналы теневых индикаторов слабые, половина критериев — замеренные нули, уверенность Д9 не выше средней (§4.3.1)."
+    }
+  },
+  "rejected": []
+}

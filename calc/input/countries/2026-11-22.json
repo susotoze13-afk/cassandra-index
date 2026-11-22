@@ -1,0 +1,344 @@
+{
+  "week": "2026-11-22",
+  "criteria": {
+    "D1.1": {
+      "countries": [
+        "IR",
+        "PS"
+      ],
+      "basis": "Перемещения войск и морские операции: танки ЦАХАЛ пересекли «жёлтую линию» в центральной Газе; Иран провёл одну из самых интенсивных операций в Ормузском проливе.",
+      "sources": [
+        "https://www.theguardian.com/world/2026/nov/18/israeli-tanks-cross-yellow-line-boundary-into-hamas-controlled-central-gaza",
+        "https://tass.com/world/2222889"
+      ]
+    },
+    "D1.3": {
+      "countries": [
+        "RU",
+        "UA"
+      ],
+      "basis": "Военная логистика как цель: российские силы ударили по энергообъекту и сухогрузу ВСУ; удары Украины по Крымскому мосту затрудняют российскую логистику.",
+      "sources": [
+        "https://tass.com/defense/2222907",
+        "https://www.japantimes.co.jp/news/2026/11/22/world/ukraine-russia-logistics-crimean-bridge-strikes/"
+      ]
+    },
+    "D1.4": {
+      "countries": [
+        "UA",
+        "BH",
+        "IR",
+        "PS"
+      ],
+      "basis": "Боевые действия: удары по Киеву с повреждением посольств Австрии и Нидерландов, взрыв во Львове; атака КСИР на базы США в Бахрейне; удар по автомобилю в Газе.",
+      "sources": [
+        "http://www.africanews.com/2026/11/20/ukraine-russian-strikes-damage-austrian-and-dutch-embassies-in-kyiv/",
+        "http://www.africanews.com/2026/11/22/ukraine-dashcam-captures-massive-explosion-on-lviv-street/",
+        "https://belta.by/world/view/ksir-atakoval-dve-amerikanskie-bazy-v-bahrejne-812025-2026/",
+        "https://www.al-monitor.com/originals/2026/11/israeli-strike-vehicle-gaza-kills-three-gaza-health-ministry-says"
+      ]
+    },
+    "D1.5": {
+      "countries": [
+        "BH",
+        "IR"
+      ],
+      "basis": "Стратегические системы: ИКГС атаковала два радара Patriot США в Бахрейне; Бахрейн сообщил об ударе по промышленному объекту; интенсивные операции Ирана в Ормузе.",
+      "sources": [
+        "https://tass.com/world/2222947",
+        "https://www.aljazeera.com/video/newsfeed/2026/11/21/bahrain-says-iranian-attack-hits-industrial-facility?traffic_source=rss",
+        "https://tass.com/world/2222889"
+      ]
+    },
+    "D1.6": {
+      "countries": [
+        "RU",
+        "UA"
+      ],
+      "basis": "Замеренный ноль: подтверждённого разведения сил нет — Россия восстановила движение по Крымскому мосту после украинских ударов.",
+      "sources": [
+        "https://tass.com/society/2222879",
+        "https://www.japantimes.co.jp/news/2026/11/22/world/ukraine-russia-logistics-crimean-bridge-strikes/"
+      ]
+    },
+    "D2.1": {
+      "countries": [
+        "IR",
+        "US"
+      ],
+      "basis": "Ядерная сигнальная риторика: иранский депутат заявил, что Иран фактически вне ДНЯО после ударов по ядерным объектам; Трамп говорит о «постоянной» сделке.",
+      "sources": [
+        "https://tass.com/world/2222845",
+        "https://www.hindustantimes.com/world-news/trump-seeks-permanent-deal-to-block-iran-s-nuclear-ambitions-says-regime-change-was-never-a-goal-101795277905457.html"
+      ]
+    },
+    "D2.2": {
+      "countries": [
+        "IR"
+      ],
+      "basis": "Изменение ядерного статуса: Иран фактически больше не член ДНЯО после ударов по ядерным объектам; Вэнс не подтвердил близость Ирана к оружию.",
+      "sources": [
+        "https://tass.com/world/2222845",
+        "https://www.theguardian.com/us-news/2026/nov/21/vance-trump-iran-nuclear-weapon"
+      ]
+    },
+    "D2.4": {
+      "countries": [
+        "IR",
+        "US"
+      ],
+      "basis": "Замеренный ноль: публичного повышения готовности ядерных сил нет — Вэнс не поддержал заявление Трампа о близости Ирана к оружию.",
+      "sources": [
+        "https://www.theguardian.com/us-news/2026/nov/21/vance-trump-iran-nuclear-weapon",
+        "https://www.hindustantimes.com/world-news/trump-seeks-permanent-deal-to-block-iran-s-nuclear-ambitions-says-regime-change-was-never-a-goal-101795277905457.html",
+        "https://tass.com/world/2222845"
+      ]
+    },
+    "D3.2": {
+      "countries": [
+        "IR",
+        "US"
+      ],
+      "basis": "Несовместимые требования: открытие Ормуза не обсуждается до выполнения требований Ирана; ядерные переговоры США—Иран в тупике; Трамп называет условия неприемлемыми.",
+      "sources": [
+        "https://tass.com/world/2222921",
+        "https://www.hindustantimes.com/world-news/usiran-nuclear-talks-hit-deadlock-over-enriched-uranium-stockpile-military-escalation-feared-101795265100861.html",
+        "https://www.al-monitor.com/originals/2026/11/araqchi-says-iran-wants-diplomacy-end-war-trump-says-terms-unacceptable"
+      ]
+    },
+    "D3.3": {
+      "countries": [
+        "MM",
+        "IL",
+        "GB",
+        "RU"
+      ],
+      "basis": "Санкционные и международно-правовые решения: ИСС признал обращение с рохинджа геноцидом; Британия ввела санкции, Израиль отложил контракты по поселениям; после санкций ЕС ушёл CEO Wildberries.",
+      "sources": [
+        "https://www.theguardian.com/law/2026/nov/19/myanmar-ruling-new-relevance-genocide-convention-messages-israel",
+        "https://www.theguardian.com/world/2026/nov/18/israel-construction-contracts-e1-west-bank-settlement-uk-sanctions",
+        "https://www.straitstimes.com/world/europe/russias-wildberries-ceo-steps-down-days-after-eu-sanctions-media-report"
+      ]
+    },
+    "D3.4": {
+      "countries": [
+        "CN",
+        "US",
+        "RU",
+        "UA"
+      ],
+      "basis": "Переговоры и посредничество: саммит Трамп—Си—Путин на APEC с рамкой реформ ООН; Зеленский допустил новый раунд на G-20; Трамп говорит о хороших переговорах с Путиным.",
+      "sources": [
+        "https://www.aa.com.tr/en/world/a-new-era-of-great-power-diplomacy-what-trump-xi-putin-summit-reveals/4132268",
+        "https://tass.com/world/2222979",
+        "https://www.washingtonpost.com/world/2026/11/21/zelensky-suggests-new-round-peace-talks-could-happen-during-g-20-summit/",
+        "https://www.al-monitor.com/originals/2026/11/trump-cites-good-talks-putin-ukraine-holds-back-security-guarantees"
+      ]
+    },
+    "D4.1": {
+      "countries": [
+        "RU",
+        "IL",
+        "CN",
+        "US",
+        "SK"
+      ],
+      "basis": "Санкции и экспортные ограничения: ЕС — Wildberries, Британия — поселения Израиля, Калифорния расследует экспорт чипов Nvidia в Китай, Словакия отказалась от кредита ЕС для Украины.",
+      "sources": [
+        "https://www.straitstimes.com/world/europe/russias-wildberries-ceo-steps-down-days-after-eu-sanctions-media-report",
+        "https://www.theguardian.com/world/2026/nov/18/israel-construction-contracts-e1-west-bank-settlement-uk-sanctions",
+        "https://www.theguardian.com/technology/2026/nov/20/california-investigates-nvidia-over-whether-chip-exports-ended-up-in-china",
+        "https://belta.by/world/view/fitso-zajavil-ob-otkaze-slovakii-uchastvovat-v-kredite-es-dlja-ukrainy-812026-2026/"
+      ]
+    },
+    "D4.2": {
+      "countries": [
+        "US",
+        "SK"
+      ],
+      "basis": "Бюджетные решения: ЕС перераспределяет расходы в пользу Украины, Трамп предупреждает о потолке госдолга США, компании направляют возвраты тарифов на премии.",
+      "sources": [
+        "https://belta.by/world/view/es-planiruet-sokratit-rashody-na-razvitie-sohraniv-finansirovanie-dlja-ukrainy-812003-2026/",
+        "https://belta.by/world/view/tramp-predupredil-ob-ugroze-bankrotstva-ssha-iz-za-potolka-gosdolga-812020-2026/",
+        "https://www.hindustantimes.com/world-news/us-news/companies-use-trump-tariff-refunds-for-bonuses-instead-of-paying-back-consumers-report-101795310765409.html"
+      ]
+    },
+    "D4.3": {
+      "countries": [
+        "US",
+        "CN"
+      ],
+      "basis": "Разрыв цепочек поставок: расследование экспорта чипов Nvidia в Китай, бухгалтерское расследование Nvidia, тезис о проигранной торговой войне США—Китай.",
+      "sources": [
+        "https://www.theguardian.com/technology/2026/nov/20/california-investigates-nvidia-over-whether-chip-exports-ended-up-in-china",
+        "https://www.straitstimes.com/world/united-states/nvidia-faces-us-accounting-probe-amid-deepening-turmoil-media",
+        "https://tass.com/world/2222951"
+      ]
+    },
+    "D4.4": {
+      "countries": [
+        "IR",
+        "BH"
+      ],
+      "basis": "Блокировка торговых путей: танкеры поражены в Ормузском проливе, Иран провёл интенсивные операции, открытие пролива увязано с требованиями Ирана.",
+      "sources": [
+        "https://www.al-monitor.com/originals/2026/11/bahrain-says-iran-struck-industrial-site-tankers-hit-hormuz",
+        "https://tass.com/world/2222889",
+        "https://tass.com/world/2222921"
+      ]
+    },
+    "D4.6": {
+      "countries": [
+        "US",
+        "CN"
+      ],
+      "basis": "Стресс рынков: Nasdaq стёр все прибыли 2026 года, Nvidia потеряла 14 % за неделю и вышла из тройки самых дорогих компаний, Anthropic провёл рекордное IPO на худшей неделе Уолл-стрит.",
+      "sources": [
+        "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
+        "https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html",
+        "https://tass.com/economy/2222895",
+        "https://www.cnbc.com/2026/11/21/anthropic-ipo-tech-selloff.html"
+      ]
+    },
+    "D5.1": {
+      "countries": [
+        "RU",
+        "IR",
+        "US"
+      ],
+      "basis": "Эскалационная риторика: тезис «США не выиграть торговую или горячую войну с Китаем», Ормуз до выполнения требований Ирана, «неприемлемые» условия США.",
+      "sources": [
+        "https://tass.com/world/2222951",
+        "https://tass.com/world/2222921",
+        "https://www.al-monitor.com/originals/2026/11/araqchi-says-iran-wants-diplomacy-end-war-trump-says-terms-unacceptable"
+      ]
+    },
+    "D5.2": {
+      "countries": [
+        "US",
+        "GB",
+        "AT",
+        "IR"
+      ],
+      "basis": "Кибероперации: взлом базы ФБР NCIC, наступательные операции Британии против России, Китая, Ирана и КНДР, утечка данных МИД Австрии, атака на Carnegie Endowment и плотину Алгонквин.",
+      "sources": [
+        "https://www.aljazeera.com/news/2026/11/21/fbi-national-crime-database-suffers-suspected-breach-reports?traffic_source=rss",
+        "https://www.aa.com.tr/en/middle-east/uk-confirms-offensive-cyber-operations-targeting-russia-china-iran-north-korea/4132616",
+        "https://belta.by/world/view/mid-avstrii-soobschil-ob-utechke-kontaktnyh-dannyh-sotrudnikov-posle-kiberataki-812012-2026/",
+        "https://www.hindustantimes.com/world-news/us-news/us-think-tank-carnegie-endowment-hit-by-cyberattack-exposing-donor-contact-information-report-101795237647065.html",
+        "https://www.hindustantimes.com/world-news/us-news/illinois-investigates-apparent-cyberattack-on-algonquin-dam-on-fox-river-101795231315136.html"
+      ]
+    },
+    "D6.2": {
+      "countries": [
+        "PS",
+        "UA",
+        "ET"
+      ],
+      "basis": "Эвакуация и убежища: перемещённые семьи в Газе готовятся к зиме, станции киевского метро стали ночлежками, около 700 тыс. перемещены конфликтом на юге Эфиопии.",
+      "sources": [
+        "https://www.theguardian.com/world/2026/nov/21/displaced-families-gaza-winter-misery",
+        "http://www.africanews.com/2026/11/20/ukraine-kyiv-metro-stations-become-overnight-shelters-amid-air-raids/",
+        "http://www.africanews.com/2026/11/21/around-700000-displaced-by-volatile-conflict-in-southern-ethiopia/",
+        "https://news.un.org/feed/view/en/story/2026/11/1168846"
+      ]
+    },
+    "D7.2": {
+      "countries": [
+        "UA",
+        "PL",
+        "RU",
+        "FI"
+      ],
+      "basis": "Атаки вне основного театра: повреждены посольства в Киеве, российские ракеты попали на территорию Польши, атака на российское судно в Балтийском море, удары по Крымскому мосту.",
+      "sources": [
+        "http://www.africanews.com/2026/11/20/ukraine-russian-strikes-damage-austrian-and-dutch-embassies-in-kyiv/",
+        "https://www.washingtonpost.com/world/2026/11/21/poland-says-russian-missiles-hit-its-territory-trump-calls-it-mistake/",
+        "https://tass.com/world/2222939",
+        "https://www.japantimes.co.jp/news/2026/11/22/world/ukraine-russia-logistics-crimean-bridge-strikes/"
+      ]
+    },
+    "D7.3": {
+      "countries": [
+        "PL",
+        "RU",
+        "FI"
+      ],
+      "basis": "Расширение театра: ракетный инцидент на территории Польши и атака на российское судно в Балтийском море.",
+      "sources": [
+        "https://www.washingtonpost.com/world/2026/11/21/poland-says-russian-missiles-hit-its-territory-trump-calls-it-mistake/",
+        "https://tass.com/world/2222939"
+      ]
+    },
+    "D7.4": {
+      "countries": [
+        "SK",
+        "US"
+      ],
+      "basis": "Выход третьих сторон: Словакия отказалась участвовать в кредите ЕС для Украины; Трамп не даёт гарантий безопасности.",
+      "sources": [
+        "https://belta.by/world/view/fitso-zajavil-ob-otkaze-slovakii-uchastvovat-v-kredite-es-dlja-ukrainy-812026-2026/",
+        "https://www.al-monitor.com/originals/2026/11/trump-cites-good-talks-putin-ukraine-holds-back-security-guarantees"
+      ]
+    },
+    "D8.4": {
+      "countries": [
+        "PL",
+        "BH"
+      ],
+      "basis": "Замеренный ноль: устойчивого снижения интенсивности нет — ракеты на территории Польши и удар КСИР по базам в Бахрейне.",
+      "sources": [
+        "https://www.washingtonpost.com/world/2026/11/21/poland-says-russian-missiles-hit-its-territory-trump-calls-it-mistake/",
+        "https://belta.by/world/view/ksir-atakoval-dve-amerikanskie-bazy-v-bahrejne-812025-2026/"
+      ]
+    },
+    "D9.2": {
+      "countries": [
+        "RU",
+        "SK"
+      ],
+      "basis": "Финансовая изоляция: CEO Wildberries ушёл после санкций ЕС; Словакия отказалась от кредита ЕС для Украины.",
+      "sources": [
+        "https://www.straitstimes.com/world/europe/russias-wildberries-ceo-steps-down-days-after-eu-sanctions-media-report",
+        "https://belta.by/world/view/fitso-zajavil-ob-otkaze-slovakii-uchastvovat-v-kredite-es-dlja-ukrainy-812026-2026/"
+      ]
+    },
+    "D9.3": {
+      "countries": [
+        "IR",
+        "BH",
+        "OM"
+      ],
+      "basis": "Транспорт и страхование: танкеры поражены в Ормузе, интенсивные операции Ирана, экологический заплыв через пролив.",
+      "sources": [
+        "https://www.al-monitor.com/originals/2026/11/bahrain-says-iran-struck-industrial-site-tankers-hit-hormuz",
+        "https://tass.com/world/2222889",
+        "https://www.al-monitor.com/originals/2026/11/uk-man-swims-strait-hormuz-highlight-environmental-damage"
+      ]
+    },
+    "D9.4": {
+      "countries": [
+        "US",
+        "CN"
+      ],
+      "basis": "Стратегическое накопление: американские нефтяники ускоряются при падении цен, полярный вихрь угрожает истощённым запасам газа, инвестиции в сети, призыв Си к энергобезопасности.",
+      "sources": [
+        "https://oilprice.com/Energy/Energy-General/US-Oil-Drillers-Pick-Up-the-Pace-Just-as-Oil-Prices-Fall.html",
+        "https://www.cnbc.com/2026/11/21/polar-vortex-europe-gas-prices.html",
+        "https://oilprice.com/Energy/Crude-Oil/AI-Boom-Forces-Massive-Investment-in-Power-Grids-Worldwide.html",
+        "https://www.scmp.com/news/china/diplomacy/article/3375055/xi-trump-and-putin-meet-landmark-trilateral-talks-apec"
+      ]
+    },
+    "D9.7": {
+      "countries": [
+        "CN",
+        "US"
+      ],
+      "basis": "Снятие «тихих» мер: призыв Си защитить энергобезопасность и дискуссия о нефтяном избытке — слабый деэскалационный сигнал.",
+      "sources": [
+        "https://www.scmp.com/news/china/diplomacy/article/3375055/xi-trump-and-putin-meet-landmark-trilateral-talks-apec",
+        "https://oilprice.com/Energy/Energy-General/Oil-Prices-Caught-Between-a-Looming-Glut-and-Middle-East-Turmoil.html"
+      ]
+    }
+  }
+}

@@ -1,0 +1,871 @@
+{
+  "week": "2026-11-22",
+  "criteria": {
+    "D4.1": {
+      "events": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "covered": true,
+      "regions": [
+        "russia-belarus",
+        "middle-east",
+        "eu-north-europe",
+        "north-america"
+      ],
+      "sources": [
+        {
+          "url": "https://www.straitstimes.com/world/europe/russias-wildberries-ceo-steps-down-days-after-eu-sanctions-media-report",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/nov/18/israel-construction-contracts-e1-west-bank-settlement-uk-sanctions",
+          "date": "2026-11-18",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.theguardian.com/technology/2026/nov/20/california-investigates-nvidia-over-whether-chip-exports-ended-up-in-china",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://belta.by/world/view/fitso-zajavil-ob-otkaze-slovakii-uchastvovat-v-kredite-es-dlja-ukrainy-812026-2026/",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D4.2": {
+      "value": 0.33,
+      "covered": true,
+      "regions": [
+        "eu-north-europe",
+        "north-america"
+      ],
+      "sources": [
+        {
+          "url": "https://belta.by/world/view/es-planiruet-sokratit-rashody-na-razvitie-sohraniv-finansirovanie-dlja-ukrainy-812003-2026/",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://belta.by/world/view/tramp-predupredil-ob-ugroze-bankrotstva-ssha-iz-za-potolka-gosdolga-812020-2026/",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.hindustantimes.com/world-news/us-news/companies-use-trump-tariff-refunds-for-bonuses-instead-of-paying-back-consumers-report-101795310765409.html",
+          "date": "2026-11-22",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D4.3": {
+      "value": 0.67,
+      "covered": true,
+      "regions": [
+        "north-america",
+        "east-asia"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/technology/2026/nov/20/california-investigates-nvidia-over-whether-chip-exports-ended-up-in-china",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.straitstimes.com/world/united-states/nvidia-faces-us-accounting-probe-amid-deepening-turmoil-media",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://tass.com/world/2222951",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D4.4": {
+      "events": [
+        2,
+        1,
+        1
+      ],
+      "covered": true,
+      "regions": [
+        "middle-east"
+      ],
+      "sources": [
+        {
+          "url": "https://www.al-monitor.com/originals/2026/11/bahrain-says-iran-struck-industrial-site-tankers-hit-hormuz",
+          "date": "2026-11-22",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://tass.com/world/2222889",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://tass.com/world/2222921",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D4.5": {
+      "value": 0,
+      "covered": true,
+      "regions": [],
+      "sources": [
+        {
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3375055/xi-trump-and-putin-meet-landmark-trilateral-talks-apec",
+          "date": "2026-11-19",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Caught-Between-a-Looming-Glut-and-Middle-East-Turmoil.html",
+          "date": "2026-11-21",
+          "cluster": "F-financial",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ],
+      "_measuredZero": true
+    },
+    "D4.6": {
+      "value": 0.67,
+      "covered": true,
+      "regions": [
+        "north-america",
+        "east-asia"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html",
+          "date": "2026-11-20",
+          "cluster": "F-financial",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://tass.com/economy/2222895",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://belta.by/world/view/tramp-predupredil-ob-ugroze-bankrotstva-ssha-iz-za-potolka-gosdolga-812020-2026/",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D7.1": {
+      "value": 0,
+      "covered": true,
+      "regions": [],
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/world/2026/11/21/poland-says-russian-missiles-hit-its-territory-trump-calls-it-mistake/",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://belta.by/world/view/fitso-zajavil-ob-otkaze-slovakii-uchastvovat-v-kredite-es-dlja-ukrainy-812026-2026/",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ],
+      "_measuredZero": true
+    },
+    "D7.2": {
+      "events": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "covered": true,
+      "regions": [
+        "ukraine-moldova",
+        "eu-north-europe",
+        "baltic",
+        "russia-belarus"
+      ],
+      "sources": [
+        {
+          "url": "http://www.africanews.com/2026/11/20/ukraine-russian-strikes-damage-austrian-and-dutch-embassies-in-kyiv/",
+          "date": "2026-11-19",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.washingtonpost.com/world/2026/11/21/poland-says-russian-missiles-hit-its-territory-trump-calls-it-mistake/",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://tass.com/world/2222939",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.japantimes.co.jp/news/2026/11/22/world/ukraine-russia-logistics-crimean-bridge-strikes/",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D7.3": {
+      "value": 1,
+      "covered": true,
+      "regions": [
+        "baltic",
+        "eu-north-europe"
+      ],
+      "sources": [
+        {
+          "url": "https://tass.com/world/2222939",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.washingtonpost.com/world/2026/11/21/poland-says-russian-missiles-hit-its-territory-trump-calls-it-mistake/",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D7.4": {
+      "value": 0.33,
+      "covered": true,
+      "regions": [
+        "eu-north-europe",
+        "north-america"
+      ],
+      "sources": [
+        {
+          "url": "https://belta.by/world/view/fitso-zajavil-ob-otkaze-slovakii-uchastvovat-v-kredite-es-dlja-ukrainy-812026-2026/",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.al-monitor.com/originals/2026/11/trump-cites-good-talks-putin-ukraine-holds-back-security-guarantees",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D8.1": {
+      "value": 0,
+      "covered": true,
+      "regions": [],
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/world/2026/nov/21/displaced-families-gaza-winter-misery",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168823",
+          "date": "2026-11-17",
+          "cluster": "A-mainstream",
+          "type": "primary",
+          "state_affiliated": false
+        }
+      ],
+      "_measuredZero": true
+    },
+    "D8.2": {
+      "value": 0,
+      "covered": true,
+      "regions": [],
+      "sources": [
+        {
+          "url": "https://www.aa.com.tr/en/world/a-new-era-of-great-power-diplomacy-what-trump-xi-putin-summit-reveals/4132268",
+          "date": "2026-11-20",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168853",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "primary",
+          "state_affiliated": false
+        }
+      ],
+      "_measuredZero": true
+    },
+    "D8.3": {
+      "value": 0,
+      "covered": true,
+      "regions": [],
+      "sources": [
+        {
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168853",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "primary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168846",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "primary",
+          "state_affiliated": false
+        }
+      ],
+      "_measuredZero": true
+    },
+    "D8.4": {
+      "value": 0,
+      "covered": true,
+      "regions": [],
+      "sources": [
+        {
+          "url": "https://www.washingtonpost.com/world/2026/11/21/poland-says-russian-missiles-hit-its-territory-trump-calls-it-mistake/",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://belta.by/world/view/ksir-atakoval-dve-amerikanskie-bazy-v-bahrejne-812025-2026/",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ],
+      "_measuredZero": true
+    }
+  },
+  "sources": [
+    {
+      "id": "aa-apec-peace",
+      "title": {
+        "ru": "Новая эра дипломатии великих держав: что раскрыл саммит Трамп—Си—Путин",
+        "en": "A new era of great-power diplomacy? What Trump-Xi-Putin summit reveals"
+      },
+      "domain": "aa.com.tr",
+      "url": "https://www.aa.com.tr/en/world/a-new-era-of-great-power-diplomacy-what-trump-xi-putin-summit-reveals/4132268",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "scmp-apec-energy",
+      "title": {
+        "ru": "Си призвал Трампа и Путина избежать конфликта и защитить энергобезопасность",
+        "en": "Xi calls on Trump and Putin to avoid conflict, protect energy security in 3-way talks"
+      },
+      "domain": "scmp.com",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3375055/xi-trump-and-putin-meet-landmark-trilateral-talks-apec",
+      "publication_date": "2026-11-19",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "un-rohingya-refugees",
+      "title": {
+        "ru": "Президент ГА ООН обратился к беженцам-рохинджи после геноцида",
+        "en": "‘You will not be alone’: General Assembly President tells Rohingya refugees after genocide ruling"
+      },
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168853",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "guardian-nasdaq-erase",
+      "title": {
+        "ru": "Nasdaq стёр все прибыли 2026 года на фоне распродажи ИИ-акций",
+        "en": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day of trading"
+      },
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "tass-nvidia-drop",
+      "title": {
+        "ru": "Nvidia вышла из тройки самых дорогих компаний мира",
+        "en": "Nvidia drops out of world’s top three most valuable companies"
+      },
+      "domain": "tass.com",
+      "url": "https://tass.com/economy/2222895",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "guardian-nvidia-probe",
+      "title": {
+        "ru": "Калифорния расследует Nvidia: чипы могли попасть в Китай",
+        "en": "California investigates Nvidia over whether chip exports ended up in China"
+      },
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/technology/2026/nov/20/california-investigates-nvidia-over-whether-chip-exports-ended-up-in-china",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "straitstimes-nvidia-accounting",
+      "title": {
+        "ru": "Nvidia столкнулась с расследованием бухгалтерии в США",
+        "en": "Nvidia faces US accounting probe amid deepening turmoil: Media"
+      },
+      "domain": "straitstimes.com",
+      "url": "https://www.straitstimes.com/world/united-states/nvidia-faces-us-accounting-probe-amid-deepening-turmoil-media",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "africanews-embassies-kyiv",
+      "title": {
+        "ru": "Российские удары повредили посольства Австрии и Нидерландов в Киеве",
+        "en": "Ukraine: Russian strikes damage Austrian and Dutch embassies in Kyiv"
+      },
+      "domain": "africanews.com",
+      "url": "http://www.africanews.com/2026/11/20/ukraine-russian-strikes-damage-austrian-and-dutch-embassies-in-kyiv/",
+      "publication_date": "2026-11-19",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "japantimes-crimea-logistics",
+      "title": {
+        "ru": "Украина затрудняет российскую логистику ударами по Крымскому мосту",
+        "en": "Ukraine strains Russian logistics with Crimean bridge strikes"
+      },
+      "domain": "japantimes.co.jp",
+      "url": "https://www.japantimes.co.jp/news/2026/11/22/world/ukraine-russia-logistics-crimean-bridge-strikes/",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "al-monitor-hormuz-tanker",
+      "title": {
+        "ru": "Танкеры поражены в Ормузском проливе",
+        "en": "Bahrain says Iran struck industrial site as tankers hit in Hormuz"
+      },
+      "domain": "al-monitor.com",
+      "url": "https://www.al-monitor.com/originals/2026/11/bahrain-says-iran-struck-industrial-site-tankers-hit-hormuz",
+      "publication_date": "2026-11-22",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "tass-hormuz-operations",
+      "title": {
+        "ru": "Иран провёл одну из самых интенсивных операций в Ормузском проливе",
+        "en": "Iran conducts one of its most intense operations in Strait of Hormuz — IRIB"
+      },
+      "domain": "tass.com",
+      "url": "https://tass.com/world/2222889",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "tass-hormuz-reopen",
+      "title": {
+        "ru": "Открытие Ормуза не обсуждается, пока требования Ирана не выполнены",
+        "en": "Reopening Strait of Hormuz off table until Iran’s demands are met — foreign minister"
+      },
+      "domain": "tass.com",
+      "url": "https://tass.com/world/2222921",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "washingtonpost-poland-missiles",
+      "title": {
+        "ru": "Польша: российские ракеты попали на её территорию, Трамп назвал это ошибкой",
+        "en": "Poland says Russian missiles hit its territory; Trump calls it a mistake"
+      },
+      "domain": "washingtonpost.com",
+      "url": "https://www.washingtonpost.com/world/2026/11/21/poland-says-russian-missiles-hit-its-territory-trump-calls-it-mistake/",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "guardian-gaza-displaced",
+      "title": {
+        "ru": "Перемещённые семьи в Газе готовятся к новому испытанию",
+        "en": "‘We ​are tired from all this suffering’: displaced families in Gaza brace for another winter of misery"
+      },
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/world/2026/nov/21/displaced-families-gaza-winter-misery",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "un-haiti-abuses",
+      "title": {
+        "ru": "ООН предупреждает: жестокие насилия продолжаются, антибандитские операции должны защищать гражданских",
+        "en": "Haiti: ‘Atrocious abuses’ continue as UN warns anti-gang operations must priortise civilian protection"
+      },
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168823",
+      "publication_date": "2026-11-17",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "oilprice-oil-glut",
+      "title": {
+        "ru": "Цены на нефть между грядущим избытком и потрясениями на Ближнем Востоке",
+        "en": "Oil Prices Caught Between a Looming Glut and Middle East Turmoil"
+      },
+      "domain": "oilprice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Caught-Between-a-Looming-Glut-and-Middle-East-Turmoil.html",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "F-financial",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "straitstimes-wildberries",
+      "title": {
+        "ru": "CEO Wildberries ушёл в отставку через несколько дней после санкций ЕС",
+        "en": "Russia's Wildberries CEO steps down days after EU sanctions, media report"
+      },
+      "domain": "straitstimes.com",
+      "url": "https://www.straitstimes.com/world/europe/russias-wildberries-ceo-steps-down-days-after-eu-sanctions-media-report",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "guardian-uk-israel-sanctions",
+      "title": {
+        "ru": "Израиль отложил контракты на строительство после санкций Великобритании",
+        "en": "Israel delays building contracts for West Bank settlement after UK sanctions"
+      },
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/world/2026/nov/18/israel-construction-contracts-e1-west-bank-settlement-uk-sanctions",
+      "publication_date": "2026-11-18",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "hindustantimes-tariff-refunds",
+      "title": {
+        "ru": "Компании используют возвраты по тарифам Трампа для премий",
+        "en": "Companies use Trump tariff refunds for bonuses instead of paying back consumers: Report"
+      },
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/world-news/us-news/companies-use-trump-tariff-refunds-for-bonuses-instead-of-paying-back-consumers-report-101795310765409.html",
+      "publication_date": "2026-11-22",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "al-monitor-trump-putin",
+      "title": {
+        "ru": "Трамп: хорошие переговоры с Путиным по Украине",
+        "en": "Trump cites good talks with Putin on Ukraine, holds back on security guarantees"
+      },
+      "domain": "al-monitor.com",
+      "url": "https://www.al-monitor.com/originals/2026/11/trump-cites-good-talks-putin-ukraine-holds-back-security-guarantees",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "tass-trade-war",
+      "title": {
+        "ru": "США поняли, что не могут выиграть торговую или горячую войну с Китаем",
+        "en": "US learned it cannot win trade or hot war with China — expert"
+      },
+      "domain": "tass.com",
+      "url": "https://tass.com/world/2222951",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "un-wfp-hunger",
+      "title": {
+        "ru": "ВПП планирует помочь 91 млн человек в 2027 году, пока голод углубляется",
+        "en": "WFP plans to assist 91 million in 2027 as hunger crisis deepens"
+      },
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168846",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "belta-bahrain-strike",
+      "title": {
+        "ru": "КСИР атаковал две американские базы в Бахрейне",
+        "en": "КСИР атаковал две американские базы в Бахрейне"
+      },
+      "domain": "belta.by",
+      "url": "https://belta.by/world/view/ksir-atakoval-dve-amerikanskie-bazy-v-bahrejne-812025-2026/",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "belta-slovakia-credit",
+      "title": {
+        "ru": "Фицо заявил об отказе Словакии участвовать в кредите ЕС для Украины",
+        "en": "Фицо заявил об отказе Словакии участвовать в кредите ЕС для Украины"
+      },
+      "domain": "belta.by",
+      "url": "https://belta.by/world/view/fitso-zajavil-ob-otkaze-slovakii-uchastvovat-v-kredite-es-dlja-ukrainy-812026-2026/",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "belta-eu-budget",
+      "title": {
+        "ru": "ЕС планирует сократить расходы на развитие, сохранив финансирование для Украины",
+        "en": "ЕС планирует сократить расходы на развитие, сохранив финансирование для Украины"
+      },
+      "domain": "belta.by",
+      "url": "https://belta.by/world/view/es-planiruet-sokratit-rashody-na-razvitie-sohraniv-finansirovanie-dlja-ukrainy-812003-2026/",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "belta-debt-ceiling",
+      "title": {
+        "ru": "Трамп предупредил об угрозе банкротства США из-за потолка госдолга",
+        "en": "Трамп предупредил об угрозе банкротства США из-за потолка госдолга"
+      },
+      "domain": "belta.by",
+      "url": "https://belta.by/world/view/tramp-predupredil-ob-ugroze-bankrotstva-ssha-iz-za-potolka-gosdolga-812020-2026/",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "tass-baltic-ship",
+      "title": {
+        "ru": "Финские военные видят вероятную причастность Украины к атаке на российское судно в Балтийском море",
+        "en": "Finnish military sees likely Ukrainian involvement in attack on Russian ship in Baltic Sea"
+      },
+      "domain": "tass.com",
+      "url": "https://tass.com/world/2222939",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "cnbc-nvidia-plunge",
+      "title": {
+        "ru": "Nvidia: акции рухнули на 14 % за неделю",
+        "en": "Nvidia stock plunges 14%, wraps up longest weekly losing streak since 2008 financial crisis"
+      },
+      "domain": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "F-financial",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    }
+  ],
+  "blindReasons": {},
+  "driverConfidence": {
+    "D1": {
+      "level": "medium",
+      "reason": "Покрыто 6 из 6; боевые действия и удары подтверждены (Д1.1, Д1.3–Д1.5), но Д1.2 и Д1.6 — замеренные нули, региональные слепые зоны сохраняются."
+    },
+    "D2": {
+      "level": "medium",
+      "reason": "Покрыто 5 из 5; выход Ирана из ДНЯО (Д2.2) подтверждён, но Д2.3–Д2.5 — замеренные нули, независимых технических сигналов мало."
+    },
+    "D3": {
+      "level": "medium",
+      "reason": "Покрыто 5 из 5; решение ИСС по Мьянме опирается на provisional primary (ООН), поэтому уверенность не выше средней."
+    },
+    "D4": {
+      "level": "high",
+      "reason": "Покрыто 6 из 6; санкции, рыночный стресс и разрывы цепочек подтверждены независимыми кластерами A/B/F."
+    },
+    "D5": {
+      "level": "medium",
+      "reason": "Покрыто 4 из 4; кибероперации подтверждены, но Д5.3 и Д5.4 — замеренные нули, есть слепые зоны по дезинформации."
+    },
+    "D6": {
+      "level": "medium",
+      "reason": "Покрыто 4 из 4; эвакуация подтверждена, но Д6.1, Д6.3, Д6.4 — замеренные нули, часть источников — provisional primary (ВПП)."
+    },
+    "D7": {
+      "level": "medium",
+      "reason": "Покрыто 4 из 4; удары вне театра и выход третьих сторон подтверждены, Д7.1 — замеренный ноль."
+    },
+    "D8": {
+      "level": "medium",
+      "reason": "Покрыто 4 из 4; все критерии — замеренные нули (деэскалации нет), часть источников — provisional primary (ООН)."
+    },
+    "D9": {
+      "level": "medium",
+      "reason": "Покрыто 8 из 8; сигналы теневых индикаторов слабые, половина критериев — замеренные нули, уверенность Д9 не выше средней (§4.3.1)."
+    }
+  },
+  "rejected": []
+}

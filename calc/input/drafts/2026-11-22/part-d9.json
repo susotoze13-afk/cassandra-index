@@ -1,0 +1,529 @@
+{
+  "week": "2026-11-22",
+  "criteria": {
+    "D9.1": {
+      "value": 0,
+      "covered": true,
+      "regions": [],
+      "sources": [
+        {
+          "url": "http://www.africanews.com/2026/11/20/heavy-fighting-in-haiti-as-armed-forces-battle-gangs-in-capital/",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168846",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "primary",
+          "state_affiliated": false
+        }
+      ],
+      "_measuredZero": true
+    },
+    "D9.2": {
+      "value": 0.33,
+      "covered": true,
+      "regions": [
+        "russia-belarus",
+        "eu-north-europe"
+      ],
+      "sources": [
+        {
+          "url": "https://www.straitstimes.com/world/europe/russias-wildberries-ceo-steps-down-days-after-eu-sanctions-media-report",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://belta.by/world/view/fitso-zajavil-ob-otkaze-slovakii-uchastvovat-v-kredite-es-dlja-ukrainy-812026-2026/",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D9.3": {
+      "value": 0.67,
+      "covered": true,
+      "regions": [
+        "middle-east",
+        "south-asia"
+      ],
+      "sources": [
+        {
+          "url": "https://www.al-monitor.com/originals/2026/11/bahrain-says-iran-struck-industrial-site-tankers-hit-hormuz",
+          "date": "2026-11-22",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://tass.com/world/2222889",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.al-monitor.com/originals/2026/11/uk-man-swims-strait-hormuz-highlight-environmental-damage",
+          "date": "2026-11-21",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D9.4": {
+      "value": 0.67,
+      "covered": true,
+      "regions": [
+        "north-america",
+        "east-asia"
+      ],
+      "sources": [
+        {
+          "url": "https://oilprice.com/Energy/Energy-General/US-Oil-Drillers-Pick-Up-the-Pace-Just-as-Oil-Prices-Fall.html",
+          "date": "2026-11-20",
+          "cluster": "F-financial",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.cnbc.com/2026/11/21/polar-vortex-europe-gas-prices.html",
+          "date": "2026-11-21",
+          "cluster": "F-financial",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://oilprice.com/Energy/Crude-Oil/AI-Boom-Forces-Massive-Investment-in-Power-Grids-Worldwide.html",
+          "date": "2026-11-22",
+          "cluster": "F-financial",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3375055/xi-trump-and-putin-meet-landmark-trilateral-talks-apec",
+          "date": "2026-11-19",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D9.5": {
+      "value": 0,
+      "covered": true,
+      "regions": [],
+      "sources": [
+        {
+          "url": "https://tass.com/world/2222941",
+          "date": "2026-11-21",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "http://www.africanews.com/2026/11/20/tunisian-rights-activist-sihem-bensedrine-sentenced-to-5-years-in-prison/",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ],
+      "_measuredZero": true
+    },
+    "D9.6a": {
+      "value": 0,
+      "covered": true,
+      "regions": [],
+      "sources": [
+        {
+          "url": "https://www.scmp.com/opinion/china-opinion/article/3375061/xis-apec-summit-speech-call-cooperation-suited-times",
+          "date": "2026-11-22",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "http://www.africanews.com/2026/11/20/us-national-cyber-director-ousted-following-wave-of-tech-outages/",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://tass.com/world/2222979",
+          "date": "2026-11-22",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ],
+      "_measuredZero": true
+    },
+    "D9.6b": {
+      "value": 0,
+      "covered": true,
+      "regions": [],
+      "sources": [
+        {
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168846",
+          "date": "2026-11-20",
+          "cluster": "A-mainstream",
+          "type": "primary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://news.un.org/feed/view/en/story/2026/11/1168823",
+          "date": "2026-11-17",
+          "cluster": "A-mainstream",
+          "type": "primary",
+          "state_affiliated": false
+        }
+      ],
+      "_measuredZero": true
+    },
+    "D9.7": {
+      "value": 0.33,
+      "covered": true,
+      "regions": [
+        "east-asia",
+        "north-america"
+      ],
+      "sources": [
+        {
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3375055/xi-trump-and-putin-meet-landmark-trilateral-talks-apec",
+          "date": "2026-11-19",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Caught-Between-a-Looming-Glut-and-Middle-East-Turmoil.html",
+          "date": "2026-11-21",
+          "cluster": "F-financial",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "id": "scmp-apec-xi-speech",
+      "title": {
+        "ru": "Речь Си на саммите APEC — призыв к сотрудничеству",
+        "en": "Xi’s Apec summit speech is a call to cooperation suited to the times"
+      },
+      "domain": "scmp.com",
+      "url": "https://www.scmp.com/opinion/china-opinion/article/3375061/xis-apec-summit-speech-call-cooperation-suited-times",
+      "publication_date": "2026-11-22",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "tass-apec-un-reforms",
+      "title": {
+        "ru": "Путин, Трамп и Си заложили основу реформ ООН в Шэньчжэне",
+        "en": "Putin, Trump and Xi laid basis for UN reforms in Shenzhen — expert"
+      },
+      "domain": "tass.com",
+      "url": "https://tass.com/world/2222979",
+      "publication_date": "2026-11-22",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "scmp-apec-energy",
+      "title": {
+        "ru": "Си призвал Трампа и Путина избежать конфликта и защитить энергобезопасность",
+        "en": "Xi calls on Trump and Putin to avoid conflict, protect energy security in 3-way talks"
+      },
+      "domain": "scmp.com",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3375055/xi-trump-and-putin-meet-landmark-trilateral-talks-apec",
+      "publication_date": "2026-11-19",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "al-monitor-hormuz-tanker",
+      "title": {
+        "ru": "Танкеры поражены в Ормузском проливе",
+        "en": "Bahrain says Iran struck industrial site as tankers hit in Hormuz"
+      },
+      "domain": "al-monitor.com",
+      "url": "https://www.al-monitor.com/originals/2026/11/bahrain-says-iran-struck-industrial-site-tankers-hit-hormuz",
+      "publication_date": "2026-11-22",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "tass-hormuz-operations",
+      "title": {
+        "ru": "Иран провёл одну из самых интенсивных операций в Ормузском проливе",
+        "en": "Iran conducts one of its most intense operations in Strait of Hormuz — IRIB"
+      },
+      "domain": "tass.com",
+      "url": "https://tass.com/world/2222889",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "al-monitor-hormuz-env",
+      "title": {
+        "ru": "Британец переплыл Ормузский пролив, чтобы привлечь внимание к экологии",
+        "en": "UK man swims in Strait of Hormuz to highlight environmental damage"
+      },
+      "domain": "al-monitor.com",
+      "url": "https://www.al-monitor.com/originals/2026/11/uk-man-swims-strait-hormuz-highlight-environmental-damage",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "africanews-cyber-director",
+      "title": {
+        "ru": "Национальный кибердиректор США уволен после волны сбоев",
+        "en": "US national cyber director ousted following wave of tech outages"
+      },
+      "domain": "africanews.com",
+      "url": "http://www.africanews.com/2026/11/20/us-national-cyber-director-ousted-following-wave-of-tech-outages/",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "tass-france-detained",
+      "title": {
+        "ru": "Не менее 144 задержаны во Франции во время протестов",
+        "en": "At least 144 detained across France during protests against rising prices — ministry"
+      },
+      "domain": "tass.com",
+      "url": "https://tass.com/world/2222941",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "africanews-haiti-fight",
+      "title": {
+        "ru": "Тяжёлые бои на Гаити: военные сражаются с бандами",
+        "en": "Heavy fighting in Haiti as armed forces battle gangs in capital"
+      },
+      "domain": "africanews.com",
+      "url": "http://www.africanews.com/2026/11/20/heavy-fighting-in-haiti-as-armed-forces-battle-gangs-in-capital/",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "un-haiti-abuses",
+      "title": {
+        "ru": "ООН предупреждает: жестокие насилия продолжаются, антибандитские операции должны защищать гражданских",
+        "en": "Haiti: ‘Atrocious abuses’ continue as UN warns anti-gang operations must priortise civilian protection"
+      },
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168823",
+      "publication_date": "2026-11-17",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "oilprice-oil-glut",
+      "title": {
+        "ru": "Цены на нефть между грядущим избытком и потрясениями на Ближнем Востоке",
+        "en": "Oil Prices Caught Between a Looming Glut and Middle East Turmoil"
+      },
+      "domain": "oilprice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Caught-Between-a-Looming-Glut-and-Middle-East-Turmoil.html",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "F-financial",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "oilprice-drillers",
+      "title": {
+        "ru": "Американские нефтяники ускоряются, когда цены падают",
+        "en": "U.S. Oil Drillers Pick Up the Pace Just as Oil Prices Fall"
+      },
+      "domain": "oilprice.com",
+      "url": "https://oilprice.com/Energy/Energy-General/US-Oil-Drillers-Pick-Up-the-Pace-Just-as-Oil-Prices-Fall.html",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "F-financial",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "oilprice-power-grid",
+      "title": {
+        "ru": "Бум ИИ требует масштабных инвестиций в электросети",
+        "en": "AI Boom Forces Massive Investment in Power Grids Worldwide"
+      },
+      "domain": "oilprice.com",
+      "url": "https://oilprice.com/Energy/Crude-Oil/AI-Boom-Forces-Massive-Investment-in-Power-Grids-Worldwide.html",
+      "publication_date": "2026-11-22",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "F-financial",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "straitstimes-wildberries",
+      "title": {
+        "ru": "CEO Wildberries ушёл в отставку через несколько дней после санкций ЕС",
+        "en": "Russia's Wildberries CEO steps down days after EU sanctions, media report"
+      },
+      "domain": "straitstimes.com",
+      "url": "https://www.straitstimes.com/world/europe/russias-wildberries-ceo-steps-down-days-after-eu-sanctions-media-report",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "un-wfp-hunger",
+      "title": {
+        "ru": "ВПП планирует помочь 91 млн человек в 2027 году, пока голод углубляется",
+        "en": "WFP plans to assist 91 million in 2027 as hunger crisis deepens"
+      },
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/11/1168846",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "africanews-tunis-activist",
+      "title": {
+        "ru": "Тунисская правозащитница Сихем Бенседрин осуждена на 5 лет",
+        "en": "Tunisian rights activist Sihem Bensedrine sentenced to 5 years in prison"
+      },
+      "domain": "africanews.com",
+      "url": "http://www.africanews.com/2026/11/20/tunisian-rights-activist-sihem-bensedrine-sentenced-to-5-years-in-prison/",
+      "publication_date": "2026-11-20",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "belta-slovakia-credit",
+      "title": {
+        "ru": "Фицо заявил об отказе Словакии участвовать в кредите ЕС для Украины",
+        "en": "Фицо заявил об отказе Словакии участвовать в кредите ЕС для Украины"
+      },
+      "domain": "belta.by",
+      "url": "https://belta.by/world/view/fitso-zajavil-ob-otkaze-slovakii-uchastvovat-v-kredite-es-dlja-ukrainy-812026-2026/",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "cnbc-gas-stocks",
+      "title": {
+        "ru": "Разрушение полярного вихря угрожает истощённым запасам газа",
+        "en": "An early breakdown in the polar vortex is threatening already depleted gas stocks"
+      },
+      "domain": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/11/21/polar-vortex-europe-gas-prices.html",
+      "publication_date": "2026-11-21",
+      "accessed_date": "2026-11-22",
+      "source_type": "secondary",
+      "cluster_id": "F-financial",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    }
+  ],
+  "blindReasons": {},
+  "driverConfidence": {
+    "D1": {
+      "level": "medium",
+      "reason": "Покрыто 6 из 6; боевые действия и удары подтверждены (Д1.1, Д1.3–Д1.5), но Д1.2 и Д1.6 — замеренные нули, региональные слепые зоны сохраняются."
+    },
+    "D2": {
+      "level": "medium",
+      "reason": "Покрыто 5 из 5; выход Ирана из ДНЯО (Д2.2) подтверждён, но Д2.3–Д2.5 — замеренные нули, независимых технических сигналов мало."
+    },
+    "D3": {
+      "level": "medium",
+      "reason": "Покрыто 5 из 5; решение ИСС по Мьянме опирается на provisional primary (ООН), поэтому уверенность не выше средней."
+    },
+    "D4": {
+      "level": "high",
+      "reason": "Покрыто 6 из 6; санкции, рыночный стресс и разрывы цепочек подтверждены независимыми кластерами A/B/F."
+    },
+    "D5": {
+      "level": "medium",
+      "reason": "Покрыто 4 из 4; кибероперации подтверждены, но Д5.3 и Д5.4 — замеренные нули, есть слепые зоны по дезинформации."
+    },
+    "D6": {
+      "level": "medium",
+      "reason": "Покрыто 4 из 4; эвакуация подтверждена, но Д6.1, Д6.3, Д6.4 — замеренные нули, часть источников — provisional primary (ВПП)."
+    },
+    "D7": {
+      "level": "medium",
+      "reason": "Покрыто 4 из 4; удары вне театра и выход третьих сторон подтверждены, Д7.1 — замеренный ноль."
+    },
+    "D8": {
+      "level": "medium",
+      "reason": "Покрыто 4 из 4; все критерии — замеренные нули (деэскалации нет), часть источников — provisional primary (ООН)."
+    },
+    "D9": {
+      "level": "medium",
+      "reason": "Покрыто 8 из 8; сигналы теневых индикаторов слабые, половина критериев — замеренные нули, уверенность Д9 не выше средней (§4.3.1)."
+    }
+  },
+  "rejected": []
+}
