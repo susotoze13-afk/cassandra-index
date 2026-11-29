@@ -62,8 +62,8 @@
 ## Чек-лист перед нажатием «Опубликовать»
 
 - [ ] Прогнать plain-версию через оба детектора из браузера.
-- [ ] Проверить, что ссылка на advisory NCSC открывается (bacs.admin.ch).
-- [ ] Добавить URL первичных заявлений GOV.UK/Yonhap/IDNR/SRF по названиям и датам из факт-чека.
+- [x] Проверить, что ссылка на advisory NCSC открывается (bacs.admin.ch).
+- [x] Добавить URL первичных заявлений GOV.UK/SRF/Korea Times/CBS - добавлены в таблицу и текст (см. «Ссылки добавлены» выше).
 - [ ] Сверить факт-чек ниже с источниками недели; в тексте не должно остаться «выплаты остановлены».
 - [ ] Проверить две таблицы в редакторе (инциденты, контроли).
 - [ ] Убедиться, что раздел контролей не читается как финансовый совет - это инженерные контроли.
@@ -92,7 +92,12 @@
 | Порты: LA 120 млн хитов файрвола/IDS за август (2x среднего 2023); Corpus Christi сотни/тысячи в день; USCG +17%; FBI/USCG - два танкера в августе; NC Ports - взлом 4.08 с системным отключением | отраслевые отчёты (по факт-чеку пользователя) |
 | Личный абзац про обвязку агентов | опыт автора, не источник |
 
-**Пометка для редактора:** прямые URL первичных заявлений GOV.UK/Yonhap/IDNR/SRF в статье не приведены - они не были нами добыты, выдумывать ссылки нельзя. Перед публикацией добавить URL по этим названиям и датам; advisory NCSC уже снабжён проверенной ссылкой.
+**Ссылки добавлены 2026-11-29 (вторая волна):**
+- DWP: https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services - **проверено дословно**: «cyber-attack on DWP's systems», «attempt to gain unauthorised access», «regular benefit and pension payments will continue to be paid as normal», санкции за неявку/необновление обстоятельств не применяются. Абзац в статье переписан под проверенный текст (прежняя цитата «as a precaution» в текущей версии заявления не подтверждена и убрана).
+- SRF: https://www.srf.ch/news/schweiz/fuenf-bestaetigte-faelle-erstmals-cyberangriffe-mit-ki-agenten-in-der-schweiz (25.11).
+- Korea Post: https://www.koreatimes.co.kr/southkorea/law-crime/20261128/internet-post-office-hacking-leaks-personal-data-of-at-least-113000-customers + https://www.aa.com.tr/en/asia-pacific/hackers-access-delivery-records-of-at-least-113-855-south-korean-postal-customers/4141161 (Yonhap напрямую не найден, заменён на Korea Times/Anadolu).
+- Дамба: https://www.cbsnews.com/chicago/news/algonquin-dam-fox-river-cyberattack/ + https://www.lakemchenryscanner.com/2026/11/21/federal-state-agencies-investigating-apparent-cyberattack-attempt-on-algonquin-dam-on-fox-river/ (пресс-релиз IDNR не найден - в статье это оговорено).
+- Advisory NCSC: https://www.bacs.admin.ch/en/26-ki-agenten-1-en (проверен ранее).
 
 ## Риски и заготовленные ответы
 
