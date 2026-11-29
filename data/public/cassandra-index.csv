@@ -163,7 +163,7 @@ cassandra-index-public,2,2026-11-29,2026-11-29,2026-11-29,4.0,2.0,published,eu-n
 cassandra-index-public,2,2026-11-29,2026-11-29,2026-11-29,4.0,2.0,published,south-caucasus,63.6,-2.7,very,1,full,46,46,false
 cassandra-index-public,2,2026-11-29,2026-11-29,2026-11-29,4.0,2.0,published,central-asia,65.1,-0.5,very,1,full,46,46,false
 cassandra-index-public,2,2026-11-29,2026-11-29,2026-11-29,4.0,2.0,published,east-asia,64.6,-2.1,very,1,full,46,46,false
-cassandra-index-public,2,2026-11-29,2026-11-29,2026-11-29,4.0,2.0,published,middle-east,65.2,-3.5,very,1,full,46,46,false
-cassandra-index-public,2,2026-11-29,2026-11-29,2026-11-29,4.0,2.0,published,north-america,65.2,-0.6,very,1,full,46,46,false
+cassandra-index-public,2,2026-11-29,2026-11-29,2026-11-29,4.0,2.0,published,middle-east,65,-3.7,very,1,full,46,46,false
+cassandra-index-public,2,2026-11-29,2026-11-29,2026-11-29,4.0,2.0,published,north-america,65,-0.8,very,1,full,46,46,false
 cassandra-index-public,2,2026-11-29,2026-11-29,2026-11-29,4.0,2.0,published,south-asia,64.4,-1.5,very,1,full,46,46,false
 cassandra-index-public,2,2026-11-29,2026-11-29,2026-11-29,4.0,2.0,published,africa,64.7,-1.6,very,1,full,46,46,false

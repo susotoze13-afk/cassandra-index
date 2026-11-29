@@ -9331,21 +9331,21 @@
           "index": 64.6,
           "delta": -2.1,
           "background": false,
-          "signals": 8
+          "signals": 9
         },
         {
           "id": "middle-east",
-          "index": 65.2,
-          "delta": -3.5,
+          "index": 65,
+          "delta": -3.7,
           "background": false,
-          "signals": 11
+          "signals": 12
         },
         {
           "id": "north-america",
-          "index": 65.2,
-          "delta": -0.6,
+          "index": 65,
+          "delta": -0.8,
           "background": false,
-          "signals": 7
+          "signals": 8
         },
         {
           "id": "south-asia",
@@ -9951,7 +9951,7 @@
         "method": "criterion-zeroed"
       },
       "sources": {
-        "count": 158,
+        "count": 159,
         "clusters": 3,
         "state_affiliated": 19
       },

@@ -348,6 +348,21 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "origin": "collected-in-week"
   },
   {
+    "id": "bairdmaritime-canadian-sub",
+    "title": {
+      "ru": "Канадская подлодка Corner Brook вернулась домой после шестимесячного развёртывания в Индо-Тихоокеанском регионе и Арктике",
+      "en": "Canadian submarine Corner Brook returns home following six-month Indo-Pacific and Arctic deployment"
+    },
+    "domain": "bairdmaritime.com",
+    "url": "https://www.bairdmaritime.com/security/naval/naval-submersibles/canadian-submarine-corner-brook-returns-home-following-six-month-indo-pacific-and-arctic-deployment",
+    "publication_date": "2026-11-26",
+    "accessed_date": "2026-11-29",
+    "source_type": "secondary",
+    "cluster_id": "A-mainstream",
+    "state_affiliated": false,
+    "origin": "collected-in-week"
+  },
+  {
     "id": "iz-zakharova",
     "title": {
       "ru": "Захарова призвала ЕС назвать стоимость каждого пакета санкций для европейцев",

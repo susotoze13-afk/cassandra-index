@@ -56,21 +56,21 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "delta": -2.1,
     "status": "very",
     "background": false,
-    "signals": 8
+    "signals": 9
   },
   "middle-east": {
-    "index": 65.2,
-    "delta": -3.5,
+    "index": 65,
+    "delta": -3.7,
     "status": "very",
     "background": false,
-    "signals": 11
+    "signals": 12
   },
   "north-america": {
-    "index": 65.2,
-    "delta": -0.6,
+    "index": 65,
+    "delta": -0.8,
     "status": "very",
     "background": false,
-    "signals": 7
+    "signals": 8
   },
   "south-asia": {
     "index": 64.4,

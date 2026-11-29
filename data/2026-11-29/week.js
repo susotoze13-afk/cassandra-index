@@ -28,9 +28,9 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   "uncovered": []
 };
   s.recalc = {
-  "at": "2026-11-29T07:11:05.734Z",
+  "at": "2026-11-29T07:53:01.709Z",
   "reason": "Еженедельный пересчёт",
-  "previous": 66,
+  "previous": 64,
   "methodologyBefore": "4.0",
   "methodologyAfter": "4.0",
   "approvedBy": "Editor-in-Chief"
@@ -90,21 +90,21 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "delta": -2.1,
     "status": "very",
     "background": false,
-    "signals": 8
+    "signals": 9
   },
   "middle-east": {
-    "index": 65.2,
-    "delta": -3.5,
+    "index": 65,
+    "delta": -3.7,
     "status": "very",
     "background": false,
-    "signals": 11
+    "signals": 12
   },
   "north-america": {
-    "index": 65.2,
-    "delta": -0.6,
+    "index": 65,
+    "delta": -0.8,
     "status": "very",
     "background": false,
-    "signals": 7
+    "signals": 8
   },
   "south-asia": {
     "index": 64.4,
@@ -1213,8 +1213,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   ]
 };
   s.regions["middle-east"] = {
-  "index": 65.2,
-  "delta": -3.5,
+  "index": 65,
+  "delta": -3.7,
   "status": "very",
   "background": false,
   "confidence": "high",
@@ -1370,8 +1370,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   ]
 };
   s.regions["north-america"] = {
-  "index": 65.2,
-  "delta": -0.6,
+  "index": 65,
+  "delta": -0.8,
   "status": "very",
   "background": false,
   "confidence": "high",
@@ -2448,6 +2448,21 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "domain": "bairdmaritime.com",
     "url": "https://www.bairdmaritime.com/security/incidents/piracy/eu-proposes-tanker-insurance-ban",
     "publication_date": "2026-11-25",
+    "accessed_date": "2026-11-29",
+    "source_type": "secondary",
+    "cluster_id": "A-mainstream",
+    "state_affiliated": false,
+    "origin": "collected-in-week"
+  },
+  {
+    "id": "bairdmaritime-canadian-sub",
+    "title": {
+      "ru": "Канадская подлодка Corner Brook вернулась домой после шестимесячного развёртывания в Индо-Тихоокеанском регионе и Арктике",
+      "en": "Canadian submarine Corner Brook returns home following six-month Indo-Pacific and Arctic deployment"
+    },
+    "domain": "bairdmaritime.com",
+    "url": "https://www.bairdmaritime.com/security/naval/naval-submersibles/canadian-submarine-corner-brook-returns-home-following-six-month-indo-pacific-and-arctic-deployment",
+    "publication_date": "2026-11-26",
     "accessed_date": "2026-11-29",
     "source_type": "secondary",
     "cluster_id": "A-mainstream",
@@ -4482,7 +4497,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
 ];
   s.countries = {
   "total": 152,
-  "published": 34,
+  "published": 39,
   "rows": {
     "AF": {
       "index": 64.6,
@@ -4529,22 +4544,22 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "CA": {
-      "index": 64.1,
-      "delta": -1.7,
-      "background": true,
+      "index": 64,
+      "delta": -1.8,
+      "background": false,
       "region": "north-america",
-      "signals": 0,
+      "signals": 1,
       "name": {
         "ru": "Канада",
         "en": "Canada"
       }
     },
     "CD": {
-      "index": 63.3,
-      "delta": -3,
+      "index": 63.5,
+      "delta": -2.8,
       "background": false,
       "region": "africa",
-      "signals": 2,
+      "signals": 3,
       "name": {
         "ru": "ДР Конго",
         "en": "Democratic Republic of the Congo"
@@ -4628,11 +4643,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "GE": {
-      "index": 64.6,
-      "delta": -1.7,
-      "background": true,
+      "index": 64.5,
+      "delta": -1.8,
+      "background": false,
       "region": "south-caucasus",
-      "signals": 0,
+      "signals": 1,
       "name": {
         "ru": "Грузия",
         "en": "Georgia"
@@ -4650,11 +4665,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "ID": {
-      "index": 65,
-      "delta": -1.7,
-      "background": true,
+      "index": 64.2,
+      "delta": -2.5,
+      "background": false,
       "region": "east-asia",
-      "signals": 0,
+      "signals": 1,
       "name": {
         "ru": "Индонезия",
         "en": "Indonesia"
@@ -4749,11 +4764,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "MD": {
-      "index": 65.3,
-      "delta": -1.7,
-      "background": true,
+      "index": 64.6,
+      "delta": -2.4,
+      "background": false,
       "region": "ukraine-moldova",
-      "signals": 0,
+      "signals": 1,
       "name": {
         "ru": "Молдова",
         "en": "Moldova"
@@ -4847,6 +4862,17 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
         "en": "Tajikistan"
       }
     },
+    "TR": {
+      "index": 64.5,
+      "delta": -4.2,
+      "background": false,
+      "region": "middle-east",
+      "signals": 1,
+      "name": {
+        "ru": "Турция",
+        "en": "Turkey"
+      }
+    },
     "TW": {
       "index": 63.9,
       "delta": -2.8,
@@ -4870,11 +4896,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "UG": {
-      "index": 63.3,
-      "delta": -3,
+      "index": 63.5,
+      "delta": -2.8,
       "background": false,
       "region": "africa",
-      "signals": 2,
+      "signals": 3,
       "name": {
         "ru": "Уганда",
         "en": "Uganda"
@@ -4911,9 +4937,9 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   s.regions["eu-north-europe"].signals = 12;
   s.regions["south-caucasus"].signals = 6;
   s.regions["central-asia"].signals = 2;
-  s.regions["east-asia"].signals = 8;
-  s.regions["middle-east"].signals = 11;
-  s.regions["north-america"].signals = 7;
+  s.regions["east-asia"].signals = 9;
+  s.regions["middle-east"].signals = 12;
+  s.regions["north-america"].signals = 8;
   s.regions["south-asia"].signals = 3;
   s.regions["africa"].signals = 12;
 })();

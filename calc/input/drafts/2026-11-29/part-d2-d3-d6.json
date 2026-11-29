@@ -408,6 +408,13 @@
           "cluster": "B-state-media",
           "type": "secondary",
           "state_affiliated": true
+        },
+        {
+          "url": "https://ziare.com/transnistria/rusia-cauta-in-moldova-mercenari-pentru-reaprovizionarea-frontului-2049886",
+          "date": "2026-11-25",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
         }
       ]
     },
@@ -926,6 +933,21 @@
       "domain": "civil.ge",
       "url": "https://civil.ge/archives/762227",
       "publication_date": "2026-11-27",
+      "accessed_date": "2026-11-29",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "ziare-moldova-mercenaries",
+      "title": {
+        "ru": "Россия ищет в Молдове наёмников для «пополнения» фронта",
+        "en": "Rusia caută &#238;n Moldova mercenari pentru \"reaprovizionarea\" frontului"
+      },
+      "domain": "ziare.com",
+      "url": "https://ziare.com/transnistria/rusia-cauta-in-moldova-mercenari-pentru-reaprovizionarea-frontului-2049886",
+      "publication_date": "2026-11-25",
       "accessed_date": "2026-11-29",
       "source_type": "secondary",
       "cluster_id": "A-mainstream",

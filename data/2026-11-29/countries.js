@@ -3,7 +3,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   var s = window.CI_DATA.snapshots["2026-11-29"] = window.CI_DATA.snapshots["2026-11-29"] || {};
   s.countries = {
   "total": 152,
-  "published": 34,
+  "published": 39,
   "rows": {
     "AF": {
       "index": 64.6,
@@ -50,22 +50,22 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "CA": {
-      "index": 64.1,
-      "delta": -1.7,
-      "background": true,
+      "index": 64,
+      "delta": -1.8,
+      "background": false,
       "region": "north-america",
-      "signals": 0,
+      "signals": 1,
       "name": {
         "ru": "Канада",
         "en": "Canada"
       }
     },
     "CD": {
-      "index": 63.3,
-      "delta": -3,
+      "index": 63.5,
+      "delta": -2.8,
       "background": false,
       "region": "africa",
-      "signals": 2,
+      "signals": 3,
       "name": {
         "ru": "ДР Конго",
         "en": "Democratic Republic of the Congo"
@@ -149,11 +149,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "GE": {
-      "index": 64.6,
-      "delta": -1.7,
-      "background": true,
+      "index": 64.5,
+      "delta": -1.8,
+      "background": false,
       "region": "south-caucasus",
-      "signals": 0,
+      "signals": 1,
       "name": {
         "ru": "Грузия",
         "en": "Georgia"
@@ -171,11 +171,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "ID": {
-      "index": 65,
-      "delta": -1.7,
-      "background": true,
+      "index": 64.2,
+      "delta": -2.5,
+      "background": false,
       "region": "east-asia",
-      "signals": 0,
+      "signals": 1,
       "name": {
         "ru": "Индонезия",
         "en": "Indonesia"
@@ -270,11 +270,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "MD": {
-      "index": 65.3,
-      "delta": -1.7,
-      "background": true,
+      "index": 64.6,
+      "delta": -2.4,
+      "background": false,
       "region": "ukraine-moldova",
-      "signals": 0,
+      "signals": 1,
       "name": {
         "ru": "Молдова",
         "en": "Moldova"
@@ -368,6 +368,17 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
         "en": "Tajikistan"
       }
     },
+    "TR": {
+      "index": 64.5,
+      "delta": -4.2,
+      "background": false,
+      "region": "middle-east",
+      "signals": 1,
+      "name": {
+        "ru": "Турция",
+        "en": "Turkey"
+      }
+    },
     "TW": {
       "index": 63.9,
       "delta": -2.8,
@@ -391,11 +402,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "UG": {
-      "index": 63.3,
-      "delta": -3,
+      "index": 63.5,
+      "delta": -2.8,
       "background": false,
       "region": "africa",
-      "signals": 2,
+      "signals": 3,
       "name": {
         "ru": "Уганда",
         "en": "Uganda"

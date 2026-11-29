@@ -13,7 +13,7 @@
   "methodology": "4.0",
   "countries": {
     "total": 152,
-    "published": 34,
+    "published": 39,
     "rows": {
       "AF": {
         "index": 64.6,
@@ -44,18 +44,18 @@
         "signals": 3
       },
       "CA": {
-        "index": 64.1,
-        "delta": -1.7,
-        "background": true,
+        "index": 64,
+        "delta": -1.8,
+        "background": false,
         "region": "north-america",
-        "signals": 0
+        "signals": 1
       },
       "CD": {
-        "index": 63.3,
-        "delta": -3,
+        "index": 63.5,
+        "delta": -2.8,
         "background": false,
         "region": "africa",
-        "signals": 2
+        "signals": 3
       },
       "CH": {
         "index": 64.6,
@@ -107,11 +107,11 @@
         "signals": 4
       },
       "GE": {
-        "index": 64.6,
-        "delta": -1.7,
-        "background": true,
+        "index": 64.5,
+        "delta": -1.8,
+        "background": false,
         "region": "south-caucasus",
-        "signals": 0
+        "signals": 1
       },
       "GR": {
         "index": 64.6,
@@ -121,11 +121,11 @@
         "signals": 1
       },
       "ID": {
-        "index": 65,
-        "delta": -1.7,
-        "background": true,
+        "index": 64.2,
+        "delta": -2.5,
+        "background": false,
         "region": "east-asia",
-        "signals": 0
+        "signals": 1
       },
       "IL": {
         "index": 64.2,
@@ -184,11 +184,11 @@
         "signals": 4
       },
       "MD": {
-        "index": 65.3,
-        "delta": -1.7,
-        "background": true,
+        "index": 64.6,
+        "delta": -2.4,
+        "background": false,
         "region": "ukraine-moldova",
-        "signals": 0
+        "signals": 1
       },
       "MM": {
         "index": 65.1,
@@ -246,6 +246,13 @@
         "region": "central-asia",
         "signals": 1
       },
+      "TR": {
+        "index": 64.5,
+        "delta": -4.2,
+        "background": false,
+        "region": "middle-east",
+        "signals": 1
+      },
       "TW": {
         "index": 63.9,
         "delta": -2.8,
@@ -261,11 +268,11 @@
         "signals": 9
       },
       "UG": {
-        "index": 63.3,
-        "delta": -3,
+        "index": 63.5,
+        "delta": -2.8,
         "background": false,
         "region": "africa",
-        "signals": 2
+        "signals": 3
       },
       "US": {
         "index": 65,

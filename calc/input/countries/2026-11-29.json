@@ -69,13 +69,15 @@
         "UG",
         "CD",
         "KP",
-        "AM"
+        "AM",
+        "CA"
       ],
-      "basis": "Вывод угандийских войск из восточной ДР Конго, пауза поставок ракет КНДР, мирные шаги Армении и Азербайджана.",
+      "basis": "Вывод угандийских войск из восточной ДР Конго, пауза поставок ракет КНДР, мирные шаги Армении и Азербайджана, возвращение канадской подлодки Corner Brook из шестимесячного развёртывания.",
       "sources": [
         "http://www.africanews.com/2026/11/27/uganda-to-withdraw-troops-from-eastern-dr-congo-town-amid-diplomatic-spat/",
         "https://fakti.bg/en/world/1104771-north-korea-puts-the-brakes-on-military-aid-to-putin-halts-kn-23-missile-deliveries",
-        "https://en.apa.az/foreign-policy/pashinyan-promises-to-sign-peace-agreement-with-azerbaijan-after-adoption-of-new-constitution-537866"
+        "https://en.apa.az/foreign-policy/pashinyan-promises-to-sign-peace-agreement-with-azerbaijan-after-adoption-of-new-constitution-537866",
+        "https://www.bairdmaritime.com/security/naval/naval-submersibles/canadian-submarine-corner-brook-returns-home-following-six-month-indo-pacific-and-arctic-deployment"
       ]
     },
     "D2.1": {
@@ -121,6 +123,19 @@
       "sources": [
         "https://hromadske.ua/en/war/274835-russia-could-launch-nuclear-armed-satellite-by-december-western-intelligence-warns-german-media",
         "https://uza.uz/oz/posts/nato-rossiya-fazoviy-qurolidan-xavotirda-video_946360"
+      ]
+    },
+    "D3.1": {
+      "countries": [
+        "TR",
+        "GE",
+        "CD",
+        "UG"
+      ],
+      "basis": "Турция вызвала посла Грузии после беспорядков на матче в Батуми; Киншаса вызвала угандийского дипломата на фоне напряжённости вокруг восточной ДР Конго.",
+      "sources": [
+        "https://civil.ge/archives/762227",
+        "http://www.africanews.com/2026/11/26/drcuganda-tensions-escalate-as-kinshasa-summons-ugandan-diplomat/"
       ]
     },
     "D3.2": {
@@ -295,13 +310,15 @@
       "countries": [
         "UA",
         "GB",
-        "FR"
+        "FR",
+        "MD"
       ],
-      "basis": "Лагеря для военнопленных в Украине, подготовка 100 тыс. резервистов в Британии, скандал о французских войсках.",
+      "basis": "Лагеря для военнопленных в Украине, подготовка 100 тыс. резервистов в Британии, скандал о французских войсках, вербовка российских наёмников в Молдове для «пополнения» фронта.",
       "sources": [
         "https://mezha.net/eng/news/mezha-d212361b83617aadc2d1d9cf_cabinet_of_ministers/",
         "https://defence24.com/armed-forces/britain-prepares-100000-former-soldiers-for-war-nato-exercise-planned-for-2027",
-        "https://voennoedelo.com/en/posts/id22692-france-faces-scandal-over-troop-deployment-in-ukraine"
+        "https://voennoedelo.com/en/posts/id22692-france-faces-scandal-over-troop-deployment-in-ukraine",
+        "https://ziare.com/transnistria/rusia-cauta-in-moldova-mercenari-pentru-reaprovizionarea-frontului-2049886"
       ]
     },
     "D6.2": {
@@ -436,13 +453,15 @@
       "countries": [
         "IR",
         "RU",
-        "DE"
+        "DE",
+        "ID"
       ],
-      "basis": "Запрет на танкеры со страховкой РФ, горящий танкер в Ормузе, газовые хранилища Германии на 54,5 %.",
+      "basis": "Запрет на танкеры со страховкой РФ, горящий танкер в Ормузе, газовые хранилища Германии на 54,5 %, нефтяной скачок подталкивает Индонезию к повышению цен на субсидируемое топливо.",
       "sources": [
         "https://www.bairdmaritime.com/security/incidents/piracy/eu-proposes-tanker-insurance-ban",
         "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
-        "https://belta.by/world/view/v-germanii-uroven-zapolnenija-gazovyh-hranilisch-upal-do-545-protsenta-813118-2026/"
+        "https://belta.by/world/view/v-germanii-uroven-zapolnenija-gazovyh-hranilisch-upal-do-545-protsenta-813118-2026/",
+        "https://oilprice.com/Latest-Energy-News/World-News/Oil-Surge-Pushes-Indonesia-to-Mull-First-Subsidized-Fuel-Price-Hike-in-Years.html"
       ]
     },
     "D9.4": {

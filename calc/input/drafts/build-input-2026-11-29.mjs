@@ -83,6 +83,7 @@ const sReutersEu22 = A('reuters-eu22', 'reuters.com', /ban on Russian athletes/i
 const sUpiEu22 = A('upi-eu22', 'upi.com', /22nd Russia sanctions package/i, 'ЕС представил 22-й пакет санкций против России на фоне приближения войны к шестому году');
 const sGreekEu22 = A('greekcitytimes-eu22', 'greekcitytimes.com', /60 More Banks Cut From SWIFT/i, 'ЕС представил 22-й пакет санкций: ещё 60 банков отключаются от SWIFT, российские команды отстраняются от европейского спорта');
 const sBairdTanker = A('bairdmaritime-tanker-ban', 'bairdmaritime.com', /ban on tankers insured/i, 'Новый пакет санкций ЕС включает запрет на танкеры, застрахованные в России');
+const sBairdCanadianSub = A('bairdmaritime-canadian-sub', 'bairdmaritime.com', /Corner Brook returns home/i, 'Канадская подлодка Corner Brook вернулась домой после шестимесячного развёртывания в Индо-Тихоокеанском регионе и Арктике');
 const sIzZakharova = B('iz-zakharova', 'iz.ru', /Zakharova called on the EU/i, 'Захарова призвала ЕС назвать стоимость каждого пакета санкций для европейцев');
 
 // --- Украина: удары и контрудары ---
@@ -290,10 +291,11 @@ put('D1.5', { value: 0.67, covered: true,
   regions: ['russia-belarus', 'north-america', 'east-asia', 'eu-north-europe'],
   sources: [sUaPerm, sMilitarnyiPerm, sSofxDarkEagle, sDefUaJapan, sDefensePostDeGrasse, sUzaNatoSpace].map((s) => src(s)) });
 // D1.6 подтверждённое снижение активности: вывод угандийских войск из ДРК,
-// пауза поставок КНДР, мирные шаги Армении и Азербайджана.
+// пауза поставок КНДР, мирные шаги Армении и Азербайджана, возвращение
+// канадской подлодки Corner Brook из шестимесячного развёртывания.
 put('D1.6', { value: 0.33, covered: true,
-  regions: ['africa', 'east-asia', 'south-caucasus'],
-  sources: [sAfrUgandaWithdraw, sFaktiNk, sApaPashinyan].map((s) => src(s)) });
+  regions: ['africa', 'east-asia', 'south-caucasus', 'north-america'],
+  sources: [sAfrUgandaWithdraw, sFaktiNk, sApaPashinyan, sBairdCanadianSub].map((s) => src(s)) });
 
 // --- D2: ядерная / стратегическая напряжённость ---
 // D2.1 публичные ядерные угрозы: «всё ближе к ядерной войне» (российский
@@ -413,7 +415,7 @@ put('D5.4', { value: 0, covered: true, regions: [],
 // войсках.
 put('D6.1', { value: 0.33, covered: true,
   regions: ['ukraine-moldova', 'eu-north-europe'],
-  sources: [sMezhaPow, sDefence24Britain, sVoennoeFrance].map((s) => src(s)) });
+  sources: [sMezhaPow, sDefence24Britain, sVoennoeFrance, sZiareMoldova].map((s) => src(s)) });
 // D6.2 эвакуация населения: наводнения Эль-Ниньо в Перу и Эквадоре, мигранты на
 // греческих островах, ужесточение условий для украинцев в Чехии.
 put('D6.2', { value: 0.33, covered: true,
@@ -490,7 +492,7 @@ put('D9.2', { value: 0.67, covered: true,
 // танкер в Ормузе, нулевой рост морской торговли, газовые хранилища Германии.
 put('D9.3', { value: 0.67, covered: true,
   regions: ['middle-east', 'eu-north-europe', 'south-asia'],
-  sources: [sBairdTanker, sAljazeeraLive, sAfrMaritime, sBeltaGas].map((s) => src(s)) });
+  sources: [sBairdTanker, sAljazeeraLive, sAfrMaritime, sBeltaGas, sOilpriceIndonesia].map((s) => src(s)) });
 // D9.4 стратегические запасы: редкоземельный запас Франции, газовые хранилища
 // Германии на 54,5 %, нефтяная рента Альберты.
 put('D9.4', { value: 0.67, covered: true,
