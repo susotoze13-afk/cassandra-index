@@ -1,0 +1,500 @@
+{
+  "week": "2026-11-29",
+  "criteria": {
+    "D1.1": {
+      "countries": [
+        "US",
+        "IR",
+        "LY",
+        "RU"
+      ],
+      "basis": "Морская блокада иранских портов: США выводят из строя суда у Ирана; российская флотилия развернулась к Ливии после потопления корабля в Бенгази.",
+      "sources": [
+        "https://apnews.com/article/iran-naval-blockade-us-military-disabled-ship-800620518a351282f098faa9381b3375",
+        "https://www.al-monitor.com/originals/2026/11/us-disables-ship-trying-leave-iran-tehran-vows-confront-blockade",
+        "http://www.africanews.com/2026/11/28/russian-flotilla-heading-to-libya-turns-around-after-warship-sunk-in-benghazi/"
+      ]
+    },
+    "D1.3": {
+      "countries": [
+        "UA",
+        "RU",
+        "DE"
+      ],
+      "basis": "Удары по мостам, энергетике и железной дороге Украины; падение заполнения газовых хранилищ Германии до 54,5 %.",
+      "sources": [
+        "https://24tv.ua/en/russia-is-changing-its-airstrike-tactics-what-threats-await-ukraine_n3214703",
+        "https://www.euronews.com/2026/11/27/russian-drone-strikes-hit-ukraines-energy-rail-and-civilian-infrastructure-causing-deaths",
+        "https://belta.by/world/view/v-germanii-uroven-zapolnenija-gazovyh-hranilisch-upal-do-545-protsenta-813118-2026/"
+      ]
+    },
+    "D1.4": {
+      "countries": [
+        "UA",
+        "RU",
+        "AF",
+        "MM",
+        "PS",
+        "NE",
+        "AL"
+      ],
+      "basis": "«Нептуны» по аэродрому с Су-34, удары по энергетике и ж/д с погибшими, взрыв в школе в Афганистане, удар по свадьбе в Мьянме, удар по медикам в Газе, атака в Нигере, столкновения в Албании.",
+      "sources": [
+        "https://english.nv.ua/russian-war/ukraine-strikes-marinovka-airfield-and-transneft-station-general-staff-says-50662819.html",
+        "https://www.euronews.com/2026/11/27/russian-drone-strikes-hit-ukraines-energy-rail-and-civilian-infrastructure-causing-deaths",
+        "https://www.al-monitor.com/originals/2026/11/afghanistan-school-blast-kills-7-students-injures-99",
+        "https://www.scmp.com/news/asia/southeast-asia/article/3376152/myanmar-air-strike-wedding-venue-kills-20-including-children-witnesses",
+        "https://www.france24.com/en/middle-east/20261128-israeli-strike-on-gaza-kills-two-medics-from-doctors-without-borders",
+        "http://www.africanews.com/2026/11/27/armed-men-kill-13-guards-in-terrorist-attack-in-western-niger/",
+        "https://www.politico.eu/article/albania-independence-day-rocked-by-violent-protests-over-corruption/"
+      ]
+    },
+    "D1.5": {
+      "countries": [
+        "RU",
+        "US",
+        "JP",
+        "FR"
+      ],
+      "basis": "Ввод в строй АПЛ «Пермь» с «Цирконами», первая батарея Dark Eagle в США, развёртывание японских Type 25/HVGP, французская «Де Грасс».",
+      "sources": [
+        "https://ua.news/en/world/vnochi-putin-zapustiv-zbroiu-globalnogo-rivnia-ta-znachennia-atomnii-pidvodnii-kreiser-perm",
+        "https://www.sofx.com/army-declares-first-dark-eagle-hypersonic-battery-ready-for-combat/",
+        "https://en.defence-ua.com/industries/japan_has_nowhere_at_home_to_test_its_1000_km_type_25_and_hvgp_missiles_so_it_signs_an_unusual_deal_to_fire_them_in_india-20549.html",
+        "https://thedefensepost.com/2026/11/28/france-nuclear-attack-submarine/"
+      ]
+    },
+    "D1.6": {
+      "countries": [
+        "UG",
+        "CD",
+        "KP",
+        "AM"
+      ],
+      "basis": "Вывод угандийских войск из восточной ДР Конго, пауза поставок ракет КНДР, мирные шаги Армении и Азербайджана.",
+      "sources": [
+        "http://www.africanews.com/2026/11/27/uganda-to-withdraw-troops-from-eastern-dr-congo-town-amid-diplomatic-spat/",
+        "https://fakti.bg/en/world/1104771-north-korea-puts-the-brakes-on-military-aid-to-putin-halts-kn-23-missile-deliveries",
+        "https://en.apa.az/foreign-policy/pashinyan-promises-to-sign-peace-agreement-with-azerbaijan-after-adoption-of-new-constitution-537866"
+      ]
+    },
+    "D2.1": {
+      "countries": [
+        "RU",
+        "IR"
+      ],
+      "basis": "Российский дипломат: «всё ближе к ядерной войне»; Иран пригрозил «сокрушительным» ответом за удары по ядерным объектам.",
+      "sources": [
+        "https://www.danas.rs/svet/ruski-diplomata-sve-smo-blizi-nuklearnom-ratu-nato-se-priprema/",
+        "https://timesofindia.indiatimes.com/videos/international/iran-threatens-deadly-retaliation-if-nuclear-sites-are-hit-warns-next-war-will-be-beyond-region/videoshow/136159697.cms"
+      ]
+    },
+    "D2.2": {
+      "countries": [
+        "IR",
+        "US"
+      ],
+      "basis": "Иран отверг инспекции ООН повреждённых ядерных объектов («протокола нет») на фоне разговоров о выходе из ДНЯО.",
+      "sources": [
+        "https://www.yahoo.com/news/politics/articles/iran-threatens-tools-against-us-190005149.html",
+        "https://fakti.bg/en/world/1103709-iran-has-not-decided-to-withdraw-from-the-nuclear-non-proliferation-treaty"
+      ]
+    },
+    "D2.3": {
+      "countries": [
+        "RU",
+        "US",
+        "IR"
+      ],
+      "basis": "Предупреждение о ядерном спутнике России, программа ядерной SLCM ВМС США, перезапуск иранской АЭС «Росатомом».",
+      "sources": [
+        "https://hromadske.ua/en/war/274835-russia-could-launch-nuclear-armed-satellite-by-december-western-intelligence-warns-german-media",
+        "https://www.scmp.com/news/china/military/article/3376032/us-navy-pushes-ahead-submarine-launched-nuclear-cruise-missile-programme",
+        "https://eadaily.com/en/news/2026/11/28/rosatom-rebooted-the-iranian-nuclear-power-plant"
+      ]
+    },
+    "D2.4": {
+      "countries": [
+        "RU"
+      ],
+      "basis": "Измеренный ноль: публичного повышения готовности ядерных сил нет; тревога НАТО по космическому оружию — разведоценка, не режим готовности.",
+      "sources": [
+        "https://hromadske.ua/en/war/274835-russia-could-launch-nuclear-armed-satellite-by-december-western-intelligence-warns-german-media",
+        "https://uza.uz/oz/posts/nato-rossiya-fazoviy-qurolidan-xavotirda-video_946360"
+      ]
+    },
+    "D3.2": {
+      "countries": [
+        "IR",
+        "US"
+      ],
+      "basis": "Ормуз «за два дня» в обмен на снятие блокады; «все инструменты» против блокады; «сокрушительный» ответ за ядерные объекты.",
+      "sources": [
+        "https://www.marineinsight.com/iran-reopen-strait-of-hormuz-us-lifts-naval-blockade/",
+        "https://www.yahoo.com/news/politics/articles/iran-threatens-tools-against-us-190005149.html"
+      ]
+    },
+    "D3.3": {
+      "countries": [
+        "RU",
+        "MM",
+        "TJ",
+        "GB"
+      ],
+      "basis": "22-й пакет санкций ЕС против России, британские санкции по Мьянме после решения МС ООН, выход Таджикистана из МУС.",
+      "sources": [
+        "https://www.reuters.com/business/finance/eu-commission-proposes-22nd-sanctions-package-russia-2026-11-23/",
+        "https://thediplomat.com/2026/11/uk-announces-fresh-myanmar-sanctions-following-icj-genocide-ruling/",
+        "https://thediplomat.com/2026/11/tajikistan-is-leaving-the-icc/"
+      ]
+    },
+    "D3.4": {
+      "countries": [
+        "AM",
+        "AZ",
+        "IL",
+        "PS",
+        "UA",
+        "US"
+      ],
+      "basis": "Конституционная инициатива Пашиняна и новый раунд мирных переговоров, обмен заложниками Израиль—ХАМАС, брифинг Уиткоффа сенату США по Украине.",
+      "sources": [
+        "https://apnews.com/article/armenia-new-constitution-azerbaijan-karabakh-f912a60316e544dbabfba9a1aef4e887",
+        "https://www.aol.co.uk/articles/azerbaijani-armenian-civil-societies-seek-183653000.html",
+        "https://www.wionews.com/world/-beginning-of-a-new-path-hostage-prisoner-swap-between-israel-hamas-to-take-place-monday-all-details-inside-1760292971752",
+        "https://belta.by/world/view/uitkoff-provedet-brifing-po-ukraine-dlja-komiteta-senata-ssha-813100-2026/"
+      ]
+    },
+    "D3.5": {
+      "countries": [
+        "IL",
+        "PS",
+        "UA",
+        "SO",
+        "IN"
+      ],
+      "basis": "Обмен заложников на пленных, воссоединение детей в Украине, предотвращённый голод в Байдоа, призыв Индии в Совбезе ООН.",
+      "sources": [
+        "https://www.wionews.com/world/-beginning-of-a-new-path-hostage-prisoner-swap-between-israel-hamas-to-take-place-monday-all-details-inside-1760292971752",
+        "https://www.france24.com/en/more-children-reunited-with-their-families-amid-war-in-ukraine",
+        "https://ftlsomalia.com/famine-risk-in-baidoa-averted-but-5-3-million-somalis-still-face-acute-food-insecurity/",
+        "https://english.mathrubhumi.com/news/world/india-invokes-bengal-famine-at-unsc-food-security-ptiff5k8m65"
+      ]
+    },
+    "D4.1": {
+      "countries": [
+        "RU",
+        "MM",
+        "IN",
+        "US"
+      ],
+      "basis": "22-й пакет ЕС (60 банков из SWIFT), британские санкции по Мьянме, тарифное предложение США Индии до 25 %.",
+      "sources": [
+        "https://www.reuters.com/business/finance/eu-commission-proposes-22nd-sanctions-package-russia-2026-11-23/",
+        "https://thediplomat.com/2026/11/uk-announces-fresh-myanmar-sanctions-following-icj-genocide-ruling/",
+        "https://www.thehindubusinessline.com/economy/tariff-turmoil-us-links-lower-17-tariff-for-india-to-reciprocal-trade-deal-proposes-up-to-25-otherwise/article71743699.ece"
+      ]
+    },
+    "D4.2": {
+      "countries": [
+        "UA",
+        "US",
+        "FR"
+      ],
+      "basis": "Помощь Украине на 45 млрд евро в бюджетной битве ЕС, программа ядерной SLCM, французский запас редкоземов.",
+      "sources": [
+        "https://www.euronews.com/video/2026/11/24/europe-tonight-eu-budget-battle-45b-ukraine-aid-and-serbia-kosovo-tensions",
+        "https://www.scmp.com/news/china/military/article/3376032/us-navy-pushes-ahead-submarine-launched-nuclear-cruise-missile-programme",
+        "https://uza.uz/oz/posts/fransiya-nodir-yer-unsurlari-zaxirasini-yaratadi_946357"
+      ]
+    },
+    "D4.3": {
+      "countries": [
+        "IR",
+        "ID",
+        "IN"
+      ],
+      "basis": "Горящий танкер в Ормузе, нефтяной скачок 64 % по оценке РБИ, топливный кризис в Индонезии.",
+      "sources": [
+        "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+        "https://www.tradingview.com/news/moneycontrol:3bdc28f62094b:0-west-asia-conflict-triggered-64-crude-oil-price-surge-compared-with-29-during-ukraine-war-rbi-study/",
+        "https://oilprice.com/Latest-Energy-News/World-News/Oil-Surge-Pushes-Indonesia-to-Mull-First-Subsidized-Fuel-Price-Hike-in-Years.html"
+      ]
+    },
+    "D4.4": {
+      "countries": [
+        "IR",
+        "US",
+        "RU"
+      ],
+      "basis": "Вывод судов из строя при блокаде Ирана, изъятие United Fidelity, запрет ЕС на танкеры со страховкой РФ.",
+      "sources": [
+        "https://apnews.com/article/iran-naval-blockade-us-military-disabled-ship-800620518a351282f098faa9381b3375",
+        "https://www.mediaite.com/media/news/centcom-strikes-iranian-vessel-that-attempted-to-run-the-us-naval-blockade/",
+        "https://www.bairdmaritime.com/security/incidents/piracy/eu-proposes-tanker-insurance-ban"
+      ]
+    },
+    "D4.6": {
+      "countries": [
+        "US",
+        "FR",
+        "CA",
+        "IR"
+      ],
+      "basis": "Нефть +64 % на ближневосточном конфликте, крах United Fidelity, S&P может понизить рейтинг Франции, профицит Альберты.",
+      "sources": [
+        "https://www.tradingview.com/news/moneycontrol:3bdc28f62094b:0-west-asia-conflict-triggered-64-crude-oil-price-surge-compared-with-29-during-ukraine-war-rbi-study/",
+        "https://www.scmp.com/news/world/united-states-canada/article/3376157/united-fidelity-bank-seized-biggest-us-bank-failure-2024",
+        "https://www.france24.com/en/credit-rating-agency-s-p-may-downgrade-france-s-credit-rating",
+        "https://www.cbc.ca/news/canada/edmonton/q2-fiscal-update-alberta-9.7437528"
+      ]
+    },
+    "D5.1": {
+      "countries": [
+        "IR",
+        "RU",
+        "CN",
+        "TW"
+      ],
+      "basis": "«Америка проиграла войну» (ВМС Ирана), «всё ближе к ядерной войне» (МИД РФ), «воссоединение не остановить» (КНР после выборов на Тайване).",
+      "sources": [
+        "https://www.hindustantimes.com/world-news/it-makes-no-sense-iran-navy-chief-claims-us-naval-blockade-shows-america-has-lost-the-war-101795821086369.html",
+        "https://www.danas.rs/svet/ruski-diplomata-sve-smo-blizi-nuklearnom-ratu-nato-se-priprema/",
+        "https://www.reuters.com/world/china/china-says-reunification-cannot-be-stopped-after-taiwan-election-2026-11-29/"
+      ]
+    },
+    "D5.2": {
+      "countries": [
+        "GB",
+        "CH",
+        "US",
+        "KR"
+      ],
+      "basis": "Взлом британского DWP с остановкой выплат, первые атаки ИИ-агентов в Швейцарии, атаки на порты США, утечка данных в Корее.",
+      "sources": [
+        "https://www.danas.rs/svet/britansko-ministarstvo-za-rad-i-penzije-potvrdilo-da-su-isplate-bile-stopirane-zbog-hakerskog-napada/",
+        "https://cyberpress.org/switzerland-confirms-first-ai-agent-cyberattacks/",
+        "https://ednews.net/en/us-ports-face-thousands-of-cyberattack-attempts-daily-as-ai/",
+        "https://belta.by/world/view/dannye-bolee-113-tys-klientov-pochtovoj-sluzhby-utekli-v-respublike-koreja-813120-2026/"
+      ]
+    },
+    "D5.3": {
+      "countries": [
+        "CN",
+        "TW",
+        "IR"
+      ],
+      "basis": "Китайское вмешательство в выборы на Тайване и преследование критиков, взаимные обвинения в «ложном флаге» по Кувейту.",
+      "sources": [
+        "https://thediplomat.com/2026/11/ahead-of-taiwans-local-elections-chinas-interference-looms-large/",
+        "https://www.counteroffensive.news/p/how-china-chases-its-critics-inside",
+        "https://nypost.com/2026/11/27/world-news/iran-accuses-zelensky-of-false-flag-kuwait-drone-strike-op-to-get-trumps-attention/"
+      ]
+    },
+    "D6.1": {
+      "countries": [
+        "UA",
+        "GB",
+        "FR"
+      ],
+      "basis": "Лагеря для военнопленных в Украине, подготовка 100 тыс. резервистов в Британии, скандал о французских войсках.",
+      "sources": [
+        "https://mezha.net/eng/news/mezha-d212361b83617aadc2d1d9cf_cabinet_of_ministers/",
+        "https://defence24.com/armed-forces/britain-prepares-100000-former-soldiers-for-war-nato-exercise-planned-for-2027",
+        "https://voennoedelo.com/en/posts/id22692-france-faces-scandal-over-troop-deployment-in-ukraine"
+      ]
+    },
+    "D6.2": {
+      "countries": [
+        "GR",
+        "CZ",
+        "UA"
+      ],
+      "basis": "Сотни мигрантов на греческих островах за 48 часов, ужесточение условий пребывания украинцев в Чехии.",
+      "sources": [
+        "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours",
+        "https://belta.by/world/view/v-chehii-podgotovlen-zakonoproekt-ob-uzhestochenii-uslovij-prebyvanija-ukraintsev-i-poluchenija-imi-813107-2026/"
+      ]
+    },
+    "D6.4": {
+      "countries": [
+        "SS",
+        "AM",
+        "AZ"
+      ],
+      "basis": "Южный Судан отменил ЧП в четырёх регионах, мирные шаги Армении—Азербайджана; контр-сигнал — перенос выборов в Гвинее-Бисау.",
+      "sources": [
+        "http://www.africanews.com/2026/11/27/south-sudans-president-lifts-state-of-emergency-in-four-regions-ahead-of-polls/",
+        "https://en.apa.az/foreign-policy/pashinyan-promises-to-sign-peace-agreement-with-azerbaijan-after-adoption-of-new-constitution-537866"
+      ]
+    },
+    "D7.1": {
+      "countries": [
+        "UA",
+        "LY",
+        "FR"
+      ],
+      "basis": "Удар Украины по российским судам в Ливии — вход в новый театр; сообщения о развёртывании французских войск на Украине.",
+      "sources": [
+        "http://www.africanews.com/2026/11/26/italys-meloni-concerned-after-ukraine-attack-on-russian-ship-in-libya/",
+        "http://www.africanews.com/2026/11/27/italy-not-informed-about-ukraine-drone-strike-on-russian-ships-in-libya/",
+        "https://voennoedelo.com/en/posts/id22692-france-faces-scandal-over-troop-deployment-in-ukraine"
+      ]
+    },
+    "D7.2": {
+      "countries": [
+        "UA",
+        "LY",
+        "SA",
+        "YE",
+        "KW",
+        "GB"
+      ],
+      "basis": "Удары по судам в Ливии, ракета хуситов по Эр-Рияду, удар дрона по Кувейту, дроны над британской авиабазой.",
+      "sources": [
+        "http://www.africanews.com/2026/11/27/italy-not-informed-about-ukraine-drone-strike-on-russian-ships-in-libya/",
+        "https://cryptobriefing.com/houthi-missile-strike-injures-11-in-riyadh-financial-district/",
+        "http://www.africanews.com/2026/11/27/iran-denies-involvement-in-kuwait-strike-that-killed-two-italians/",
+        "https://www.al-monitor.com/originals/2026/11/us-military-repelled-drones-uk-airbase-month-ft-reports"
+      ]
+    },
+    "D7.3": {
+      "countries": [
+        "UA",
+        "LY",
+        "DZ"
+      ],
+      "basis": "Алжир осуждает «перекидывание» украинской войны в Ливию после потопления российского корабля в Бенгази.",
+      "sources": [
+        "http://www.africanews.com/2026/11/27/algeria-condemns-spillover-of-ukraine-war-into-libya/",
+        "http://www.africanews.com/2026/11/28/russian-flotilla-heading-to-libya-turns-around-after-warship-sunk-in-benghazi/"
+      ]
+    },
+    "D7.4": {
+      "countries": [
+        "KP",
+        "RU",
+        "UG",
+        "CD",
+        "AM"
+      ],
+      "basis": "Пауза поставок ракет КНДР России, вывод войск Уганды из ДРК, замена российских пограничников в Армении.",
+      "sources": [
+        "https://fakti.bg/en/world/1104771-north-korea-puts-the-brakes-on-military-aid-to-putin-halts-kn-23-missile-deliveries",
+        "http://www.africanews.com/2026/11/27/uganda-to-withdraw-troops-from-eastern-dr-congo-town-amid-diplomatic-spat/",
+        "https://www.kyivpost.com/post/91408"
+      ]
+    },
+    "D8.2": {
+      "countries": [
+        "AM",
+        "AZ",
+        "IL",
+        "PS"
+      ],
+      "basis": "Конституционная инициатива и транзитный маршрут Армения—Азербайджан, обмен заложниками Израиль—ХАМАС.",
+      "sources": [
+        "https://apnews.com/article/armenia-new-constitution-azerbaijan-karabakh-f912a60316e544dbabfba9a1aef4e887",
+        "https://www.euronews.com/2026/11/24/us-and-armenia-launch-trump-backed-regional-transit-route-as-baku-welcomes-move",
+        "https://www.wionews.com/world/-beginning-of-a-new-path-hostage-prisoner-swap-between-israel-hamas-to-take-place-monday-all-details-inside-1760292971752"
+      ]
+    },
+    "D8.4": {
+      "countries": [
+        "FR",
+        "SO"
+      ],
+      "basis": "Снижение числа участников протестов во Франции, предотвращённый риск голода в Байдоа.",
+      "sources": [
+        "https://www.danas.rs/svet/smanjen-broj-ucesnika-na-danasnjim-protestima-u-francuskoj-tvrdi-policija/",
+        "https://ftlsomalia.com/famine-risk-in-baidoa-averted-but-5-3-million-somalis-still-face-acute-food-insecurity/"
+      ]
+    },
+    "D9.1": {
+      "countries": [
+        "UG",
+        "GB"
+      ],
+      "basis": "Первые испытания мРНК-вакцины от Эболы в Уганде, почти двукратный рост госпитализаций от гриппа в Британии.",
+      "sources": [
+        "http://www.africanews.com/2026/11/28/uganda-launches-first-african-trial-of-mrna-bundibugyo-ebola-vaccine/",
+        "https://www.ladbible.com/news/uk-news/flu-cases-uk-hospital-admissions-spike-jenny-harries-460871-20261127"
+      ]
+    },
+    "D9.2": {
+      "countries": [
+        "RU",
+        "US"
+      ],
+      "basis": "60 банков из SWIFT в 22-м пакете ЕС, крупнейшее с 2024 года банкротство United Fidelity в США.",
+      "sources": [
+        "https://greekcitytimes.com/2026/11/24/eu-22nd-russia-sanctions-package-swift-banks-shadow-fleet-sports-ban/",
+        "https://www.scmp.com/news/world/united-states-canada/article/3376157/united-fidelity-bank-seized-biggest-us-bank-failure-2024"
+      ]
+    },
+    "D9.3": {
+      "countries": [
+        "IR",
+        "RU",
+        "DE"
+      ],
+      "basis": "Запрет на танкеры со страховкой РФ, горящий танкер в Ормузе, газовые хранилища Германии на 54,5 %.",
+      "sources": [
+        "https://www.bairdmaritime.com/security/incidents/piracy/eu-proposes-tanker-insurance-ban",
+        "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues",
+        "https://belta.by/world/view/v-germanii-uroven-zapolnenija-gazovyh-hranilisch-upal-do-545-protsenta-813118-2026/"
+      ]
+    },
+    "D9.4": {
+      "countries": [
+        "FR",
+        "DE",
+        "CA"
+      ],
+      "basis": "Редкоземельный запас Франции, газовые хранилища Германии, нефтяная рента Альберты.",
+      "sources": [
+        "https://uza.uz/oz/posts/fransiya-nodir-yer-unsurlari-zaxirasini-yaratadi_946357",
+        "https://belta.by/world/view/v-germanii-uroven-zapolnenija-gazovyh-hranilisch-upal-do-545-protsenta-813118-2026/",
+        "https://www.cbc.ca/news/canada/edmonton/q2-fiscal-update-alberta-9.7437528"
+      ]
+    },
+    "D9.5": {
+      "countries": [
+        "GB",
+        "UA",
+        "MD",
+        "FR"
+      ],
+      "basis": "Резервисты Британии, лагеря для военнопленных в Украине, вербовка наёмников в Молдове, французские войска.",
+      "sources": [
+        "https://defence24.com/armed-forces/britain-prepares-100000-former-soldiers-for-war-nato-exercise-planned-for-2027",
+        "https://mezha.net/eng/news/mezha-d212361b83617aadc2d1d9cf_cabinet_of_ministers/",
+        "https://ziare.com/transnistria/rusia-cauta-in-moldova-mercenari-pentru-reaprovizionarea-frontului-2049886"
+      ]
+    },
+    "D9.6a": {
+      "countries": [
+        "UA",
+        "GE"
+      ],
+      "basis": "Украина ограничивает освещение российских ударов, сотни нарушений против медиа в Грузии.",
+      "sources": [
+        "https://www.france24.com/en/ukraine-restricts-reporting-on-impact-of-russian-strikes",
+        "https://civil.ge/archives/762252"
+      ]
+    },
+    "D9.7": {
+      "countries": [
+        "SS",
+        "AM",
+        "AZ"
+      ],
+      "basis": "Снятие ЧП в Южном Судане, мирные шаги Армении—Азербайджана (транзитный маршрут, конституционная инициатива).",
+      "sources": [
+        "http://www.africanews.com/2026/11/27/south-sudans-president-lifts-state-of-emergency-in-four-regions-ahead-of-polls/",
+        "https://en.apa.az/foreign-policy/pashinyan-promises-to-sign-peace-agreement-with-azerbaijan-after-adoption-of-new-constitution-537866",
+        "https://www.euronews.com/2026/11/24/us-and-armenia-launch-trump-backed-regional-transit-route-as-baku-welcomes-move"
+      ]
+    }
+  }
+}

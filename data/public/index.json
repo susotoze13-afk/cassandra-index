@@ -9259,6 +9259,764 @@
           "methodology": "4.0"
         }
       ]
+    },
+    {
+      "week": "2026-11-29",
+      "published": "2026-11-29",
+      "through": "2026-11-29",
+      "methodology": "4.0",
+      "regions_taxonomy": "2.0",
+      "data_state": "published",
+      "index": 64,
+      "delta": -2,
+      "state": "very",
+      "q": 1,
+      "confidence": "full",
+      "coverage_criteria": {
+        "covered": 46,
+        "total": 46
+      },
+      "regions": [
+        {
+          "id": "russia-belarus",
+          "index": 64.7,
+          "delta": -2.2,
+          "background": false,
+          "signals": 9
+        },
+        {
+          "id": "ukraine-moldova",
+          "index": 66.2,
+          "delta": -0.8,
+          "background": false,
+          "signals": 9
+        },
+        {
+          "id": "baltic",
+          "index": 65.1,
+          "delta": -1.8,
+          "background": false,
+          "signals": 3
+        },
+        {
+          "id": "balkans",
+          "index": 64.8,
+          "delta": -0.8,
+          "background": false,
+          "signals": 3
+        },
+        {
+          "id": "eu-north-europe",
+          "index": 67.6,
+          "delta": -0.4,
+          "background": false,
+          "signals": 12
+        },
+        {
+          "id": "south-caucasus",
+          "index": 63.6,
+          "delta": -2.7,
+          "background": false,
+          "signals": 6
+        },
+        {
+          "id": "central-asia",
+          "index": 65.1,
+          "delta": -0.5,
+          "background": false,
+          "signals": 2
+        },
+        {
+          "id": "east-asia",
+          "index": 64.6,
+          "delta": -2.1,
+          "background": false,
+          "signals": 8
+        },
+        {
+          "id": "middle-east",
+          "index": 65.2,
+          "delta": -3.5,
+          "background": false,
+          "signals": 11
+        },
+        {
+          "id": "north-america",
+          "index": 65.2,
+          "delta": -0.6,
+          "background": false,
+          "signals": 7
+        },
+        {
+          "id": "south-asia",
+          "index": 64.4,
+          "delta": -1.5,
+          "background": false,
+          "signals": 3
+        },
+        {
+          "id": "africa",
+          "index": 64.7,
+          "delta": -1.6,
+          "background": false,
+          "signals": 12
+        }
+      ],
+      "precursor": {
+        "value": 46,
+        "signaling_subgroups": 7
+      },
+      "precursor_present": true,
+      "drivers": [
+        {
+          "label": {
+            "ru": "Морская блокада Ирана: США выводят суда из строя, Тегеран торгуется Ормузом",
+            "en": "US naval blockade of Iran: ships disabled, Tehran bargains with Hormuz"
+          },
+          "contribution": "high"
+        },
+        {
+          "label": {
+            "ru": "22-й пакет санкций ЕС: 60 банков из SWIFT, запрет на танкеры со страховкой РФ",
+            "en": "EU 22nd sanctions package: 60 banks off SWIFT, ban on Russia-insured tankers"
+          },
+          "contribution": "high"
+        },
+        {
+          "label": {
+            "ru": "Война выходит за пределы театра: удар Украины по российским судам в Ливии",
+            "en": "War spills beyond the theatre: Ukraine strikes Russian ships in Libya"
+          },
+          "contribution": "high"
+        }
+      ],
+      "driver_breakdown": [
+        {
+          "id": "D1",
+          "name": {
+            "ru": "Д1. Военная активность",
+            "en": "D1. Military activity"
+          },
+          "score": 0.421,
+          "confidence": "medium",
+          "weight": 0.1175,
+          "weight_effective": 0.126,
+          "covered": {
+            "criteria": 6,
+            "total": 6
+          },
+          "contribution_pp": 8.6,
+          "top_criteria": [
+            {
+              "id": "D1.4",
+              "name": {
+                "ru": "Актуальные боевые действия",
+                "en": "Active hostilities"
+              },
+              "dir": "esc",
+              "value": 1,
+              "contribution": 0.2,
+              "share": 0.266
+            },
+            {
+              "id": "D1.6",
+              "name": {
+                "ru": "Разведение сил",
+                "en": "Drawdown of forces"
+              },
+              "dir": "deesc",
+              "value": 0.33,
+              "contribution": -0.165,
+              "share": -0.22
+            },
+            {
+              "id": "D1.5",
+              "name": {
+                "ru": "Развёртывание стратегических систем",
+                "en": "Deployment of strategic systems"
+              },
+              "dir": "esc",
+              "value": 0.67,
+              "contribution": 0.134,
+              "share": 0.178
+            }
+          ]
+        },
+        {
+          "id": "D2",
+          "name": {
+            "ru": "Д2. Ядерная сигнальная активность",
+            "en": "D2. Nuclear signaling activity"
+          },
+          "score": 0.533,
+          "confidence": "medium",
+          "weight": 0.1175,
+          "weight_effective": 0.126,
+          "covered": {
+            "criteria": 5,
+            "total": 5
+          },
+          "contribution_pp": 10.8,
+          "top_criteria": [
+            {
+              "id": "D2.2",
+              "name": {
+                "ru": "Смена доктрины и договоров",
+                "en": "Doctrine and treaty shifts"
+              },
+              "dir": "esc",
+              "value": 1,
+              "contribution": 0.25,
+              "share": 0.469
+            },
+            {
+              "id": "D2.3",
+              "name": {
+                "ru": "Технические ядерные сигналы",
+                "en": "Technical nuclear signals"
+              },
+              "dir": "esc",
+              "value": 0.8,
+              "contribution": 0.2,
+              "share": 0.376
+            },
+            {
+              "id": "D2.1",
+              "name": {
+                "ru": "Публичные ядерные угрозы",
+                "en": "Public nuclear threats"
+              },
+              "dir": "esc",
+              "value": 0.33,
+              "contribution": 0.083,
+              "share": 0.155
+            }
+          ]
+        },
+        {
+          "id": "D3",
+          "name": {
+            "ru": "Д3. Дипломатическая эскалация и деэскалация",
+            "en": "D3. Diplomatic escalation and de-escalation"
+          },
+          "score": 0.323,
+          "confidence": "medium",
+          "weight": 0.1175,
+          "weight_effective": 0.126,
+          "covered": {
+            "criteria": 5,
+            "total": 5
+          },
+          "contribution_pp": 6.6,
+          "top_criteria": [
+            {
+              "id": "D3.3",
+              "name": {
+                "ru": "Санкции и международно-правовые решения",
+                "en": "Sanctions and legal measures"
+              },
+              "dir": "esc",
+              "value": 0.8,
+              "contribution": 0.267,
+              "share": 0.252
+            },
+            {
+              "id": "D3.2",
+              "name": {
+                "ru": "Ультиматумы",
+                "en": "Ultimatums"
+              },
+              "dir": "esc",
+              "value": 0.67,
+              "contribution": 0.223,
+              "share": 0.211
+            },
+            {
+              "id": "D3.5",
+              "name": {
+                "ru": "Гуманитарные договорённости",
+                "en": "Humanitarian arrangements"
+              },
+              "dir": "deesc",
+              "value": 0.8,
+              "contribution": -0.2,
+              "share": -0.189
+            }
+          ]
+        },
+        {
+          "id": "D4",
+          "name": {
+            "ru": "Д4. Экономические индикаторы конфликта",
+            "en": "D4. Economic indicators of conflict"
+          },
+          "score": 0.354,
+          "confidence": "high",
+          "weight": 0.1175,
+          "weight_effective": 0.18,
+          "covered": {
+            "criteria": 6,
+            "total": 6
+          },
+          "contribution_pp": 10.3,
+          "top_criteria": [
+            {
+              "id": "D4.5",
+              "name": {
+                "ru": "Снятие экономических ограничений",
+                "en": "Easing of economic restrictions"
+              },
+              "dir": "deesc",
+              "value": 0.6,
+              "contribution": -0.3,
+              "share": -0.314
+            },
+            {
+              "id": "D4.1",
+              "name": {
+                "ru": "Новые санкции и контрсанкции",
+                "en": "New sanctions and countersanctions"
+              },
+              "dir": "esc",
+              "value": 0.8,
+              "contribution": 0.16,
+              "share": 0.168
+            },
+            {
+              "id": "D4.4",
+              "name": {
+                "ru": "Конфискации и блокировка торговли",
+                "en": "Asset seizures and trade blockage"
+              },
+              "dir": "esc",
+              "value": 0.8,
+              "contribution": 0.16,
+              "share": 0.168
+            }
+          ]
+        },
+        {
+          "id": "D5",
+          "name": {
+            "ru": "Д5. Информационная и киберсфера",
+            "en": "D5. Information and cyber sphere"
+          },
+          "score": 0.667,
+          "confidence": "medium",
+          "weight": 0.1175,
+          "weight_effective": 0.126,
+          "covered": {
+            "criteria": 4,
+            "total": 4
+          },
+          "contribution_pp": 13.6,
+          "top_criteria": [
+            {
+              "id": "D5.2",
+              "name": {
+                "ru": "Кибероперации",
+                "en": "Cyber operations"
+              },
+              "dir": "esc",
+              "value": 1,
+              "contribution": 0.333,
+              "share": 0.5
+            },
+            {
+              "id": "D5.1",
+              "name": {
+                "ru": "Эскалация военной риторики",
+                "en": "Escalation of war rhetoric"
+              },
+              "dir": "esc",
+              "value": 0.67,
+              "contribution": 0.223,
+              "share": 0.335
+            },
+            {
+              "id": "D5.3",
+              "name": {
+                "ru": "Дезинформационные кампании",
+                "en": "Disinformation campaigns"
+              },
+              "dir": "esc",
+              "value": 0.33,
+              "contribution": 0.11,
+              "share": 0.165
+            }
+          ]
+        },
+        {
+          "id": "D6",
+          "name": {
+            "ru": "Д6. Мобилизация общества",
+            "en": "D6. Societal mobilization"
+          },
+          "score": 0,
+          "confidence": "medium",
+          "weight": 0.1175,
+          "weight_effective": 0.126,
+          "covered": {
+            "criteria": 4,
+            "total": 4
+          },
+          "contribution_pp": 0,
+          "top_criteria": [
+            {
+              "id": "D6.4",
+              "name": {
+                "ru": "Отмена мобилизационных мер",
+                "en": "Rollback of mobilisation measures"
+              },
+              "dir": "deesc",
+              "value": 1,
+              "contribution": -0.5,
+              "share": -0.694
+            },
+            {
+              "id": "D6.1",
+              "name": {
+                "ru": "Военное положение и мобилизация",
+                "en": "Martial law and mobilisation"
+              },
+              "dir": "esc",
+              "value": 0.33,
+              "contribution": 0.11,
+              "share": 0.153
+            },
+            {
+              "id": "D6.2",
+              "name": {
+                "ru": "Эвакуация населения",
+                "en": "Evacuation of population"
+              },
+              "dir": "esc",
+              "value": 0.33,
+              "contribution": 0.11,
+              "share": 0.153
+            }
+          ]
+        },
+        {
+          "id": "D7",
+          "name": {
+            "ru": "Д7. Распространение и вовлечение третьих сторон",
+            "en": "D7. Proliferation and third-party involvement"
+          },
+          "score": 0.598,
+          "confidence": "medium",
+          "weight": 0.1175,
+          "weight_effective": 0.126,
+          "covered": {
+            "criteria": 4,
+            "total": 4
+          },
+          "contribution_pp": 12.2,
+          "top_criteria": [
+            {
+              "id": "D7.4",
+              "name": {
+                "ru": "Выход третьих сторон",
+                "en": "Withdrawal of third parties"
+              },
+              "dir": "deesc",
+              "value": 0.67,
+              "contribution": -0.335,
+              "share": -0.264
+            },
+            {
+              "id": "D7.2",
+              "name": {
+                "ru": "Атаки за пределами театра",
+                "en": "Attacks beyond the theatre"
+              },
+              "dir": "esc",
+              "value": 1,
+              "contribution": 0.333,
+              "share": 0.263
+            },
+            {
+              "id": "D7.3",
+              "name": {
+                "ru": "Новые фронты",
+                "en": "New fronts"
+              },
+              "dir": "esc",
+              "value": 1,
+              "contribution": 0.333,
+              "share": 0.263
+            }
+          ]
+        },
+        {
+          "id": "D8",
+          "name": {
+            "ru": "Д8. Подтверждённые деэскалирующие исходы",
+            "en": "D8. Confirmed de-escalating outcomes"
+          },
+          "score": 0.25,
+          "confidence": "medium",
+          "weight": 0.1175,
+          "weight_effective": null,
+          "covered": {
+            "criteria": 4,
+            "total": 4
+          },
+          "contribution_pp": -2.9,
+          "top_criteria": [
+            {
+              "id": "D8.2",
+              "name": {
+                "ru": "Мирные договорённости",
+                "en": "Peace arrangements"
+              },
+              "dir": "deesc",
+              "value": 0.67,
+              "contribution": 0.168,
+              "share": 0.67
+            },
+            {
+              "id": "D8.4",
+              "name": {
+                "ru": "Снижение интенсивности событий",
+                "en": "Sustained drop in event intensity"
+              },
+              "dir": "deesc",
+              "value": 0.33,
+              "contribution": 0.083,
+              "share": 0.33
+            }
+          ]
+        },
+        {
+          "id": "D9",
+          "name": {
+            "ru": "Д9. Косвенные индикаторы подготовки",
+            "en": "D9. Indirect preparation indicators"
+          },
+          "score": 0.459,
+          "confidence": "medium",
+          "weight": 0.06,
+          "weight_effective": 0.064,
+          "covered": {
+            "criteria": 8,
+            "total": 8
+          },
+          "contribution_pp": 4.8,
+          "top_criteria": [
+            {
+              "id": "D9.2",
+              "name": {
+                "ru": "Финансовая изоляция",
+                "en": "Financial isolation"
+              },
+              "dir": "esc",
+              "value": 0.67,
+              "contribution": 0.084,
+              "share": 0.183
+            },
+            {
+              "id": "D9.3",
+              "name": {
+                "ru": "Транспорт и страхование",
+                "en": "Transport and insurance"
+              },
+              "dir": "esc",
+              "value": 0.67,
+              "contribution": 0.084,
+              "share": 0.183
+            },
+            {
+              "id": "D9.4",
+              "name": {
+                "ru": "Стратегическое накопление",
+                "en": "Strategic stockpiling"
+              },
+              "dir": "esc",
+              "value": 0.67,
+              "contribution": 0.084,
+              "share": 0.183
+            }
+          ]
+        }
+      ],
+      "waterfall": {
+        "from": {
+          "week": "2026-11-22",
+          "index": 66
+        },
+        "to": {
+          "week": "2026-11-29",
+          "index": 64
+        },
+        "steps": [
+          {
+            "driver": "D1",
+            "contribution_pp": -1.3
+          },
+          {
+            "driver": "D2",
+            "contribution_pp": 2.6
+          },
+          {
+            "driver": "D3",
+            "contribution_pp": 0
+          },
+          {
+            "driver": "D4",
+            "contribution_pp": -5.5
+          },
+          {
+            "driver": "D5",
+            "contribution_pp": 2.9
+          },
+          {
+            "driver": "D6",
+            "contribution_pp": -2.9
+          },
+          {
+            "driver": "D7",
+            "contribution_pp": 1.2
+          },
+          {
+            "driver": "D8",
+            "contribution_pp": -1.8
+          },
+          {
+            "driver": "D9",
+            "contribution_pp": 1.4
+          }
+        ],
+        "residual_pp": 1.4,
+        "residual_reason": "saturation-inertia-coverage-rounding"
+      },
+      "what_would_change": {
+        "state": "very",
+        "thresholds": {
+          "down": {
+            "state": "danger",
+            "index": 61,
+            "gap_pp": -3
+          },
+          "up": {
+            "state": "critical",
+            "index": 81,
+            "gap_pp": 17
+          }
+        },
+        "criteria": [
+          {
+            "id": "D4.5",
+            "name": {
+              "ru": "Снятие экономических ограничений",
+              "en": "Easing of economic restrictions"
+            },
+            "driver": "D4",
+            "dir": "deesc",
+            "value": 0,
+            "impact_pp": 5.4,
+            "effect": "up",
+            "crosses_state": false,
+            "breaks_driver": false
+          },
+          {
+            "id": "D5.2",
+            "name": {
+              "ru": "Кибероперации",
+              "en": "Cyber operations"
+            },
+            "driver": "D5",
+            "dir": "esc",
+            "value": 0,
+            "impact_pp": -4.6,
+            "effect": "down",
+            "crosses_state": true,
+            "breaks_driver": false
+          },
+          {
+            "id": "D7.2",
+            "name": {
+              "ru": "Атаки за пределами театра",
+              "en": "Attacks beyond the theatre"
+            },
+            "driver": "D7",
+            "dir": "esc",
+            "value": 0,
+            "impact_pp": -4.6,
+            "effect": "down",
+            "crosses_state": true,
+            "breaks_driver": false
+          }
+        ],
+        "method": "criterion-zeroed"
+      },
+      "sources": {
+        "count": 158,
+        "clusters": 3,
+        "state_affiliated": 19
+      },
+      "trend": [
+        {
+          "date": "2026-09-13",
+          "value": 43,
+          "methodology": "4.0"
+        },
+        {
+          "date": "2026-09-20",
+          "value": 56,
+          "methodology": "4.0"
+        },
+        {
+          "date": "2026-09-27",
+          "value": 47,
+          "methodology": "4.0"
+        },
+        {
+          "date": "2026-10-04",
+          "value": 46,
+          "methodology": "4.0"
+        },
+        {
+          "date": "2026-10-11",
+          "value": 56,
+          "methodology": "4.0"
+        },
+        {
+          "date": "2026-10-18",
+          "value": 64,
+          "methodology": "4.0"
+        },
+        {
+          "date": "2026-10-25",
+          "value": 68,
+          "methodology": "4.0"
+        },
+        {
+          "date": "2026-11-01",
+          "value": 72,
+          "methodology": "4.0"
+        },
+        {
+          "date": "2026-11-08",
+          "value": 69,
+          "methodology": "4.0"
+        },
+        {
+          "date": "2026-11-15",
+          "value": 64,
+          "methodology": "4.0"
+        },
+        {
+          "date": "2026-11-22",
+          "value": 66,
+          "methodology": "4.0"
+        },
+        {
+          "date": "2026-11-29",
+          "value": 64,
+          "methodology": "4.0"
+        }
+      ]
     }
   ]
 }
