@@ -287,12 +287,12 @@ test('data/public/forecast-ledger.json опубликован и несёт сх
   assert.equal(ledger.license.name, 'CC BY 4.0');
   assert.ok(ledger.entries.length >= 1);
   assert.ok(ledger.misses.length >= 1, 'журнал без промахов бессмысленен (R24.1)');
-  // Baseline — только цепочка RECALC_WEEKS: 13 недель 09-06…11-29, разрыв методик
+  // Baseline — только цепочка RECALC_WEEKS: 14 недель 09-06…12-06, разрыв методик
   // 08-23→08-30 в журнал не попадает.
   const baseline = ledger.entries.filter((e) => e.kind === 'baseline');
-  assert.equal(baseline.length, 13);
+  assert.equal(baseline.length, 14);
   assert.equal(baseline[0].week, '2026-09-06');
-  assert.equal(baseline[baseline.length - 1].week, '2026-11-29');
+  assert.equal(baseline[baseline.length - 1].week, '2026-12-06');
   assert.ok(!ledger.entries.some((e) => e.week < '2026-09-06'));
   assert.ok(!ledger.misses.some((m) => m.week === '2026-08-30'));
   assert.ok(!ledger.entries.some((e) => e.week === '2026-08-30'));
