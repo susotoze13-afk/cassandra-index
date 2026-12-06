@@ -1066,53 +1066,7 @@
         }
       ]
     },
-    "D6.2": {
-      "covered": true,
-      "regions": [
-        "africa",
-        "middle-east",
-        "russia-belarus",
-        "east-asia"
-      ],
-      "value": 0.33,
-      "sources": [
-        {
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores",
-          "date": "2026-12-06",
-          "cluster": "A-mainstream",
-          "type": "secondary",
-          "state_affiliated": false
-        },
-        {
-          "url": "https://allafrica.com/stories/202612050099.html",
-          "date": "2026-12-05",
-          "cluster": "A-mainstream",
-          "type": "secondary",
-          "state_affiliated": false
-        },
-        {
-          "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
-          "date": "2026-12-05",
-          "cluster": "A-mainstream",
-          "type": "secondary",
-          "state_affiliated": false
-        },
-        {
-          "url": "https://www.scmp.com/news/world/middle-east/article/3376988/gaza-floods-increase-health-risks-tent-families",
-          "date": "2026-12-05",
-          "cluster": "A-mainstream",
-          "type": "secondary",
-          "state_affiliated": false
-        },
-        {
-          "url": "https://en.defence-ua.com/news/even_north_korea_has_upgraded_its_su_25s_to_carry_storm_shadow_clone_cruise_missile_while_russia_has_failed_to_do_the_same-20598.html",
-          "date": "2026-11-30",
-          "cluster": "A-mainstream",
-          "type": "OSINT",
-          "state_affiliated": false
-        }
-      ]
-    },
+    "D6.2": null,
     "D6.3": {
       "covered": true,
       "regions": [
@@ -1480,13 +1434,6 @@
       "value": 0.33,
       "sources": [
         {
-          "url": "https://www.scmp.com/sport/hong-kong/article/3377001/siobhan-haughey-shakes-flu-qualifies-womens-200m-freestyle-final-beijing",
-          "date": "2026-12-06",
-          "cluster": "A-mainstream",
-          "type": "secondary",
-          "state_affiliated": false
-        },
-        {
           "url": "https://www.yahoo.com/news/world/articles/heavy-casualties-ukrainian-drones-strike-161400141.html",
           "date": "2026-12-05",
           "cluster": "A-mainstream",
@@ -1739,7 +1686,7 @@
     },
     "D6": {
       "level": "medium",
-      "reason": "Покрыто 4 из 4; мобилизация и гуманитарные шаги подтверждены, часть источников — стороны конфликтов."
+      "reason": "Покрыто 3 из 4; мобилизация и гуманитарные шаги подтверждены, часть источников — стороны конфликтов."
     },
     "D7": {
       "level": "medium",
@@ -1755,7 +1702,8 @@
     }
   },
   "blindReasons": {
-    "D9.6b": "searched-none"
+    "D9.6b": "searched-none",
+    "D6.2": "searched-none"
   },
   "sources": [
     {
@@ -3079,21 +3027,6 @@
       "origin": "collected-in-week"
     },
     {
-      "id": "en-12-06-2",
-      "title": {
-        "ru": "Даже Северная Корея модернизировала свои Су-25 для носителей копий крылатых ракет Storm Shadow, а России это не удалось",
-        "en": "Even North Korea Has Upgraded Its Su-25s to Carry Storm Shadow Clone Cruise Missile, While russia Has Failed to Do the Same"
-      },
-      "domain": "en.defence-ua.com",
-      "url": "https://en.defence-ua.com/news/even_north_korea_has_upgraded_its_su_25s_to_carry_storm_shadow_clone_cruise_missile_while_russia_has_failed_to_do_the_same-20598.html",
-      "publication_date": "2026-11-30",
-      "accessed_date": "2026-12-06",
-      "source_type": "OSINT",
-      "cluster_id": "A-mainstream",
-      "state_affiliated": false,
-      "origin": "collected-in-week"
-    },
-    {
       "id": "civil-12-06-2",
       "title": {
         "ru": "Ещё одна группа проевропейских протестующих и участников демонстраций 4 октября вышли из тюрьмы",
@@ -3259,21 +3192,6 @@
       "origin": "collected-in-week"
     },
     {
-      "id": "scmp-12-06-10",
-      "title": {
-        "ru": "Шивон Хоги оправилась от гриппа и вышла в финал на 200 м вольным стилем среди женщин в Пекине",
-        "en": "Siobhan Haughey shakes off flu, qualifies for women’s 200m freestyle final in Beijing"
-      },
-      "domain": "scmp.com",
-      "url": "https://www.scmp.com/sport/hong-kong/article/3377001/siobhan-haughey-shakes-flu-qualifies-womens-200m-freestyle-final-beijing",
-      "publication_date": "2026-12-06",
-      "accessed_date": "2026-12-06",
-      "source_type": "secondary",
-      "cluster_id": "A-mainstream",
-      "state_affiliated": false,
-      "origin": "collected-in-week"
-    },
-    {
       "id": "yahoo-12-06-3",
       "title": {
         "ru": "«Тяжёлые потери»: украинские дроны в третий раз ударили по российской базе «Рубикон» — видео",
@@ -3409,5 +3327,16 @@
       "origin": "collected-in-week"
     }
   ],
-  "rejected": []
+  "rejected": [
+    {
+      "url": "https://en.defence-ua.com/news/even_north_korea_has_upgraded_its_su_25s_to_carry_storm_shadow_clone_cruise_missile_while_russia_has_failed_to_do_the_same-20598.html",
+      "date": "2026-11-30",
+      "reason": "wrong-criterion"
+    },
+    {
+      "url": "https://www.scmp.com/sport/hong-kong/article/3377001/siobhan-haughey-shakes-flu-qualifies-womens-200m-freestyle-final-beijing",
+      "date": "2026-12-06",
+      "reason": "wrong-criterion"
+    }
+  ]
 }

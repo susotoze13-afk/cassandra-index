@@ -3,11 +3,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   var s = window.CI_DATA.snapshots["2026-12-06"] = window.CI_DATA.snapshots["2026-12-06"] || {};
   s.regions = {
   "russia-belarus": {
-    "index": 59.5,
-    "delta": -5.2,
+    "index": 59.2,
+    "delta": -5.5,
     "status": "danger",
     "background": false,
-    "signals": 15
+    "signals": 14
   },
   "ukraine-moldova": {
     "index": 60.3,
@@ -31,43 +31,43 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "signals": 3
   },
   "eu-north-europe": {
-    "index": 60.8,
-    "delta": -6.8,
+    "index": 60.5,
+    "delta": -7.1,
     "status": "very",
     "background": false,
-    "signals": 11
+    "signals": 10
   },
   "south-caucasus": {
-    "index": 59.8,
-    "delta": -3.8,
+    "index": 59.7,
+    "delta": -3.9,
     "status": "danger",
     "background": false,
     "signals": 5
   },
   "central-asia": {
-    "index": 60.4,
-    "delta": -4.7,
+    "index": 60.5,
+    "delta": -4.6,
     "status": "very",
     "background": false,
     "signals": 2
   },
   "east-asia": {
-    "index": 61.6,
-    "delta": -3,
+    "index": 61.3,
+    "delta": -3.3,
     "status": "very",
     "background": false,
-    "signals": 5
+    "signals": 4
   },
   "middle-east": {
-    "index": 62.9,
-    "delta": -2.1,
+    "index": 62.6,
+    "delta": -2.4,
     "status": "very",
     "background": false,
-    "signals": 15
+    "signals": 14
   },
   "north-america": {
-    "index": 60.7,
-    "delta": -4.3,
+    "index": 60.8,
+    "delta": -4.2,
     "status": "very",
     "background": false,
     "signals": 3
@@ -80,11 +80,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "signals": 6
   },
   "africa": {
-    "index": 61.4,
-    "delta": -3.3,
+    "index": 61.2,
+    "delta": -3.5,
     "status": "very",
     "background": false,
-    "signals": 7
+    "signals": 6
   }
 };
 })();

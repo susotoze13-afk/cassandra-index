@@ -3,7 +3,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   var s = window.CI_DATA.snapshots["2026-12-06"] = window.CI_DATA.snapshots["2026-12-06"] || {};
   s.countries = {
   "total": 152,
-  "published": 32,
+  "published": 31,
   "rows": {
     "AZ": {
       "index": 60.3,
@@ -83,8 +83,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "GE": {
-      "index": 59.8,
-      "delta": -4.7,
+      "index": 59.7,
+      "delta": -4.8,
       "background": false,
       "region": "south-caucasus",
       "signals": 4,
@@ -149,22 +149,22 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "KP": {
-      "index": 60.9,
-      "delta": -2.4,
+      "index": 60.7,
+      "delta": -2.6,
       "background": false,
       "region": "east-asia",
-      "signals": 2,
+      "signals": 1,
       "name": {
         "ru": "КНДР",
         "en": "North Korea"
       }
     },
     "KR": {
-      "index": 60.9,
-      "delta": -3.7,
+      "index": 60.7,
+      "delta": -3.9,
       "background": false,
       "region": "east-asia",
-      "signals": 2,
+      "signals": 1,
       "name": {
         "ru": "Республика Корея",
         "en": "South Korea"
@@ -226,25 +226,14 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "PS": {
-      "index": 61.1,
-      "delta": -3.5,
+      "index": 60.9,
+      "delta": -3.7,
       "background": false,
       "region": "middle-east",
-      "signals": 2,
+      "signals": 1,
       "name": {
         "ru": "Палестина",
         "en": "Palestinian Territory"
-      }
-    },
-    "PT": {
-      "index": 60.7,
-      "delta": -6.9,
-      "background": false,
-      "region": "eu-north-europe",
-      "signals": 1,
-      "name": {
-        "ru": "Португалия",
-        "en": "Portugal"
       }
     },
     "QA": {
@@ -270,11 +259,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "RU": {
-      "index": 59.4,
-      "delta": -5.3,
+      "index": 59.2,
+      "delta": -5.5,
       "background": false,
       "region": "russia-belarus",
-      "signals": 14,
+      "signals": 13,
       "name": {
         "ru": "Россия",
         "en": "Russia"
@@ -292,11 +281,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "SD": {
-      "index": 61.6,
-      "delta": -3.1,
+      "index": 61.4,
+      "delta": -3.3,
       "background": false,
       "region": "africa",
-      "signals": 5,
+      "signals": 4,
       "name": {
         "ru": "Судан",
         "en": "Sudan"
@@ -336,8 +325,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "US": {
-      "index": 60.7,
-      "delta": -4.3,
+      "index": 60.8,
+      "delta": -4.2,
       "background": false,
       "region": "north-america",
       "signals": 3,
@@ -347,8 +336,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "UZ": {
-      "index": 60.7,
-      "delta": -4.4,
+      "index": 60.8,
+      "delta": -4.3,
       "background": false,
       "region": "central-asia",
       "signals": 1,

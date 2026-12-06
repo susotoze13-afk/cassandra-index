@@ -2,8 +2,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
 (function () {
   var s = window.CI_DATA.snapshots["2026-12-06"] = window.CI_DATA.snapshots["2026-12-06"] || {};
   s.regions["east-asia"] = {
-  "index": 61.6,
-  "delta": -3,
+  "index": 61.3,
+  "delta": -3.3,
   "status": "very",
   "background": false,
   "confidence": "medium",

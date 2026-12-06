@@ -13,7 +13,7 @@
   "methodology": "4.0",
   "countries": {
     "total": 152,
-    "published": 32,
+    "published": 31,
     "rows": {
       "AZ": {
         "index": 60.3,
@@ -65,8 +65,8 @@
         "signals": 1
       },
       "GE": {
-        "index": 59.8,
-        "delta": -4.7,
+        "index": 59.7,
+        "delta": -4.8,
         "background": false,
         "region": "south-caucasus",
         "signals": 4
@@ -107,18 +107,18 @@
         "signals": 1
       },
       "KP": {
-        "index": 60.9,
-        "delta": -2.4,
+        "index": 60.7,
+        "delta": -2.6,
         "background": false,
         "region": "east-asia",
-        "signals": 2
+        "signals": 1
       },
       "KR": {
-        "index": 60.9,
-        "delta": -3.7,
+        "index": 60.7,
+        "delta": -3.9,
         "background": false,
         "region": "east-asia",
-        "signals": 2
+        "signals": 1
       },
       "KZ": {
         "index": 60.3,
@@ -156,17 +156,10 @@
         "signals": 2
       },
       "PS": {
-        "index": 61.1,
-        "delta": -3.5,
+        "index": 60.9,
+        "delta": -3.7,
         "background": false,
         "region": "middle-east",
-        "signals": 2
-      },
-      "PT": {
-        "index": 60.7,
-        "delta": -6.9,
-        "background": false,
-        "region": "eu-north-europe",
         "signals": 1
       },
       "QA": {
@@ -184,11 +177,11 @@
         "signals": 1
       },
       "RU": {
-        "index": 59.4,
-        "delta": -5.3,
+        "index": 59.2,
+        "delta": -5.5,
         "background": false,
         "region": "russia-belarus",
-        "signals": 14
+        "signals": 13
       },
       "SA": {
         "index": 60.6,
@@ -198,11 +191,11 @@
         "signals": 4
       },
       "SD": {
-        "index": 61.6,
-        "delta": -3.1,
+        "index": 61.4,
+        "delta": -3.3,
         "background": false,
         "region": "africa",
-        "signals": 5
+        "signals": 4
       },
       "TR": {
         "index": 60.6,
@@ -226,15 +219,15 @@
         "signals": 12
       },
       "US": {
-        "index": 60.7,
-        "delta": -4.3,
+        "index": 60.8,
+        "delta": -4.2,
         "background": false,
         "region": "north-america",
         "signals": 3
       },
       "UZ": {
-        "index": 60.7,
-        "delta": -4.4,
+        "index": 60.8,
+        "delta": -4.3,
         "background": false,
         "region": "central-asia",
         "signals": 1

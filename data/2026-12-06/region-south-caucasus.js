@@ -2,8 +2,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
 (function () {
   var s = window.CI_DATA.snapshots["2026-12-06"] = window.CI_DATA.snapshots["2026-12-06"] || {};
   s.regions["south-caucasus"] = {
-  "index": 59.8,
-  "delta": -3.8,
+  "index": 59.7,
+  "delta": -3.9,
   "status": "danger",
   "background": false,
   "confidence": "medium",

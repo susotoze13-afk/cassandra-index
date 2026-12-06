@@ -23,27 +23,28 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   "signalingSubgroups": 7
 };
   s.coverageCriteria = {
-  "covered": 45,
+  "covered": 44,
   "total": 46,
   "uncovered": [
+    "D6.2",
     "D9.6b"
   ]
 };
   s.recalc = {
-  "at": "2026-12-06T07:46:29.788Z",
+  "at": "2026-12-06T08:01:44.809Z",
   "reason": "Еженедельный пересчёт",
-  "previous": 64,
+  "previous": 61,
   "methodologyBefore": "4.0",
   "methodologyAfter": "4.0",
   "approvedBy": "Editor-in-Chief"
 };
   s.regions = {
   "russia-belarus": {
-    "index": 59.5,
-    "delta": -5.2,
+    "index": 59.2,
+    "delta": -5.5,
     "status": "danger",
     "background": false,
-    "signals": 15
+    "signals": 14
   },
   "ukraine-moldova": {
     "index": 60.3,
@@ -67,43 +68,43 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "signals": 3
   },
   "eu-north-europe": {
-    "index": 60.8,
-    "delta": -6.8,
+    "index": 60.5,
+    "delta": -7.1,
     "status": "very",
     "background": false,
-    "signals": 11
+    "signals": 10
   },
   "south-caucasus": {
-    "index": 59.8,
-    "delta": -3.8,
+    "index": 59.7,
+    "delta": -3.9,
     "status": "danger",
     "background": false,
     "signals": 5
   },
   "central-asia": {
-    "index": 60.4,
-    "delta": -4.7,
+    "index": 60.5,
+    "delta": -4.6,
     "status": "very",
     "background": false,
     "signals": 2
   },
   "east-asia": {
-    "index": 61.6,
-    "delta": -3,
+    "index": 61.3,
+    "delta": -3.3,
     "status": "very",
     "background": false,
-    "signals": 5
+    "signals": 4
   },
   "middle-east": {
-    "index": 62.9,
-    "delta": -2.1,
+    "index": 62.6,
+    "delta": -2.4,
     "status": "very",
     "background": false,
-    "signals": 15
+    "signals": 14
   },
   "north-america": {
-    "index": 60.7,
-    "delta": -4.3,
+    "index": 60.8,
+    "delta": -4.2,
     "status": "very",
     "background": false,
     "signals": 3
@@ -116,16 +117,16 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "signals": 6
   },
   "africa": {
-    "index": 61.4,
-    "delta": -3.3,
+    "index": 61.2,
+    "delta": -3.5,
     "status": "very",
     "background": false,
-    "signals": 7
+    "signals": 6
   }
 };
   s.regions["russia-belarus"] = {
-  "index": 59.5,
-  "delta": -5.2,
+  "index": 59.2,
+  "delta": -5.5,
   "status": "danger",
   "background": false,
   "confidence": "medium",
@@ -527,8 +528,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   ]
 };
   s.regions["eu-north-europe"] = {
-  "index": 60.8,
-  "delta": -6.8,
+  "index": 60.5,
+  "delta": -7.1,
   "status": "very",
   "background": false,
   "confidence": "high",
@@ -639,8 +640,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   ]
 };
   s.regions["south-caucasus"] = {
-  "index": 59.8,
-  "delta": -3.8,
+  "index": 59.7,
+  "delta": -3.9,
   "status": "danger",
   "background": false,
   "confidence": "medium",
@@ -736,8 +737,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   ]
 };
   s.regions["central-asia"] = {
-  "index": 60.4,
-  "delta": -4.7,
+  "index": 60.5,
+  "delta": -4.6,
   "status": "very",
   "background": false,
   "confidence": "medium",
@@ -848,8 +849,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   ]
 };
   s.regions["east-asia"] = {
-  "index": 61.6,
-  "delta": -3,
+  "index": 61.3,
+  "delta": -3.3,
   "status": "very",
   "background": false,
   "confidence": "medium",
@@ -945,8 +946,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   ]
 };
   s.regions["middle-east"] = {
-  "index": 62.9,
-  "delta": -2.1,
+  "index": 62.6,
+  "delta": -2.4,
   "status": "very",
   "background": false,
   "confidence": "high",
@@ -1057,8 +1058,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   ]
 };
   s.regions["north-america"] = {
-  "index": 60.7,
-  "delta": -4.3,
+  "index": 60.8,
+  "delta": -4.2,
   "status": "very",
   "background": false,
   "confidence": "medium",
@@ -1266,8 +1267,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   ]
 };
   s.regions["africa"] = {
-  "index": 61.4,
-  "delta": -3.3,
+  "index": 61.2,
+  "delta": -3.5,
   "status": "very",
   "background": false,
   "confidence": "medium",
@@ -3027,21 +3028,6 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "origin": "collected-in-week"
   },
   {
-    "id": "en-12-06-2",
-    "title": {
-      "ru": "Даже Северная Корея модернизировала свои Су-25 для носителей копий крылатых ракет Storm Shadow, а России это не удалось",
-      "en": "Even North Korea Has Upgraded Its Su-25s to Carry Storm Shadow Clone Cruise Missile, While russia Has Failed to Do the Same"
-    },
-    "domain": "en.defence-ua.com",
-    "url": "https://en.defence-ua.com/news/even_north_korea_has_upgraded_its_su_25s_to_carry_storm_shadow_clone_cruise_missile_while_russia_has_failed_to_do_the_same-20598.html",
-    "publication_date": "2026-11-30",
-    "accessed_date": "2026-12-06",
-    "source_type": "OSINT",
-    "cluster_id": "A-mainstream",
-    "state_affiliated": false,
-    "origin": "collected-in-week"
-  },
-  {
     "id": "civil-12-06-2",
     "title": {
       "ru": "Ещё одна группа проевропейских протестующих и участников демонстраций 4 октября вышли из тюрьмы",
@@ -3207,21 +3193,6 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "origin": "collected-in-week"
   },
   {
-    "id": "scmp-12-06-10",
-    "title": {
-      "ru": "Шивон Хоги оправилась от гриппа и вышла в финал на 200 м вольным стилем среди женщин в Пекине",
-      "en": "Siobhan Haughey shakes off flu, qualifies for women’s 200m freestyle final in Beijing"
-    },
-    "domain": "scmp.com",
-    "url": "https://www.scmp.com/sport/hong-kong/article/3377001/siobhan-haughey-shakes-flu-qualifies-womens-200m-freestyle-final-beijing",
-    "publication_date": "2026-12-06",
-    "accessed_date": "2026-12-06",
-    "source_type": "secondary",
-    "cluster_id": "A-mainstream",
-    "state_affiliated": false,
-    "origin": "collected-in-week"
-  },
-  {
     "id": "yahoo-12-06-3",
     "title": {
       "ru": "«Тяжёлые потери»: украинские дроны в третий раз ударили по российской базе «Рубикон» — видео",
@@ -3359,7 +3330,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
 ];
   s.countries = {
   "total": 152,
-  "published": 32,
+  "published": 31,
   "rows": {
     "AZ": {
       "index": 60.3,
@@ -3439,8 +3410,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "GE": {
-      "index": 59.8,
-      "delta": -4.7,
+      "index": 59.7,
+      "delta": -4.8,
       "background": false,
       "region": "south-caucasus",
       "signals": 4,
@@ -3505,22 +3476,22 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "KP": {
-      "index": 60.9,
-      "delta": -2.4,
+      "index": 60.7,
+      "delta": -2.6,
       "background": false,
       "region": "east-asia",
-      "signals": 2,
+      "signals": 1,
       "name": {
         "ru": "КНДР",
         "en": "North Korea"
       }
     },
     "KR": {
-      "index": 60.9,
-      "delta": -3.7,
+      "index": 60.7,
+      "delta": -3.9,
       "background": false,
       "region": "east-asia",
-      "signals": 2,
+      "signals": 1,
       "name": {
         "ru": "Республика Корея",
         "en": "South Korea"
@@ -3582,25 +3553,14 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "PS": {
-      "index": 61.1,
-      "delta": -3.5,
+      "index": 60.9,
+      "delta": -3.7,
       "background": false,
       "region": "middle-east",
-      "signals": 2,
+      "signals": 1,
       "name": {
         "ru": "Палестина",
         "en": "Palestinian Territory"
-      }
-    },
-    "PT": {
-      "index": 60.7,
-      "delta": -6.9,
-      "background": false,
-      "region": "eu-north-europe",
-      "signals": 1,
-      "name": {
-        "ru": "Португалия",
-        "en": "Portugal"
       }
     },
     "QA": {
@@ -3626,11 +3586,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "RU": {
-      "index": 59.4,
-      "delta": -5.3,
+      "index": 59.2,
+      "delta": -5.5,
       "background": false,
       "region": "russia-belarus",
-      "signals": 14,
+      "signals": 13,
       "name": {
         "ru": "Россия",
         "en": "Russia"
@@ -3648,11 +3608,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "SD": {
-      "index": 61.6,
-      "delta": -3.1,
+      "index": 61.4,
+      "delta": -3.3,
       "background": false,
       "region": "africa",
-      "signals": 5,
+      "signals": 4,
       "name": {
         "ru": "Судан",
         "en": "Sudan"
@@ -3692,8 +3652,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "US": {
-      "index": 60.7,
-      "delta": -4.3,
+      "index": 60.8,
+      "delta": -4.2,
       "background": false,
       "region": "north-america",
       "signals": 3,
@@ -3703,8 +3663,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "UZ": {
-      "index": 60.7,
-      "delta": -4.4,
+      "index": 60.8,
+      "delta": -4.3,
       "background": false,
       "region": "central-asia",
       "signals": 1,
@@ -3726,16 +3686,16 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     }
   }
 };
-  s.regions["russia-belarus"].signals = 15;
+  s.regions["russia-belarus"].signals = 14;
   s.regions["ukraine-moldova"].signals = 12;
   s.regions["baltic"].signals = 3;
   s.regions["balkans"].signals = 3;
-  s.regions["eu-north-europe"].signals = 11;
+  s.regions["eu-north-europe"].signals = 10;
   s.regions["south-caucasus"].signals = 5;
   s.regions["central-asia"].signals = 2;
-  s.regions["east-asia"].signals = 5;
-  s.regions["middle-east"].signals = 15;
+  s.regions["east-asia"].signals = 4;
+  s.regions["middle-east"].signals = 14;
   s.regions["north-america"].signals = 3;
   s.regions["south-asia"].signals = 6;
-  s.regions["africa"].signals = 7;
+  s.regions["africa"].signals = 6;
 })();

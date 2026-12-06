@@ -2,8 +2,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
 (function () {
   var s = window.CI_DATA.snapshots["2026-12-06"] = window.CI_DATA.snapshots["2026-12-06"] || {};
   s.regions["russia-belarus"] = {
-  "index": 59.5,
-  "delta": -5.2,
+  "index": 59.2,
+  "delta": -5.5,
   "status": "danger",
   "background": false,
   "confidence": "medium",

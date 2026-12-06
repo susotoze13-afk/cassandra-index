@@ -46,9 +46,19 @@ for (const [id, entry] of Object.entries(input.criteria)) {
   const countries = [...new Set(COUNTRY_PATTERNS.filter(([, re]) => re.test(titles)).map(([iso]) => iso))]
     .filter((iso) => whitelist.has(iso));
   if (!countries.length) continue;
+  // basis называет источник/сюжет каждой страны (ADR 0075): первые три заголовка,
+  // плюс заголовок источника страны, если он не попал в эти три.
+  const sourceTitles = entry.sources.map((s) => titleByUrl.get(s.url)).filter(Boolean);
+  const basisTitles = sourceTitles.slice(0, 3);
+  for (const iso of countries) {
+    const re = COUNTRY_PATTERNS.find(([code]) => code === iso)[1];
+    if (basisTitles.some((t) => re.test(t))) continue;
+    const own = sourceTitles.find((t) => re.test(t));
+    if (own) basisTitles.push(own);
+  }
   criteria[id] = {
     countries,
-    basis: `Атрибуция по источникам недели: ${entry.sources.map((s) => titleByUrl.get(s.url)).filter(Boolean).slice(0, 3).join('; ')}`,
+    basis: `Атрибуция по источникам недели: ${basisTitles.join('; ')}`,
     sources: entry.sources.map((s) => s.url),
   };
 }

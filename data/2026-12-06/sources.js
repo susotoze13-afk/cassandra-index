@@ -1323,21 +1323,6 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "origin": "collected-in-week"
   },
   {
-    "id": "en-12-06-2",
-    "title": {
-      "ru": "Даже Северная Корея модернизировала свои Су-25 для носителей копий крылатых ракет Storm Shadow, а России это не удалось",
-      "en": "Even North Korea Has Upgraded Its Su-25s to Carry Storm Shadow Clone Cruise Missile, While russia Has Failed to Do the Same"
-    },
-    "domain": "en.defence-ua.com",
-    "url": "https://en.defence-ua.com/news/even_north_korea_has_upgraded_its_su_25s_to_carry_storm_shadow_clone_cruise_missile_while_russia_has_failed_to_do_the_same-20598.html",
-    "publication_date": "2026-11-30",
-    "accessed_date": "2026-12-06",
-    "source_type": "OSINT",
-    "cluster_id": "A-mainstream",
-    "state_affiliated": false,
-    "origin": "collected-in-week"
-  },
-  {
     "id": "civil-12-06-2",
     "title": {
       "ru": "Ещё одна группа проевропейских протестующих и участников демонстраций 4 октября вышли из тюрьмы",
@@ -1500,21 +1485,6 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "source_type": "secondary",
     "cluster_id": "B-state-media",
     "state_affiliated": true,
-    "origin": "collected-in-week"
-  },
-  {
-    "id": "scmp-12-06-10",
-    "title": {
-      "ru": "Шивон Хоги оправилась от гриппа и вышла в финал на 200 м вольным стилем среди женщин в Пекине",
-      "en": "Siobhan Haughey shakes off flu, qualifies for women’s 200m freestyle final in Beijing"
-    },
-    "domain": "scmp.com",
-    "url": "https://www.scmp.com/sport/hong-kong/article/3377001/siobhan-haughey-shakes-flu-qualifies-womens-200m-freestyle-final-beijing",
-    "publication_date": "2026-12-06",
-    "accessed_date": "2026-12-06",
-    "source_type": "secondary",
-    "cluster_id": "A-mainstream",
-    "state_affiliated": false,
     "origin": "collected-in-week"
   },
   {
