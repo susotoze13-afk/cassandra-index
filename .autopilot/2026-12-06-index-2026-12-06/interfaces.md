@@ -111,3 +111,24 @@
 - Пуш в `master` — только через `ap.py ask action` (spec, история 18).
 - Вне рамок spec: `digest-send.js`, форвардный якорь, статья недели, «Не
   доделано»/«Известные баги» из `carried.md`.
+
+## Выставленные интерфейсы (из возвратов исполнителей)
+
+- Таск 01: `calc/input/2026-12-06.json` = `{week, params, criteria(46), driverConfidence,
+  blindReasons, sources(110 R55), rejected: []}`; оверлей
+  `calc/input/countries/2026-12-06.json` = `{week, criteria: {<D id>: {countries: ISO2[],
+  basis, sources: url[]}}}` (RU на 18 критериях); реестр
+  `docs/source-proposals/2026-12-06-regional-coverage.md` по 12 регионам.
+  Покрытие 45/46 (слепой D9.6b, `searched-none`); сигналы регионов после расширения
+  оверлеем: 2…15 у каждого из 12 (минимум — central-asia 2).
+- Таск 02: неделя `2026-12-06` посчитана — index **61**, delta **−3**, state `very`,
+  q 1.000, покрытие 45/46; 12/12 регионов `background:false`; страны 32/152.
+  `CI_LATEST = "2026-12-06"`, `CI_ASSET_REV = "b8c5cebc"`, `EXPECTED_WEEK_COUNT = 19`,
+  ledger baseline 14 записей (09-06…12-06); `data/2026-12-06/` = 19 файлов
+  (17 частей v2 + `countries.js` + `week.js`).
+- F1 (ремонт ветки): вход 2026-12-06 — D6.2 снят (`null` + `blindReasons.searched-none`,
+  покрытие 44/46), D9.1 остаётся покрытой (0.33) на оставшихся источниках,
+  `rejected[]` = 2 записи `{url,date,reason: wrong-criterion}`; оверлей стран
+  перегенерирован (44 критерия, basis каждой страны называет её источник, ADR 0075),
+  запись D6.2 из оверлея удалена. Числа недели: index 61, Δ−3, q 1.000,
+  12/12 регионов `background:false`, страны 31/152.

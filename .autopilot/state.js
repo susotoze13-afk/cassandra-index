@@ -2,7 +2,7 @@ window.STATE =
 {
   "version": 2,
   "slug": "index-2026-12-06",
-  "dir": "2026-12-06-index-2026-12-06--wip",
+  "dir": "2026-12-06-index-2026-12-06",
   "title": "Сбор и расчёт Индекса Кассандры за 30.11-06.12 (неделя 2026-12-06)",
   "mode": "full",
   "depth": "normal",
@@ -11,10 +11,10 @@ window.STATE =
   "memoryFile": "AGENTS.md",
   "memoryOwner": "autopilot",
   "skillDir": "C:/Users/1/.agents/skills/autopilot",
-  "baseCommit": null,
+  "baseCommit": "5f8d0ee",
   "startedAt": "2026-12-06T08:44:45+03:00",
-  "updatedAt": "2026-12-06T10:10:02+03:00",
-  "finishedAt": null,
+  "updatedAt": "2026-12-06T11:15:45+03:00",
+  "finishedAt": "2026-12-06T11:15:45+03:00",
   "stages": [
     {
       "id": "preflight",
@@ -43,26 +43,33 @@ window.STATE =
     },
     {
       "id": "plan",
-      "status": "active",
-      "startedAt": "2026-12-06T10:06:03+03:00"
+      "status": "done",
+      "startedAt": "2026-12-06T10:06:03+03:00",
+      "finishedAt": "2026-12-06T10:10:56+03:00"
     },
     {
       "id": "build",
-      "status": "pending"
+      "status": "done",
+      "startedAt": "2026-12-06T10:10:56+03:00",
+      "finishedAt": "2026-12-06T10:52:18+03:00"
     },
     {
       "id": "review",
-      "status": "pending"
+      "status": "done",
+      "startedAt": "2026-12-06T10:52:18+03:00",
+      "finishedAt": "2026-12-06T11:09:33+03:00"
     },
     {
       "id": "final",
-      "status": "pending"
+      "status": "done",
+      "startedAt": "2026-12-06T11:09:33+03:00",
+      "finishedAt": "2026-12-06T11:15:45+03:00"
     }
   ],
   "requirements": {
     "total": 9,
-    "done": 0,
-    "inTicket": 9,
+    "done": 9,
+    "inTicket": 0,
     "inSpec": 0,
     "placeholder": 0,
     "deferred": 0,
@@ -92,9 +99,19 @@ window.STATE =
       ],
       "review": "да — фундамент",
       "model": "сильная",
-      "status": "pending",
+      "status": "done",
+      "startedAt": "2026-12-06T10:43:18+03:00",
+      "finishedAt": "2026-12-06T10:43:18+03:00",
       "retries": 0,
-      "repairs": 0
+      "repairs": 1,
+      "repairFindings": [
+        "title.ru английский у всех 110 источников"
+      ],
+      "tests": {
+        "passed": 982,
+        "failed": 0
+      },
+      "commit": "d7ecb4b"
     },
     {
       "id": "02",
@@ -135,12 +152,65 @@ window.STATE =
       ],
       "review": "нет",
       "model": "обычная",
-      "status": "pending",
+      "status": "done",
+      "startedAt": "2026-12-06T10:52:14+03:00",
+      "finishedAt": "2026-12-06T10:52:14+03:00",
       "retries": 0,
-      "repairs": 0
+      "repairs": 0,
+      "tests": {
+        "passed": 983,
+        "failed": 0
+      },
+      "commit": "3c178c9"
+    },
+    {
+      "id": "F1",
+      "title": "Ремонт ветки: тематические источники и basis стран",
+      "requirements": [
+        "R01",
+        "R01.1",
+        "R09i",
+        "R09i.2",
+        "R02"
+      ],
+      "blockedBy": [],
+      "wave": 3,
+      "zone": [
+        "calc/input/2026-12-06.json",
+        "calc/input/countries/2026-12-06.json",
+        "calc/input/drafts/*2026-12-06*",
+        "data/2026-12-06/",
+        "data/public/",
+        "data/analysis.js",
+        "data/latest.js",
+        "data/audit.jsonl",
+        "digest.html",
+        "validation.html",
+        "changelog.html",
+        "blog/",
+        "sitemap.xml",
+        "llms.txt",
+        "tests/ledger.test.js",
+        "tests/live-check.test.js"
+      ],
+      "review": "да — ремонт ветки",
+      "model": "сильная",
+      "status": "done",
+      "retries": 0,
+      "repairs": 0,
+      "startedAt": "2026-12-06T10:58:38+03:00",
+      "finishedAt": "2026-12-06T11:09:22+03:00",
+      "tests": {
+        "passed": 983,
+        "failed": 0
+      },
+      "commit": "d32dd8a"
     }
   ],
-  "tests": null,
+  "tests": {
+    "passed": 983,
+    "failed": 0
+  },
   "debt": {
     "placeholders": [],
     "assumptions": [
@@ -164,8 +234,20 @@ window.STATE =
       "EXTRA: реестр source-proposals ADR 0076 — привязано к R09i.1 (implicit, правило проекта)"
     ]
   },
-  "concerns": [],
-  "blind": null,
+  "concerns": [
+    "calc/input/countries/2026-12-06.json: basis = первые три заголовка источников критерия, приписанная страна может не иметь своего источника в basis (D9.5: UZ из 4-го заголовка) — ADR 0075 требует основание каждой страны",
+    "calc/input/2026-12-06.json D6.2: статья про Su-25 «Storm Shadow» матчится по /storm/ и даёт KR/KP/RU критерию «Эвакуация населения» — военный материал не должен попадать по совпадению слова",
+    "linkcheck недели 2026-12-06: 0 broken, 31 blocked (403) — запись не блокировалась, но часть ссылок не перепроверяема из среды",
+    "ядро источников недели 2026-12-06: 1 из 4+ доменов (PARAMS.coreSources) — warning, на числа не влияет",
+    "driverConfidence Д9 во входе 2026-12-06 говорит «8 из 8», хотя D9.6b слепой (searched-none) — текстовое расхождение входа таска 01, ворота не затронуты"
+  ],
+  "blind": {
+    "checked": 1,
+    "matched": 0,
+    "mismatches": [
+      "R03: заказано 30.11.2027–06.12.2027; посчитана неделя 2026-12-06 (окно 30.11–06.12.2026) — год 2027 трактован как опечатка (ASSUMPTION R03), буквальная дата 2027 не считается"
+    ]
+  },
   "beats": [
     "2026-12-06T08:44:45+03:00",
     "2026-12-06T08:47:39+03:00",
@@ -180,9 +262,28 @@ window.STATE =
     "2026-12-06T10:06:03+03:00",
     "2026-12-06T10:08:36+03:00",
     "2026-12-06T10:09:59+03:00",
-    "2026-12-06T10:10:02+03:00"
+    "2026-12-06T10:10:02+03:00",
+    "2026-12-06T10:10:42+03:00",
+    "2026-12-06T10:10:56+03:00",
+    "2026-12-06T10:33:49+03:00",
+    "2026-12-06T10:40:45+03:00",
+    "2026-12-06T10:43:18+03:00",
+    "2026-12-06T10:43:24+03:00",
+    "2026-12-06T10:51:47+03:00",
+    "2026-12-06T10:51:50+03:00",
+    "2026-12-06T10:52:11+03:00",
+    "2026-12-06T10:52:14+03:00",
+    "2026-12-06T10:52:18+03:00",
+    "2026-12-06T10:58:21+03:00",
+    "2026-12-06T10:58:35+03:00",
+    "2026-12-06T10:58:38+03:00",
+    "2026-12-06T11:09:22+03:00",
+    "2026-12-06T11:09:33+03:00",
+    "2026-12-06T11:12:10+03:00",
+    "2026-12-06T11:15:43+03:00",
+    "2026-12-06T11:15:45+03:00"
   ],
-  "rev": 15,
+  "rev": 35,
   "waiting": null,
   "waits": [],
   "log": [
@@ -275,53 +376,194 @@ window.STATE =
       "g": "G3",
       "ok": true,
       "problems": 0
+    },
+    {
+      "t": "2026-12-06T10:10:56+03:00",
+      "k": "stage",
+      "id": "build",
+      "act": "start"
+    },
+    {
+      "t": "2026-12-06T10:33:49+03:00",
+      "k": "ticket",
+      "ids": [
+        "01"
+      ],
+      "act": "review"
+    },
+    {
+      "t": "2026-12-06T10:40:45+03:00",
+      "k": "ticket",
+      "ids": [
+        "01"
+      ],
+      "act": "repair",
+      "note": "title.ru английский у всех 110 источников"
+    },
+    {
+      "t": "2026-12-06T10:43:18+03:00",
+      "k": "ticket",
+      "ids": [
+        "01"
+      ],
+      "act": "done",
+      "tests": {
+        "passed": 982,
+        "failed": 0
+      }
+    },
+    {
+      "t": "2026-12-06T10:43:24+03:00",
+      "k": "add",
+      "key": "concerns",
+      "n": 2
+    },
+    {
+      "t": "2026-12-06T10:51:47+03:00",
+      "k": "ticket",
+      "ids": [
+        "02"
+      ],
+      "act": "done",
+      "tests": {
+        "passed": 983,
+        "failed": 0
+      }
+    },
+    {
+      "t": "2026-12-06T10:51:50+03:00",
+      "k": "add",
+      "key": "concerns",
+      "n": 3
+    },
+    {
+      "t": "2026-12-06T10:52:11+03:00",
+      "k": "ticket",
+      "ids": [
+        "02"
+      ],
+      "act": "reset"
+    },
+    {
+      "t": "2026-12-06T10:52:14+03:00",
+      "k": "ticket",
+      "ids": [
+        "02"
+      ],
+      "act": "done",
+      "tests": {
+        "passed": 983,
+        "failed": 0
+      }
+    },
+    {
+      "t": "2026-12-06T10:52:18+03:00",
+      "k": "stage",
+      "id": "review",
+      "act": "start"
+    },
+    {
+      "t": "2026-12-06T10:58:21+03:00",
+      "k": "add",
+      "key": "report",
+      "n": 4
+    },
+    {
+      "t": "2026-12-06T10:58:35+03:00",
+      "k": "tickets",
+      "n": 3
+    },
+    {
+      "t": "2026-12-06T10:58:38+03:00",
+      "k": "ticket",
+      "ids": [
+        "F1"
+      ],
+      "act": "start"
+    },
+    {
+      "t": "2026-12-06T11:09:22+03:00",
+      "k": "ticket",
+      "ids": [
+        "F1"
+      ],
+      "act": "done",
+      "tests": {
+        "passed": 983,
+        "failed": 0
+      }
+    },
+    {
+      "t": "2026-12-06T11:09:33+03:00",
+      "k": "stage",
+      "id": "final",
+      "act": "start"
+    },
+    {
+      "t": "2026-12-06T11:12:10+03:00",
+      "k": "gate",
+      "g": "G4",
+      "ok": false,
+      "checked": 1,
+      "matched": 0
+    },
+    {
+      "t": "2026-12-06T11:15:43+03:00",
+      "k": "tests",
+      "passed": 983,
+      "failed": 0
+    },
+    {
+      "t": "2026-12-06T11:15:45+03:00",
+      "k": "finish",
+      "result": "Неделя 2026-12-06 (окно 30.11–06.12) собрана и посчитана: index 61, Δ−3, 44/46, 12/12 регионов, страны 31/152; производные пересобраны, тесты 983/0"
     }
   ],
   "reqList": [
     {
       "id": "R01",
       "text": "«Запусти сбор»",
-      "status": "in-ticket"
+      "status": "done"
     },
     {
       "id": "R02",
       "text": "«и расчет Индекса Кассандры»",
-      "status": "in-ticket"
+      "status": "done"
     },
     {
       "id": "R03",
       "text": "«за период с 30.11.2027 по 06.12.2027»",
-      "status": "in-ticket"
+      "status": "done"
     },
     {
       "id": "R04i",
       "text": "(подразумевается) к расчёту нужны редакционные сиды недели",
-      "status": "in-ticket"
+      "status": "done"
     },
     {
       "id": "R05i",
       "text": "(подразумевается) списки недель обновлены до расчёта",
-      "status": "in-ticket"
+      "status": "done"
     },
     {
       "id": "R06i",
       "text": "(подразумевается) все производные пересобраны",
-      "status": "in-ticket"
+      "status": "done"
     },
     {
       "id": "R07i",
       "text": "(подразумевается) пины и тесты зелёные",
-      "status": "in-ticket"
+      "status": "done"
     },
     {
       "id": "R08i",
       "text": "(подразумевается) результат закоммичен",
-      "status": "in-ticket"
+      "status": "done"
     },
     {
       "id": "R09i",
       "text": "(подразумевается) региональный и страновой слои недели посчитаны",
-      "status": "in-ticket"
+      "status": "done"
     }
   ],
   "gates": {
@@ -342,7 +584,19 @@ window.STATE =
       "ok": true,
       "at": "2026-12-06T10:10:02+03:00",
       "problems": 0
+    },
+    "G4": {
+      "ok": false,
+      "at": "2026-12-06T11:12:10+03:00",
+      "checked": 1,
+      "matched": 0
     }
   },
-  "result": null
+  "result": "Неделя 2026-12-06 (окно 30.11–06.12) собрана и посчитана: index 61, Δ−3, 44/46, 12/12 регионов, страны 31/152; производные пересобраны, тесты 983/0",
+  "report": [
+    "calc/input/2026-12-06.json: driverConfidence Д9 утверждает «Покрыто 8 из 8», хотя D9.6b слепой (searched-none) — текст захардкожен в build-input скрипте, в снапшот уходит только level",
+    "Ядро источников недели 2026-12-06: 1 из 4+ доменов (нет reuters/apnews/aa/dw/ISW/crisisgroup/bloomberg) — warning, сравнимость недели с соседними снижена",
+    "Покрытие 45/46 (D9.6b searched-none) против ориентира «не хуже последних 46/46» — слепой критерий честно помечен",
+    "Предсуществует с 11-22: aljazeera.com (6 источников) помечен A-mainstream/state_affiliated=false, тогда как AGENTS.md канонизирует B-state-media/true — вне этой ветки"
+  ]
 }
