@@ -1,0 +1,3413 @@
+{
+  "week": "2026-12-06",
+  "params": "calc/params.js",
+  "criteria": {
+    "D1.1": {
+      "covered": true,
+      "regions": [
+        "middle-east",
+        "russia-belarus",
+        "baltic",
+        "east-asia"
+      ],
+      "value": 0.67,
+      "sources": [
+        {
+          "url": "https://www.tbsnews.net/worldbiz/middle-east/iran-warns-nations-assisting-us-naval-blockade-they-will-be-treated-adversaries",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://shafaq.com/en/World/US-blockade-pushes-Iran-toward-zero-oil-income",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://thedefensepost.com/2026/12/06/lithuania-suspends-extra-troop-deployment-on-kaliningrad-border/",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.scmp.com/news/china/military/article/3376969/chinas-interest-trimaran-warships-deepens-satellite-spots-new-vessel",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D1.2": {
+      "covered": true,
+      "regions": [
+        "russia-belarus",
+        "ukraine-moldova",
+        "eu-north-europe",
+        "middle-east"
+      ],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://www.wionews.com/world/airspace-closed-jets-scrambled-russia-s-drone-missile-strike-on-ukraine-prompts-poland-nato-to-take-action-what-s-happening-1759038305001",
+          "date": "2026-12-01",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/other-countries/saudi-led-coalition-announces-military-operation-against-houthis",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D1.3": {
+      "covered": true,
+      "regions": [
+        "north-america",
+        "russia-belarus",
+        "ukraine-moldova",
+        "south-caucasus"
+      ],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376996/hegseth-seeks-bare-minimum-us15-trillion-boost-weapons-stockpile",
+          "date": "2026-12-06",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://voennoedelo.com/en/posts/id23089-ukrainian-air-force-urgently-redeploys-aircraft-amid-russian-missile-strikes",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://report.az/en/region/adb-approves-219-2m-loan-to-modernize-georgia-s-railways",
+          "date": "2026-12-04",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D1.4": {
+      "covered": true,
+      "regions": [
+        "middle-east",
+        "russia-belarus",
+        "ukraine-moldova",
+        "africa"
+      ],
+      "events": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "sources": [
+        {
+          "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+          "date": "2026-12-06",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
+          "date": "2026-12-06",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377000/patient-putin-banking-another-winter-offensive-break-ukraine-cia-chief",
+          "date": "2026-12-06",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.theguardian.com/world/video/2026/dec/05/cctv-shows-russian-drone-strike-on-people-next-to-christmas-tree-in-ukraine-video",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://allafrica.com/stories/202612050099.html",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.radiotamazuj.org/en/news/article/drone-strikes-kill-35-civilians-in-west-kordofan",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/other-countries/six-killed-children-injured-in-russian-attacks-on-ukraine-s-zaporizhzhia",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D1.5": {
+      "covered": true,
+      "regions": [
+        "russia-belarus",
+        "east-asia",
+        "ukraine-moldova"
+      ],
+      "value": 0.67,
+      "sources": [
+        {
+          "url": "https://ukranews.com/en/news/1192281-russia-has-stopped-providing-the-un-with-information-about-its-military-satellites-following",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.europesays.com/3422999/",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.heise.de/en/news/After-60-years-Russia-stops-registering-military-satellites-with-UN-11549416.html",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.yahoo.com/news/world/articles/north-korea-first-nuclear-submarine-112359683.html",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/other-countries/european-commission-disburses-1-79b-to-ukraine-for-drones-ammunition-air-defense-systems",
+          "date": "2026-12-04",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D1.6": {
+      "covered": true,
+      "regions": [
+        "russia-belarus",
+        "baltic"
+      ],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://thedefensepost.com/2026/12/06/lithuania-suspends-extra-troop-deployment-on-kaliningrad-border/",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/other-countries/local-ceasefire-takes-effect-at-zaporizhzhia-npp-says-grossi",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://voennoedelo.com/en/posts/id23051-lithuania-halts-troop-deployment-along-kaliningrad-border-after-moscow-s-warning",
+          "date": "2026-12-04",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.kyivpost.com/post/92065",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D2.1": {
+      "covered": true,
+      "regions": [],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://timesofindia.indiatimes.com/videos/international/on-cam-araghchis-final-nuclear-warning-to-trump-iran-fm-drops-khameneis-nuke-fatwa-bombshell/videoshow/136488912.cms",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.theweek.in/magazine/theweek/more/2026/12/04/if-iran-pursues-nuclear-weapons-again-we-will-act-reuven-azar.html",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.israelnationalnews.com/news/437920",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.republicworld.com/global-news/iran-has-been-militarily-destroyed-pete-hegseth-says-us-operations-will-ensure-tehran-never-gets-nuclear-weapons-2026-12-06-142632",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/region/external-power-restored-to-zaporizhzhia-nuclear-plant",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D2.2": {
+      "covered": true,
+      "regions": [],
+      "value": 0.67,
+      "sources": [
+        {
+          "url": "https://ua.news/en/dovkolo-svitu/glava-mzs-iranu-zaiaviv-pro-debati-shchodo-iadernoyi-doktrini-the-national",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.armscontrol.org/media-citations/al-jazeera/2026-12-03",
+          "date": "2026-12-04",
+          "cluster": "C-registries",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D2.3": {
+      "covered": true,
+      "regions": [],
+      "events": [
+        1,
+        1
+      ],
+      "sources": [
+        {
+          "url": "https://www.europesays.com/3422999/",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/region/external-power-restored-to-zaporizhzhia-nuclear-plant",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.yahoo.com/news/world/articles/north-korea-first-nuclear-submarine-112359683.html",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.armyrecognition.com/news/navy-news/2026/north-korea-nears-completion-of-its-first-8700-ton-nuclear-powered-strategic-missile-submarine",
+          "date": "2026-12-03",
+          "cluster": "A-mainstream",
+          "type": "OSINT",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D2.4": {
+      "covered": true,
+      "regions": [],
+      "value": 0,
+      "sources": [
+        {
+          "url": "https://ukranews.com/en/news/1192281-russia-has-stopped-providing-the-un-with-information-about-its-military-satellites-following",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://ua.news/en/dovkolo-svitu/glava-mzs-iranu-zaiaviv-pro-debati-shchodo-iadernoyi-doktrini-the-national",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/region/external-power-restored-to-zaporizhzhia-nuclear-plant",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D2.5": {
+      "covered": true,
+      "regions": [],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.armscontrol.org/media-citations/al-jazeera/2026-12-03",
+          "date": "2026-12-04",
+          "cluster": "C-registries",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D3.1": {
+      "covered": true,
+      "regions": [
+        "eu-north-europe",
+        "east-asia",
+        "russia-belarus",
+        "ukraine-moldova",
+        "south-caucasus",
+        "balkans"
+      ],
+      "events": [
+        1,
+        1
+      ],
+      "sources": [
+        {
+          "url": "https://www.straitstimes.com/asia/east-asia/germanys-ties-with-taiwan-are-not-up-to-china-top-diplomat-in-taipei-says",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868919",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/other-countries/ukraine-s-embassy-in-baku-lowers-flag-to-half-mast-in-memory-of-victims-of-russian-missile-strikes",
+          "date": "2026-12-04",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.euronews.com/video/2026/12/03/footage-shows-german-embassy-in-kyiv-damaged-by-russian-drone-strike",
+          "date": "2026-12-03",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://balkaninsight.com/2026/12/03/un-protests-kosovos-designation-of-two-unmik-employees-as-personae-non-grata/bi/",
+          "date": "2026-12-03",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D3.2": {
+      "covered": true,
+      "regions": [
+        "middle-east",
+        "eu-north-europe"
+      ],
+      "value": 0.67,
+      "sources": [
+        {
+          "url": "https://www.tbsnews.net/worldbiz/middle-east/iran-warns-nations-assisting-us-naval-blockade-they-will-be-treated-adversaries",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-chief-vows-more-protests-against-lebanese-government",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/other-countries/incoming-nato-military-chief-warns-of-risk-of-war-spreading-in-europe",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://iranwire.com/en/news/161136-irgc-navy-official-warns-countries-joining-us-blockade-will-face-networked-response/",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D3.3": {
+      "covered": true,
+      "regions": [
+        "east-asia",
+        "middle-east",
+        "russia-belarus",
+        "south-asia"
+      ],
+      "events": [
+        2,
+        1,
+        1
+      ],
+      "sources": [
+        {
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377006/china-backs-africas-call-greater-influence-un-security-council",
+          "date": "2026-12-06",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://ukranews.com/en/publication/4837-the-22nd-round-of-sanctions-how-to-disrupt-russias-financial-infrastructure-for-war",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/region/iran-says-us-sanctions-affect-patients-access-to-medicines",
+          "date": "2026-12-04",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.cnbctv18.com/business/gtri-warns-against-rushing-into-us-trade-deal-says-17-pc-tariff-could-leave-indian-exporters-at-disadvantage-20047418.htm",
+          "date": "2026-12-03",
+          "cluster": "F-financial",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D3.4": {
+      "covered": true,
+      "regions": [
+        "middle-east",
+        "russia-belarus",
+        "ukraine-moldova",
+        "south-asia",
+        "central-asia"
+      ],
+      "value": 0.67,
+      "sources": [
+        {
+          "url": "https://report.az/en/foreign-politics/hajiyev-simonyan-tour-ganja-after-talks-on-peace-agenda",
+          "date": "2026-12-06",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/05/israels-middle-east-policies-come-under-scrutiny-at-doha-forum/",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.thesun.co.uk/news/41272912/putin-snubs-peace-talks-missile-blitz/",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://thediplomat.com/2026/12/pakistans-core-interests-find-space-in-moscow-talks/",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/finance/kazakhstan-calls-for-accelerating-formation-of-project-pipeline-for-turkic-investment-fund",
+          "date": "2026-12-04",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D3.5": {
+      "covered": true,
+      "regions": [
+        "south-caucasus",
+        "south-asia",
+        "ukraine-moldova"
+      ],
+      "events": [
+        1,
+        1
+      ],
+      "sources": [
+        {
+          "url": "https://www.eng.kavkaz-uzel.eu/articles/80739",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/foreign-politics/seymur-mardaliyev-azerbaijan-s-humanitarian-aid-to-ukraine-reaches-55-million",
+          "date": "2026-12-04",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D4.1": {
+      "covered": true,
+      "regions": [],
+      "events": [
+        2,
+        1
+      ],
+      "sources": [
+        {
+          "url": "https://www.scotsman.com/business/scotch-whisky-india-tariffs-uk-trade-deal-9487715",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://ukranews.com/en/publication/4837-the-22nd-round-of-sanctions-how-to-disrupt-russias-financial-infrastructure-for-war",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.cnbctv18.com/business/gtri-warns-against-rushing-into-us-trade-deal-says-17-pc-tariff-could-leave-indian-exporters-at-disadvantage-20047418.htm",
+          "date": "2026-12-03",
+          "cluster": "F-financial",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.indiaweekly.biz/india-us-trade-talks-end-as-tariff-pressure-raises-stakes-for-exporters/",
+          "date": "2026-12-03",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D4.2": {
+      "covered": true,
+      "regions": [],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376996/hegseth-seeks-bare-minimum-us15-trillion-boost-weapons-stockpile",
+          "date": "2026-12-06",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/other-countries/european-commission-disburses-1-79b-to-ukraine-for-drones-ammunition-air-defense-systems",
+          "date": "2026-12-04",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D4.3": {
+      "covered": true,
+      "regions": [],
+      "value": 0.67,
+      "sources": [
+        {
+          "url": "https://report.az/en/region/araghchi-guterres-discuss-strait-of-hormuz-situation-in-doha",
+          "date": "2026-12-06",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://thedefensepost.com/2026/12/06/iran-says-five-tankers-caught-fire-on-unauthorized-hormuz-route/",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.nationthailand.com/news/world/40074334",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://beninwebtv.bj/en/strait-of-hormuz-five-tankers-hit-by-explosions-according-to-tehran/",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D4.4": {
+      "covered": true,
+      "regions": [],
+      "events": [
+        2,
+        1
+      ],
+      "sources": [
+        {
+          "url": "https://thedefensepost.com/2026/12/06/iran-says-five-tankers-caught-fire-on-unauthorized-hormuz-route/",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.nationthailand.com/news/world/40074334",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://beninwebtv.bj/en/strait-of-hormuz-five-tankers-hit-by-explosions-according-to-tehran/",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.tbsnews.net/worldbiz/middle-east/iran-warns-nations-assisting-us-naval-blockade-they-will-be-treated-adversaries",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/other-countries/iran-says-five-oil-tankers-caught-fire-after-striking-mines-near-hormuz",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D4.5": {
+      "covered": true,
+      "regions": [],
+      "events": [
+        1,
+        1
+      ],
+      "sources": [
+        {
+          "url": "https://www.scotsman.com/business/scotch-whisky-india-tariffs-uk-trade-deal-9487715",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://albeu.com/english/daniel-serwer-political-normalization-between-kosovo-and-serbia-seems-distant-pristina-should-strengthen-ties-with-the-us-and-eu/1127564/",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.cnbctv18.com/business/gtri-warns-against-rushing-into-us-trade-deal-says-17-pc-tariff-could-leave-indian-exporters-at-disadvantage-20047418.htm",
+          "date": "2026-12-03",
+          "cluster": "F-financial",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.newindianexpress.com/business/2026/Dec/03/us-largely-puts-tariff-framework-in-place-says-goyal-hopeful-of-crossing-hump-on-trade-deal-in-near-future-2",
+          "date": "2026-12-03",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D4.6": {
+      "covered": true,
+      "regions": [],
+      "value": 0.67,
+      "sources": [
+        {
+          "url": "https://report.az/en/energy/azeri-light-crude-falls-below-106-per-barrel",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://kz.kursiv.media/en/2026-12-04/engk-nknk-kazakhstans-central-bank-holds-base-rate-steady/",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/global-central-banks-to-announce-policy-decisions-next-week-focusing-on-fed-s-cpi-data",
+          "date": "2026-12-04",
+          "cluster": "F-financial",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://civil.ge/archives/762812",
+          "date": "2026-12-03",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://note.com/limber_nerine545/n/n6027a2ed9605?hl=en",
+          "date": "2026-12-02",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D5.1": {
+      "covered": true,
+      "regions": [
+        "middle-east",
+        "south-asia",
+        "north-america",
+        "eu-north-europe"
+      ],
+      "value": 0.67,
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+          "date": "2026-12-06",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://timesofindia.indiatimes.com/videos/international/on-cam-araghchis-final-nuclear-warning-to-trump-iran-fm-drops-khameneis-nuke-fatwa-bombshell/videoshow/136488912.cms",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.republicworld.com/global-news/iran-has-been-militarily-destroyed-pete-hegseth-says-us-operations-will-ensure-tehran-never-gets-nuclear-weapons-2026-12-06-142632",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.tbsnews.net/worldbiz/middle-east/iran-warns-nations-assisting-us-naval-blockade-they-will-be-treated-adversaries",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://thehill.com/opinion/national-security/6259597-iran-war-escalation-incentives/",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/other-countries/incoming-nato-military-chief-warns-of-risk-of-war-spreading-in-europe",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D5.2": {
+      "covered": true,
+      "regions": [
+        "middle-east",
+        "eu-north-europe"
+      ],
+      "events": [
+        2,
+        1,
+        1
+      ],
+      "sources": [
+        {
+          "url": "https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans",
+          "date": "2026-12-06",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/other-countries/fbi-warns-hackers-increasingly-use-ai-to-target-governments-and-companies",
+          "date": "2026-12-06",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.ynetnews.com/tech-and-digital/article/rk7qg4ml7e",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.channelnewsasia.com/business/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-6602231",
+          "date": "2026-12-03",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D5.3": {
+      "covered": true,
+      "regions": [
+        "russia-belarus",
+        "eu-north-europe"
+      ],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/media/cctv-global-video-media-forum-participants-visit-museums-and-technology-parks-in-changsha",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://report.az/en/media/participants-in-global-south-media-dialogue-discuss-responsible-use-of-ai",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D5.4": {
+      "covered": true,
+      "regions": [
+        "south-asia"
+      ],
+      "value": 0,
+      "sources": [
+        {
+          "url": "https://thediplomat.com/2026/12/how-indias-it-rules-enable-algorithmic-censorship/",
+          "date": "2026-12-03",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/media/cctv-global-video-media-forum-participants-visit-museums-and-technology-parks-in-changsha",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D6.1": {
+      "covered": true,
+      "regions": [
+        "central-asia"
+      ],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://report.az/en/business/uzbekistan-proposes-drafting-agreement-on-legal-assistance-in-commercial-matters-among-ots-member-countries",
+          "date": "2026-12-04",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://biz.heraldcorp.com/article/10958244",
+          "date": "2026-12-03",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://en.yna.co.kr/view/AEN20261203009000315",
+          "date": "2026-12-03",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.kmib.co.kr/en/article/20261202502358",
+          "date": "2026-12-02",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D6.2": {
+      "covered": true,
+      "regions": [
+        "africa",
+        "middle-east",
+        "russia-belarus",
+        "east-asia"
+      ],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores",
+          "date": "2026-12-06",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://allafrica.com/stories/202612050099.html",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.scmp.com/news/world/middle-east/article/3376988/gaza-floods-increase-health-risks-tent-families",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://en.defence-ua.com/news/even_north_korea_has_upgraded_its_su_25s_to_carry_storm_shadow_clone_cruise_missile_while_russia_has_failed_to_do_the_same-20598.html",
+          "date": "2026-11-30",
+          "cluster": "A-mainstream",
+          "type": "OSINT",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D6.3": {
+      "covered": true,
+      "regions": [
+        "north-america",
+        "ukraine-moldova"
+      ],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376996/hegseth-seeks-bare-minimum-us15-trillion-boost-weapons-stockpile",
+          "date": "2026-12-06",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/other-countries/european-commission-disburses-1-79b-to-ukraine-for-drones-ammunition-air-defense-systems",
+          "date": "2026-12-04",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D6.4": {
+      "covered": true,
+      "regions": [
+        "south-caucasus",
+        "eu-north-europe",
+        "ukraine-moldova"
+      ],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://www.eng.kavkaz-uzel.eu/articles/80739",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://civil.ge/archives/762790",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://oc-media.org/some-pro-european-protesters-leave-prison-while-ukrainians-sent-to-detention-facility/",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/region/external-power-restored-to-zaporizhzhia-nuclear-plant",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D7.1": {
+      "covered": true,
+      "regions": [
+        "middle-east",
+        "south-asia",
+        "africa"
+      ],
+      "events": [
+        1,
+        1
+      ],
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal",
+          "date": "2026-12-06",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/other-countries/saudi-led-coalition-announces-military-operation-against-houthis",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://english.alarabiya.net/features/2026/12/02/pakistan-s-troop-deployment-to-saudi-arabia-what-it-means-for-regional-security",
+          "date": "2026-12-02",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=483353",
+          "date": "2026-12-01",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D7.2": {
+      "covered": true,
+      "regions": [
+        "middle-east",
+        "africa"
+      ],
+      "events": [
+        2,
+        1,
+        1
+      ],
+      "sources": [
+        {
+          "url": "https://thedefensepost.com/2026/12/06/iran-says-five-tankers-caught-fire-on-unauthorized-hormuz-route/",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.nationthailand.com/news/world/40074334",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://beninwebtv.bj/en/strait-of-hormuz-five-tankers-hit-by-explosions-according-to-tehran/",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://allafrica.com/stories/202612050099.html",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/other-countries/iran-says-five-oil-tankers-caught-fire-after-striking-mines-near-hormuz",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D7.3": {
+      "covered": true,
+      "regions": [
+        "middle-east",
+        "russia-belarus",
+        "ukraine-moldova",
+        "eu-north-europe"
+      ],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://report.az/en/other-countries/saudi-led-coalition-announces-military-operation-against-houthis",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.wionews.com/world/airspace-closed-jets-scrambled-russia-s-drone-missile-strike-on-ukraine-prompts-poland-nato-to-take-action-what-s-happening-1759038305001",
+          "date": "2026-12-01",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D7.4": {
+      "covered": true,
+      "regions": [
+        "russia-belarus",
+        "baltic",
+        "africa"
+      ],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://thedefensepost.com/2026/12/06/lithuania-suspends-extra-troop-deployment-on-kaliningrad-border/",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://voennoedelo.com/en/posts/id23051-lithuania-halts-troop-deployment-along-kaliningrad-border-after-moscow-s-warning",
+          "date": "2026-12-04",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.kyivpost.com/post/92065",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "http://www.africanews.com/2026/12/03/un-migration-agency-ends-support-for-us-deportees-to-cameroon/",
+          "date": "2026-12-03",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D8.1": {
+      "covered": true,
+      "regions": [
+        "russia-belarus",
+        "ukraine-moldova"
+      ],
+      "value": 0,
+      "sources": [
+        {
+          "url": "https://report.az/en/other-countries/local-ceasefire-takes-effect-at-zaporizhzhia-npp-says-grossi",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D8.2": {
+      "covered": true,
+      "regions": [
+        "russia-belarus",
+        "ukraine-moldova",
+        "balkans",
+        "eu-north-europe"
+      ],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://report.az/en/foreign-politics/hajiyev-simonyan-tour-ganja-after-talks-on-peace-agenda",
+          "date": "2026-12-06",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.thesun.co.uk/news/41272912/putin-snubs-peace-talks-missile-blitz/",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://albeu.com/english/daniel-serwer-political-normalization-between-kosovo-and-serbia-seems-distant-pristina-should-strengthen-ties-with-the-us-and-eu/1127564/",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D8.3": {
+      "covered": true,
+      "regions": [
+        "middle-east",
+        "eu-north-europe",
+        "south-caucasus",
+        "africa"
+      ],
+      "value": 0,
+      "sources": [
+        {
+          "url": "https://www.timesofisrael.com/liveblog_entry/un-chief-israel-seeking-to-destabilize-the-region-as-much-as-possible/",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://civil.ge/archives/762935",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan",
+          "date": "2026-12-03",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/foreign-politics/hajiyev-simonyan-tour-ganja-after-talks-on-peace-agenda",
+          "date": "2026-12-06",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D8.4": {
+      "covered": true,
+      "regions": [
+        "middle-east",
+        "balkans"
+      ],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://report.az/en/other-countries/qatar-s-amir-us-president-discuss-de-escalation-in-middle-east",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://balkaninsight.com/2026/12/03/un-protests-kosovos-designation-of-two-unmik-employees-as-personae-non-grata/bi/",
+          "date": "2026-12-03",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D9.1": {
+      "covered": true,
+      "regions": [],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://www.scmp.com/sport/hong-kong/article/3377001/siobhan-haughey-shakes-flu-qualifies-womens-200m-freestyle-final-beijing",
+          "date": "2026-12-06",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.yahoo.com/news/world/articles/heavy-casualties-ukrainian-drones-strike-161400141.html",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "http://www.africanews.com/2026/12/03/drone-attacks-overwhelm-hospital-as-fighting-intensifies-in-eastern-dr-congo/",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/region/iran-says-us-sanctions-affect-patients-access-to-medicines",
+          "date": "2026-12-04",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D9.2": {
+      "covered": true,
+      "regions": [],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://www.scmp.com/week-asia/economics/article/3376829/local-growth-or-foreign-yields-indonesias-danantara-chases-both",
+          "date": "2026-12-06",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/finance/key-indicators-of-world-commodity-stock-and-currency-markets-05-12-2026",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://kz.kursiv.media/en/2026-12-04/engk-nknk-kazakhstans-central-bank-holds-base-rate-steady/",
+          "date": "2026-12-04",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.kucoin.com/news/flash/global-central-banks-to-announce-policy-decisions-next-week-focusing-on-fed-s-cpi-data",
+          "date": "2026-12-04",
+          "cluster": "F-financial",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D9.3": {
+      "covered": true,
+      "regions": [
+        "middle-east"
+      ],
+      "value": 0.67,
+      "sources": [
+        {
+          "url": "https://thedefensepost.com/2026/12/06/iran-says-five-tankers-caught-fire-on-unauthorized-hormuz-route/",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.nationthailand.com/news/world/40074334",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://beninwebtv.bj/en/strait-of-hormuz-five-tankers-hit-by-explosions-according-to-tehran/",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/other-countries/iran-says-five-oil-tankers-caught-fire-after-striking-mines-near-hormuz",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D9.4": {
+      "covered": true,
+      "regions": [],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3376996/hegseth-seeks-bare-minimum-us15-trillion-boost-weapons-stockpile",
+          "date": "2026-12-06",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/other-countries/germany-turns-to-reserve-power-plants-as-wind-and-solar-output-falls",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D9.5": {
+      "covered": true,
+      "regions": [],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://biz.heraldcorp.com/article/10958244",
+          "date": "2026-12-03",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://en.yna.co.kr/view/AEN20261203009000315",
+          "date": "2026-12-03",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://www.kmib.co.kr/en/article/20261202502358",
+          "date": "2026-12-02",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://thediplomat.com/2026/11/uzbekistan-passes-its-first-standalone-mobilization-law/",
+          "date": "2026-11-30",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    },
+    "D9.6a": {
+      "covered": true,
+      "regions": [],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://restofworld.org/2026/satellite-internet-starlink-shutdown/",
+          "date": "2026-12-03",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://thediplomat.com/2026/12/how-indias-it-rules-enable-algorithmic-censorship/",
+          "date": "2026-12-03",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://hromadske.ua/en/heopolityka/275373-uk-targets-developers-of-russias-starlink-rival-in-new-sanctions-package",
+          "date": "2026-12-02",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/region/araghchi-guterres-discuss-strait-of-hormuz-situation-in-doha",
+          "date": "2026-12-06",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        }
+      ]
+    },
+    "D9.6b": null,
+    "D9.7": {
+      "covered": true,
+      "regions": [],
+      "value": 0.33,
+      "sources": [
+        {
+          "url": "https://www.eng.kavkaz-uzel.eu/articles/80739",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+          "date": "2026-12-05",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        },
+        {
+          "url": "https://report.az/en/region/external-power-restored-to-zaporizhzhia-nuclear-plant",
+          "date": "2026-12-05",
+          "cluster": "B-state-media",
+          "type": "secondary",
+          "state_affiliated": true
+        },
+        {
+          "url": "https://civil.ge/archives/762752",
+          "date": "2026-12-03",
+          "cluster": "A-mainstream",
+          "type": "secondary",
+          "state_affiliated": false
+        }
+      ]
+    }
+  },
+  "driverConfidence": {
+    "D1": {
+      "level": "medium",
+      "reason": "Покрыто 6 из 6; удары по Украине, развёртывание подлодок и гипersonic-батарей подтверждены независимыми кластерами, по D1.6 — измеренная оценка разведений."
+    },
+    "D2": {
+      "level": "medium",
+      "reason": "Покрыто 5 из 5; ядерная риторика Ирана и КНДР-субмарина подтверждены, D2.4–D2.5 — измеренные оценки при смешанных сигналах."
+    },
+    "D3": {
+      "level": "medium",
+      "reason": "Покрыто 5 из 5; санкционные пакеты и переговоры подтверждены несколькими кластерами."
+    },
+    "D4": {
+      "level": "high",
+      "reason": "Покрыто 6 из 6; нефтяной скачок, санкции и торговые соглашения подтверждены кластерами A/B/F."
+    },
+    "D5": {
+      "level": "medium",
+      "reason": "Покрыто 4 из 4; кибератаки подтверждены, по D5.3–D5.4 — измеренные оценки информационного фона."
+    },
+    "D6": {
+      "level": "medium",
+      "reason": "Покрыто 4 из 4; мобилизация и гуманитарные шаги подтверждены, часть источников — стороны конфликтов."
+    },
+    "D7": {
+      "level": "medium",
+      "reason": "Покрыто 4 из 4; удары вне театра и выход третьих сторон подтверждены разными кластерами."
+    },
+    "D8": {
+      "level": "medium",
+      "reason": "Покрыто 4 из 4; мирные рамки подтверждены, прекращение огня и мониторинг — измеренные оценки."
+    },
+    "D9": {
+      "level": "medium",
+      "reason": "Покрыто 8 из 8; страхование и финансовая изоляция подтверждены, кадровые меры и информационный контур — измеренные оценки (Д9 не может быть high без прямого подтверждения)."
+    }
+  },
+  "blindReasons": {
+    "D9.6b": "searched-none"
+  },
+  "sources": [
+    {
+      "id": "tbsnews-12-06-1",
+      "title": {
+        "ru": "Иран предупредил страны, помогающие морской блокаде США, что будет считать их противниками",
+        "en": "Iran warns nations assisting US naval blockade they will be treated as adversaries"
+      },
+      "domain": "tbsnews.net",
+      "url": "https://www.tbsnews.net/worldbiz/middle-east/iran-warns-nations-assisting-us-naval-blockade-they-will-be-treated-adversaries",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "shafaq-12-06-1",
+      "title": {
+        "ru": "Блокада США ведёт Иран к нулевым доходам от нефти",
+        "en": "US blockade pushes Iran toward zero oil income"
+      },
+      "domain": "shafaq.com",
+      "url": "https://shafaq.com/en/World/US-blockade-pushes-Iran-toward-zero-oil-income",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "thedefensepost-12-06-1",
+      "title": {
+        "ru": "Литва приостановила дополнительное развёртывание войск на границе с Калининградом",
+        "en": "Lithuania Suspends Extra Troop Deployment on Kaliningrad Border"
+      },
+      "domain": "thedefensepost.com",
+      "url": "https://thedefensepost.com/2026/12/06/lithuania-suspends-extra-troop-deployment-on-kaliningrad-border/",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "scmp-12-06-1",
+      "title": {
+        "ru": "Интерес Китая к тримаранным боевым кораблям растёт: спутник заметил новое судно",
+        "en": "China’s interest in trimaran warships deepens as satellite spots new vessel"
+      },
+      "domain": "scmp.com",
+      "url": "https://www.scmp.com/news/china/military/article/3376969/chinas-interest-trimaran-warships-deepens-satellite-spots-new-vessel",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "wionews-12-06-1",
+      "title": {
+        "ru": "Воздушное пространство закрыто, истребители подняты: удар российских дронов и ракет по Украине заставил Польшу и НАТО действовать",
+        "en": "Airspace closed, jets scrambled: Russia's drone, missile strike on Ukraine prompts Poland, NATO to take action - What's happening"
+      },
+      "domain": "wionews.com",
+      "url": "https://www.wionews.com/world/airspace-closed-jets-scrambled-russia-s-drone-missile-strike-on-ukraine-prompts-poland-nato-to-take-action-what-s-happening-1759038305001",
+      "publication_date": "2026-12-01",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-1",
+      "title": {
+        "ru": "Коалиция во главе с Саудовской Аравией объявила военную операцию против хуситов",
+        "en": "Saudi-led coalition announces military operation against Houthis"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/other-countries/saudi-led-coalition-announces-military-operation-against-houthis",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "scmp-12-06-2",
+      "title": {
+        "ru": "Хегсет просит «как минимум» 1,5 трлн долларов на наращивание арсенала вооружений",
+        "en": "Hegseth seeks ‘bare minimum’ of US$1.5 trillion to ‌boost weapons stockpile"
+      },
+      "domain": "scmp.com",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3376996/hegseth-seeks-bare-minimum-us15-trillion-boost-weapons-stockpile",
+      "publication_date": "2026-12-06",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "voennoedelo-12-06-1",
+      "title": {
+        "ru": "Массированный ракетный удар России заставил Украину срочно перебазировать боевую авиацию",
+        "en": "Massive Russian missile attack forces Ukraine to urgently relocate combat aircraft"
+      },
+      "domain": "voennoedelo.com",
+      "url": "https://voennoedelo.com/en/posts/id23089-ukrainian-air-force-urgently-redeploys-aircraft-amid-russian-missile-strikes",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-2",
+      "title": {
+        "ru": "АБР одобрил кредит на 219,2 млн евро на модернизацию железных дорог Грузии",
+        "en": "ADB approves €219.2M loan to modernize Georgia's railways"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/region/adb-approves-219-2m-loan-to-modernize-georgia-s-railways",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "france24-12-06-1",
+      "title": {
+        "ru": "Ближний Восток онлайн: Израиль заявил об убийстве военного главы ХАМАС в ударе по Газе",
+        "en": "Middle East live: Israel says it killed Hamas military chief in Gaza strike"
+      },
+      "domain": "france24.com",
+      "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+      "publication_date": "2026-12-06",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "aljazeera-12-06-1",
+      "title": {
+        "ru": "Израиль заявил об убийстве командира ХАМАС Нафеза Сабиха в атаке на Газу",
+        "en": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack"
+      },
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
+      "publication_date": "2026-12-06",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "scmp-12-06-3",
+      "title": {
+        "ru": "«Терпеливый» Путин рассчитывает на новое зимнее наступление, чтобы сломить Украину, считает глава ЦРУ",
+        "en": "‘Patient’ Putin banking on another winter offensive to break Ukraine: CIA chief"
+      },
+      "domain": "scmp.com",
+      "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377000/patient-putin-banking-another-winter-offensive-break-ukraine-cia-chief",
+      "publication_date": "2026-12-06",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "theguardian-12-06-1",
+      "title": {
+        "ru": "Камеры показали удар российского дрона по людям у рождественской ёлки в Украине — видео",
+        "en": "CCTV shows Russian drone strike on people next to Christmas tree in Ukraine – video"
+      },
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/world/video/2026/dec/05/cctv-shows-russian-drone-strike-on-people-next-to-christmas-tree-in-ukraine-video",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "allafrica-12-06-1",
+      "title": {
+        "ru": "Судан: удары дронов убили семь перемещённых мирных жителей в Голубом Ниле и повредили дом для гуманитарных сотрудников ООН в Южном Дарфуре",
+        "en": "Sudan: Drone Strikes Kill Seven Displaced Civilians in Blue Nile and Damage UN Aid Workers' Guest House in South Darfur"
+      },
+      "domain": "allafrica.com",
+      "url": "https://allafrica.com/stories/202612050099.html",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "radiotamazuj-12-06-1",
+      "title": {
+        "ru": "Удары дронов убили 35 мирных жителей в Западном Кордофане",
+        "en": "Drone strikes kill 35 civilians in West Kordofan"
+      },
+      "domain": "radiotamazuj.org",
+      "url": "https://www.radiotamazuj.org/en/news/article/drone-strikes-kill-35-civilians-in-west-kordofan",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-3",
+      "title": {
+        "ru": "Шесть человек погибли, дети ранены при российских атаках на Запорожье в Украине",
+        "en": "Six killed, children injured in Russian attacks on Ukraine's Zaporizhzhia"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/other-countries/six-killed-children-injured-in-russian-attacks-on-ukraine-s-zaporizhzhia",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "ukranews-12-06-1",
+      "title": {
+        "ru": "Россия перестала передавать ООН данные о своих военных спутниках после сообщений о возможном запуске спутника с ядерной полезной нагрузкой",
+        "en": "Russia stops providing UN with information about its military satellites following reports of possible launch of satellite carrying nuclear payload"
+      },
+      "domain": "ukranews.com",
+      "url": "https://ukranews.com/en/news/1192281-russia-has-stopped-providing-the-un-with-information-about-its-military-satellites-following",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "europesays-12-06-1",
+      "title": {
+        "ru": "Почему Япония рассматривает атомные подводные лодки",
+        "en": "Why Japan Is Weighing Nuclear Submarines"
+      },
+      "domain": "europesays.com",
+      "url": "https://www.europesays.com/3422999/",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "heise-12-06-1",
+      "title": {
+        "ru": "Спустя 60 лет Россия перестала регистрировать военные спутники в ООН",
+        "en": "After 60 years, Russia stops registering military satellites with UN"
+      },
+      "domain": "heise.de",
+      "url": "https://www.heise.de/en/news/After-60-years-Russia-stops-registering-military-satellites-with-UN-11549416.html",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "yahoo-12-06-1",
+      "title": {
+        "ru": "Первая атомная подводная лодка Северной Кореи близка к развёртыванию",
+        "en": "North Korea’s first nuclear submarine nears deployment"
+      },
+      "domain": "yahoo.com",
+      "url": "https://www.yahoo.com/news/world/articles/north-korea-first-nuclear-submarine-112359683.html",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-4",
+      "title": {
+        "ru": "Еврокомиссия выделила Украине 1,79 млрд евро на дроны, боеприпасы и системы ПВО",
+        "en": "European Commission disburses €1.79B to Ukraine for drones, ammunition, air defense systems"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/other-countries/european-commission-disburses-1-79b-to-ukraine-for-drones-ammunition-air-defense-systems",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-5",
+      "title": {
+        "ru": "Локальное прекращение огня вступило в силу на Запорожской АЭС, сообщил Гросси",
+        "en": "Local ceasefire takes effect at Zaporizhzhia NPP, says Grossi"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/other-countries/local-ceasefire-takes-effect-at-zaporizhzhia-npp-says-grossi",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "voennoedelo-12-06-2",
+      "title": {
+        "ru": "Литва приостановила развёртывание войск у Калининграда после предупреждения России",
+        "en": "Lithuania Suspends Troop Deployment Near Kaliningrad Following Russia’s Warning"
+      },
+      "domain": "voennoedelo.com",
+      "url": "https://voennoedelo.com/en/posts/id23051-lithuania-halts-troop-deployment-along-kaliningrad-border-after-moscow-s-warning",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "kyivpost-12-06-1",
+      "title": {
+        "ru": "Литва остановила дополнительное развёртывание войск на границе с Калининградом",
+        "en": "Lithuania Halts Extra Troop Deployment at Kaliningrad Border"
+      },
+      "domain": "kyivpost.com",
+      "url": "https://www.kyivpost.com/post/92065",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "timesofindia-12-06-1",
+      "title": {
+        "ru": "На камеру: последнее ядерное предупреждение Арагчи Трампу; глава МИД Ирана сделал заявление о фетве Хаменеи по ядерному оружию",
+        "en": "On Cam: Araghchi's Final Nuclear Warning To Trump; Iran FM Drops Khamenei's Nuke Fatwa Bombshell"
+      },
+      "domain": "timesofindia.indiatimes.com",
+      "url": "https://timesofindia.indiatimes.com/videos/international/on-cam-araghchis-final-nuclear-warning-to-trump-iran-fm-drops-khameneis-nuke-fatwa-bombshell/videoshow/136488912.cms",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "theweek-12-06-1",
+      "title": {
+        "ru": "«Если Иран снова будет стремиться к ядерному оружию, мы будем действовать»: Реувен Азар",
+        "en": "‘If Iran pursues nuclear weapons again, we will act’: Reuven Azar"
+      },
+      "domain": "theweek.in",
+      "url": "https://www.theweek.in/magazine/theweek/more/2026/12/04/if-iran-pursues-nuclear-weapons-again-we-will-act-reuven-azar.html",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "israelnationalnews-12-06-1",
+      "title": {
+        "ru": "Хегсет: операции США гарантируют, что Иран никогда не получит ядерное оружие",
+        "en": "Hegseth: US operations will guarantee Iran never acquires nuclear weapons"
+      },
+      "domain": "israelnationalnews.com",
+      "url": "https://www.israelnationalnews.com/news/437920",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "republicworld-12-06-1",
+      "title": {
+        "ru": "«Иран военно уничтожен»: Пит Хегсет заявил, что операции США не позволят Тегерану получить ядерное оружие",
+        "en": "'Iran Has Been Militarily Destroyed': Pete Hegseth Says US Operations Will Ensure Tehran Never Gets Nuclear Weapons"
+      },
+      "domain": "republicworld.com",
+      "url": "https://www.republicworld.com/global-news/iran-has-been-militarily-destroyed-pete-hegseth-says-us-operations-will-ensure-tehran-never-gets-nuclear-weapons-2026-12-06-142632",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-6",
+      "title": {
+        "ru": "Внешнее питание восстановлено на Запорожской АЭС",
+        "en": "External power restored to Zaporizhzhia nuclear plant"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/region/external-power-restored-to-zaporizhzhia-nuclear-plant",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "ua-12-06-1",
+      "title": {
+        "ru": "Глава МИД Ирана говорит, что ядерная доктрина обсуждается — The National",
+        "en": "Iran’s foreign minister says nuclear doctrine is being debated — The National"
+      },
+      "domain": "ua.news",
+      "url": "https://ua.news/en/dovkolo-svitu/glava-mzs-iranu-zaiaviv-pro-debati-shchodo-iadernoyi-doktrini-the-national",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "theguardian-12-06-2",
+      "title": {
+        "ru": "Иран может вновь открыть Ормузский пролив, если США признают его ядерные права, заявил генсек ООН",
+        "en": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general"
+      },
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "armscontrol-12-06-1",
+      "title": {
+        "ru": "Почему демократы пытаются заблокировать ядерную сделку Трампа с Саудовской Аравией?",
+        "en": "Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?"
+      },
+      "domain": "armscontrol.org",
+      "url": "https://www.armscontrol.org/media-citations/al-jazeera/2026-12-03",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "C-registries",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "armyrecognition-12-06-1",
+      "title": {
+        "ru": "Северная Корея завершает первую стратегическую атомную подлодку водоизмещением 8700 тонн с ракетами",
+        "en": "North Korea nears completion of its first 8700-ton nuclear-powered strategic missile submarine."
+      },
+      "domain": "armyrecognition.com",
+      "url": "https://www.armyrecognition.com/news/navy-news/2026/north-korea-nears-completion-of-its-first-8700-ton-nuclear-powered-strategic-missile-submarine",
+      "publication_date": "2026-12-03",
+      "accessed_date": "2026-12-06",
+      "source_type": "OSINT",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "straitstimes-12-06-1",
+      "title": {
+        "ru": "Отношения Германии с Тайванем не решает Китай, заявил высокопоставленный дипломат в Тайбэе",
+        "en": "Germany’s ties with Taiwan are not up to China, top diplomat in Taipei says"
+      },
+      "domain": "straitstimes.com",
+      "url": "https://www.straitstimes.com/asia/east-asia/germanys-ties-with-taiwan-are-not-up-to-china-top-diplomat-in-taipei-says",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "taipeitimes-12-06-1",
+      "title": {
+        "ru": "Дипломат: отношения Тайваня и Германии решает не Китай",
+        "en": "Taiwan and Germany ties not up to China: diplomat"
+      },
+      "domain": "taipeitimes.com",
+      "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868919",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-9",
+      "title": {
+        "ru": "Посольство Украины в Баку приспустило флаг в память о жертвах российских ракетных ударов",
+        "en": "Ukraine's Embassy in Baku lowers flag to half-mast in memory of victims of Russian missile strikes"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/other-countries/ukraine-s-embassy-in-baku-lowers-flag-to-half-mast-in-memory-of-victims-of-russian-missile-strikes",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "euronews-12-06-1",
+      "title": {
+        "ru": "Видео: кадры показывают повреждённое российским ударом дрона посольство Германии в Киеве",
+        "en": "Video. Footage shows German embassy in Kyiv damaged by Russian drone strike"
+      },
+      "domain": "euronews.com",
+      "url": "https://www.euronews.com/video/2026/12/03/footage-shows-german-embassy-in-kyiv-damaged-by-russian-drone-strike",
+      "publication_date": "2026-12-03",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "balkaninsight-12-06-1",
+      "title": {
+        "ru": "ООН выразила протест после того, как Косово объявило двух сотрудников «персонами нон грата»",
+        "en": "UN Protests After Kosovo Designates Two Employees ‘Personae Non Grata’"
+      },
+      "domain": "balkaninsight.com",
+      "url": "https://balkaninsight.com/2026/12/03/un-protests-kosovos-designation-of-two-unmik-employees-as-personae-non-grata/bi/",
+      "publication_date": "2026-12-03",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "al-monitor-12-06-1",
+      "title": {
+        "ru": "Глава «Хезболлы» обещает новые протесты против правительства Ливана",
+        "en": "Hezbollah chief vows more protests against Lebanese government"
+      },
+      "domain": "al-monitor.com",
+      "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-chief-vows-more-protests-against-lebanese-government",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-10",
+      "title": {
+        "ru": "Будущий военный глава НАТО предупредил о риске распространения войны в Европе",
+        "en": "Incoming NATO military chief warns of risk of war spreading in Europe"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/other-countries/incoming-nato-military-chief-warns-of-risk-of-war-spreading-in-europe",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "iranwire-12-06-1",
+      "title": {
+        "ru": "Офицер ВМС КСИР предупредил страны, присоединяющиеся к блокаде США, что получат «сетевой» ответ",
+        "en": "IRGC Navy Official Warns Countries Joining US Blockade Will Face Networked Response"
+      },
+      "domain": "iranwire.com",
+      "url": "https://iranwire.com/en/news/161136-irgc-navy-official-warns-countries-joining-us-blockade-will-face-networked-response/",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "scmp-12-06-4",
+      "title": {
+        "ru": "Китай поддержал призыв Африки к усилению влияния в Совете Безопасности ООН",
+        "en": "China backs Africa’s call for greater influence on UN Security Council"
+      },
+      "domain": "scmp.com",
+      "url": "https://www.scmp.com/news/china/diplomacy/article/3377006/china-backs-africas-call-greater-influence-un-security-council",
+      "publication_date": "2026-12-06",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "theconversation-12-06-1",
+      "title": {
+        "ru": "Вывод ООН о вероятных военных преступлениях Израиля в Ливане может быть необязательным к исполнению, но это не значит, что он не важен",
+        "en": "UN finding of likely Israeli war crimes in Lebanon may be non‑binding – but that doesn’t mean it isn’t important"
+      },
+      "domain": "theconversation.com",
+      "url": "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "ukranews-12-06-3",
+      "title": {
+        "ru": "22-й пакет санкций: как отсечь финансовую инфраструктуру России, обслуживающую войну",
+        "en": "The 22nd Sanctions Package: How to Cut Off Russia’s Financial Infrastructure for War"
+      },
+      "domain": "ukranews.com",
+      "url": "https://ukranews.com/en/publication/4837-the-22nd-round-of-sanctions-how-to-disrupt-russias-financial-infrastructure-for-war",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-11",
+      "title": {
+        "ru": "Иран заявляет, что санкции США мешают пациентам получать лекарства",
+        "en": "Iran says US sanctions affect patients' access to medicines"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/region/iran-says-us-sanctions-affect-patients-access-to-medicines",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "cnbctv18-12-06-1",
+      "title": {
+        "ru": "GTRI предостерегает от поспешной торговой сделки с США: пошлина в 17 % может поставить индийских экспортёров в невыгодное положение",
+        "en": "GTRI warns against rushing into US trade deal, says 17% tariff could leave Indian exporters at disadvantage"
+      },
+      "domain": "cnbctv18.com",
+      "url": "https://www.cnbctv18.com/business/gtri-warns-against-rushing-into-us-trade-deal-says-17-pc-tariff-could-leave-indian-exporters-at-disadvantage-20047418.htm",
+      "publication_date": "2026-12-03",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "F-financial",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-12",
+      "title": {
+        "ru": "Хаджиев и Симонян осмотрели Гянджу после переговоров по мирной повестке",
+        "en": "Hajiyev, Simonyan tour Ganja after talks on peace agenda"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/foreign-politics/hajiyev-simonyan-tour-ganja-after-talks-on-peace-agenda",
+      "publication_date": "2026-12-06",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "thenationalnews-12-06-1",
+      "title": {
+        "ru": "Политика Израиля на Ближнем Востоке стала предметом разбора на форуме в Дохе",
+        "en": "Israel’s Middle East policies come under scrutiny at Doha Forum"
+      },
+      "domain": "thenationalnews.com",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/05/israels-middle-east-policies-come-under-scrutiny-at-doha-forum/",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "thesun-12-06-1",
+      "title": {
+        "ru": "Путин проигнорировал срочный призыв Запада к мирным переговорам, а его войска ударили по ключевой электростанции Украины в ходе массированного ракетного обстрела",
+        "en": "Putin snubs West’s urgent call for peace talks as despot strikes key Ukrainian electricity station in huge missile blitz"
+      },
+      "domain": "thesun.co.uk",
+      "url": "https://www.thesun.co.uk/news/41272912/putin-snubs-peace-talks-missile-blitz/",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "france24-12-06-2",
+      "title": {
+        "ru": "Европа настаивает на мирных переговорах по Украине, пока Россия разжигает новый скандал",
+        "en": "Europe pushes for Ukraine peace talks as Russia fuels new controversy"
+      },
+      "domain": "france24.com",
+      "url": "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "thediplomat-12-06-1",
+      "title": {
+        "ru": "Ключевые интересы Пакистана нашли место на переговорах в Москве",
+        "en": "Pakistan’s Core Interests Find Space in Moscow Talks"
+      },
+      "domain": "thediplomat.com",
+      "url": "https://thediplomat.com/2026/12/pakistans-core-interests-find-space-in-moscow-talks/",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-38",
+      "title": {
+        "ru": "Казахстан призвал ускорить формирование портфеля проектов Тюркского инвестиционного фонда",
+        "en": "Kazakhstan calls for accelerating formation of project pipeline for Turkic Investment Fund"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/finance/kazakhstan-calls-for-accelerating-formation-of-project-pipeline-for-turkic-investment-fund",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "eng-12-06-1",
+      "title": {
+        "ru": "Освобождённые сторонники евроинтеграции присоединились к субботнему маршу в Тбилиси",
+        "en": "Released supporters of Eurointegration joined the Saturday march in Tbilisi."
+      },
+      "domain": "eng.kavkaz-uzel.eu",
+      "url": "https://www.eng.kavkaz-uzel.eu/articles/80739",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "france24-12-06-3",
+      "title": {
+        "ru": "Не менее пяти человек погибли при нападении на шахту в Пакистане, десятки остаются в заложниках",
+        "en": "At least five killed in Pakistan mine attack, dozens still held hostage"
+      },
+      "domain": "france24.com",
+      "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "npr-12-06-1",
+      "title": {
+        "ru": "Пакистанский чиновник: 5 погибших при нападении на лагерь шахты в Белуджистане, многие захвачены в заложники",
+        "en": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage"
+      },
+      "domain": "npr.org",
+      "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "scmp-12-06-5",
+      "title": {
+        "ru": "Пакистан заявил, что все террористы убиты, после гибели 8 заложников при нападении на шахтёрский лагерь",
+        "en": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack"
+      },
+      "domain": "scmp.com",
+      "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-13",
+      "title": {
+        "ru": "Сеймур Мардалиев: гуманитарная помощь Азербайджана Украине достигла 55 млн долларов",
+        "en": "Seymur Mardaliyev: Azerbaijan's humanitarian aid to Ukraine reaches $55 million"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/foreign-politics/seymur-mardaliyev-azerbaijan-s-humanitarian-aid-to-ukraine-reaches-55-million",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "scotsman-12-06-1",
+      "title": {
+        "ru": "Пошлины и блокады: как развалилась торговая сделка Великобритании с Индией по виски",
+        "en": "Tariffs and blockades: How the UK’s whisky trade deal with India unravelled"
+      },
+      "domain": "scotsman.com",
+      "url": "https://www.scotsman.com/business/scotch-whisky-india-tariffs-uk-trade-deal-9487715",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "indiaweekly-12-06-1",
+      "title": {
+        "ru": "Индийско-американские торговые переговоры завершились: тарифное давление повышает ставки для экспортёров",
+        "en": "India-US trade talks end as tariff pressure raises stakes for exporters"
+      },
+      "domain": "indiaweekly.biz",
+      "url": "https://www.indiaweekly.biz/india-us-trade-talks-end-as-tariff-pressure-raises-stakes-for-exporters/",
+      "publication_date": "2026-12-03",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-15",
+      "title": {
+        "ru": "Арагчи и Гутерриш обсудили ситуацию в Ормузском проливе в Дохе",
+        "en": "Araghchi, Guterres discuss Strait of Hormuz situation in Doha"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/region/araghchi-guterres-discuss-strait-of-hormuz-situation-in-doha",
+      "publication_date": "2026-12-06",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "thedefensepost-12-06-3",
+      "title": {
+        "ru": "Иран заявил, что пять танкеров загорелись на «несанкционированном» маршруте в Ормузе",
+        "en": "Iran Says Five Tankers Caught Fire on ‘Unauthorized’ Hormuz Route"
+      },
+      "domain": "thedefensepost.com",
+      "url": "https://thedefensepost.com/2026/12/06/iran-says-five-tankers-caught-fire-on-unauthorized-hormuz-route/",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "nationthailand-12-06-1",
+      "title": {
+        "ru": "Иран заявил о пяти взрывах на танкерах в Ормузе, пока США расследуют крушение F-16",
+        "en": "Iran claims five tanker explosions in Hormuz as US probes F-16 crash"
+      },
+      "domain": "nationthailand.com",
+      "url": "https://www.nationthailand.com/news/world/40074334",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "beninwebtv-12-06-1",
+      "title": {
+        "ru": "Ормузский пролив: по данным Тегерана, пять танкеров пострадали от взрывов",
+        "en": "Strait of Hormuz: Five Tankers Hit by Explosions, According to Tehran"
+      },
+      "domain": "beninwebtv.bj",
+      "url": "https://beninwebtv.bj/en/strait-of-hormuz-five-tankers-hit-by-explosions-according-to-tehran/",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-16",
+      "title": {
+        "ru": "Иран заявил, что пять нефтяных танкеров загорелись после подрыва на минах близ Ормуза",
+        "en": "Iran says five oil tankers caught fire after striking mines near Hormuz"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/other-countries/iran-says-five-oil-tankers-caught-fire-after-striking-mines-near-hormuz",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "albeu-12-06-1",
+      "title": {
+        "ru": "Дэниел Сервер: политическая нормализация между Косово и Сербией кажется далёкой; Приштина должна укреплять связи с США и ЕС",
+        "en": "Daniel Serwer: Political normalization between Kosovo and Serbia seems distant; Pristina should strengthen ties with the US and EU"
+      },
+      "domain": "albeu.com",
+      "url": "https://albeu.com/english/daniel-serwer-political-normalization-between-kosovo-and-serbia-seems-distant-pristina-should-strengthen-ties-with-the-us-and-eu/1127564/",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "newindianexpress-12-06-1",
+      "title": {
+        "ru": "США в основном создали тарифную базу, заявил Гойял; он надеется преодолеть препятствие в торговой сделке в ближайшем будущем",
+        "en": "US largely puts tariff framework in place, says Goyal; hopeful of crossing hump on trade deal in near future"
+      },
+      "domain": "newindianexpress.com",
+      "url": "https://www.newindianexpress.com/business/2026/Dec/03/us-largely-puts-tariff-framework-in-place-says-goyal-hopeful-of-crossing-hump-on-trade-deal-in-near-future-2",
+      "publication_date": "2026-12-03",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-17",
+      "title": {
+        "ru": "Нефть Azeri Light подешевела ниже 106 долларов за баррель",
+        "en": "Azeri Light crude falls below $106 per barrel"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/energy/azeri-light-crude-falls-below-106-per-barrel",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "kz-12-06-1",
+      "title": {
+        "ru": "Центробанк Казахстана сохранил базовую ставку без изменений",
+        "en": "Kazakhstan’s central bank holds base rate steady"
+      },
+      "domain": "kz.kursiv.media",
+      "url": "https://kz.kursiv.media/en/2026-12-04/engk-nknk-kazakhstans-central-bank-holds-base-rate-steady/",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "kucoin-12-06-1",
+      "title": {
+        "ru": "Мировые центробанки объявят о решениях на следующей неделе; в центре внимания — данные ФРС по потребительским ценам",
+        "en": "Global central banks to announce policy decisions next week, with focus on the Fed's CPI data"
+      },
+      "domain": "kucoin.com",
+      "url": "https://www.kucoin.com/news/flash/global-central-banks-to-announce-policy-decisions-next-week-focusing-on-fed-s-cpi-data",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "F-financial",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "civil-12-06-1",
+      "title": {
+        "ru": "Годовая инфляция в Грузии в ноябре 2026 года осталась на уровне 5,9 %",
+        "en": "Georgia’s Annual Inflation Remains 5.9% in November 2026"
+      },
+      "domain": "civil.ge",
+      "url": "https://civil.ge/archives/762812",
+      "publication_date": "2026-12-03",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "note-12-06-1",
+      "title": {
+        "ru": "Цены на нефть взлетели! Как это отразится на акциях и дивидендах? Связь высоких цен на нефть и инвестиций в акции, о которой важно знать новичкам",
+        "en": "Crude Oil Prices Surge! How Will Stock Prices and Dividends Be Affected? The Relationship Between High Oil Prices and Stock Investing That Beginners Should Know"
+      },
+      "domain": "note.com",
+      "url": "https://note.com/limber_nerine545/n/n6027a2ed9605?hl=en",
+      "publication_date": "2026-12-02",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "aljazeera-12-06-2",
+      "title": {
+        "ru": "Война с Ираном онлайн: Саудовская Аравия, Иран, Катар, Турция, Пакистан и Египет призывают к дипломатии",
+        "en": "Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy"
+      },
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+      "publication_date": "2026-12-06",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "thehill-12-06-1",
+      "title": {
+        "ru": "Все стороны войны с Ираном находят стимулы к эскалации",
+        "en": "All sides of the Iran War are finding incentives to escalate"
+      },
+      "domain": "thehill.com",
+      "url": "https://thehill.com/opinion/national-security/6259597-iran-war-escalation-incentives/",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "scmp-12-06-7",
+      "title": {
+        "ru": "Manulife стала очередной жертвой кибератак с участием ИИ: 300 организаций запросили проверку",
+        "en": "Manulife latest victim in AI-driven cyberattacks as 300 institutions seek scans"
+      },
+      "domain": "scmp.com",
+      "url": "https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans",
+      "publication_date": "2026-12-06",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-19",
+      "title": {
+        "ru": "ФБР предупреждает: хакеры всё чаще используют ИИ против государств и компаний",
+        "en": "FBI warns hackers increasingly use AI to target governments and companies"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/other-countries/fbi-warns-hackers-increasingly-use-ai-to-target-governments-and-companies",
+      "publication_date": "2026-12-06",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "ynetnews-12-06-1",
+      "title": {
+        "ru": "Иранские хакеры встроили ИИ в кибератаки на критическую инфраструктуру Запада",
+        "en": "Iranian hackers integrate AI into cyberattacks targeting critical infrastructure in the West"
+      },
+      "domain": "ynetnews.com",
+      "url": "https://www.ynetnews.com/tech-and-digital/article/rk7qg4ml7e",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "channelnewsasia-12-06-1",
+      "title": {
+        "ru": "Британия запретит выплату выкупа и ужесточит правила сообщения о кибератаках",
+        "en": "Britain to ban ransom payments, tighten cyberattack reporting rules"
+      },
+      "domain": "channelnewsasia.com",
+      "url": "https://www.channelnewsasia.com/business/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-6602231",
+      "publication_date": "2026-12-03",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "france24-12-06-4",
+      "title": {
+        "ru": "Франция вдвое сократит число туристических виз для россиян на фоне опасений иностранного вмешательства",
+        "en": "France to halve number of tourist visas to Russians amid growing fears of foreign interference"
+      },
+      "domain": "france24.com",
+      "url": "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-20",
+      "title": {
+        "ru": "CCTV+: участники Всемирного видео-медиафорума посетили музеи и технопарки Чанша",
+        "en": "CCTV+: Global Video Media Forum participants visit museums and technology parks in Changsha"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/media/cctv-global-video-media-forum-participants-visit-museums-and-technology-parks-in-changsha",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-39",
+      "title": {
+        "ru": "Участники диалога СМИ Глобального Юга обсудили ответственное использование ИИ",
+        "en": "Participants in Global South Media Dialogue discuss responsible use of AI"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/media/participants-in-global-south-media-dialogue-discuss-responsible-use-of-ai",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "thediplomat-12-06-2",
+      "title": {
+        "ru": "Как индийские правила в сфере ИТ открывают дорогу алгоритмической цензуре",
+        "en": "How India’s IT Rules Enable Algorithmic Censorship"
+      },
+      "domain": "thediplomat.com",
+      "url": "https://thediplomat.com/2026/12/how-indias-it-rules-enable-algorithmic-censorship/",
+      "publication_date": "2026-12-03",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-22",
+      "title": {
+        "ru": "Узбекистан предложил разработать соглашение о правовой помощи по коммерческим вопросам между странами-членами ОТГ",
+        "en": "Uzbekistan proposes drafting agreement on legal assistance in commercial matters among OTS member countries"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/business/uzbekistan-proposes-drafting-agreement-on-legal-assistance-in-commercial-matters-among-ots-member-countries",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "biz-12-06-1",
+      "title": {
+        "ru": "Два года после военного положения: как политика расколола повседневную жизнь",
+        "en": "Two years after martial law: How politics tore apart everyday life"
+      },
+      "domain": "biz.heraldcorp.com",
+      "url": "https://biz.heraldcorp.com/article/10958244",
+      "publication_date": "2026-12-03",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "en-12-06-1",
+      "title": {
+        "ru": "Правящая и оппозиционная партии обменялись упрёками к второй годовщине введения военного положения",
+        "en": "Rival parties trade barbs on 2nd anniv. of martial law declaration"
+      },
+      "domain": "en.yna.co.kr",
+      "url": "https://en.yna.co.kr/view/AEN20261203009000315",
+      "publication_date": "2026-12-03",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "kmib-12-06-1",
+      "title": {
+        "ru": "[Редакционная статья] Правящая и оппозиционная партии забыли уроки военного положения. Что изменилось за два года?",
+        "en": "[Editorial] Ruling and Opposition Parties Have Forgotten Martial Law's Lessons. What Has Changed in Two Years?"
+      },
+      "domain": "kmib.co.kr",
+      "url": "https://www.kmib.co.kr/en/article/20261202502358",
+      "publication_date": "2026-12-02",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "aljazeera-12-06-3",
+      "title": {
+        "ru": "Машины смыло потоками: наводнения опустошили Азорские острова Португалии",
+        "en": "Cars swept away as floods devastate Portugal’s Azores"
+      },
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores",
+      "publication_date": "2026-12-06",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "npr-12-06-2",
+      "title": {
+        "ru": "Жители Атланты всё ещё восстанавливаются после шторма, обрушившегося на побережье Флориды",
+        "en": "Communities in Atlanta are still recovering from the storm that hit Florida's coast"
+      },
+      "domain": "npr.org",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "scmp-12-06-8",
+      "title": {
+        "ru": "Наводнения в Газе усиливают риски для здоровья семей в палатках",
+        "en": "Gaza floods increase health risks for tent families"
+      },
+      "domain": "scmp.com",
+      "url": "https://www.scmp.com/news/world/middle-east/article/3376988/gaza-floods-increase-health-risks-tent-families",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "en-12-06-2",
+      "title": {
+        "ru": "Даже Северная Корея модернизировала свои Су-25 для носителей копий крылатых ракет Storm Shadow, а России это не удалось",
+        "en": "Even North Korea Has Upgraded Its Su-25s to Carry Storm Shadow Clone Cruise Missile, While russia Has Failed to Do the Same"
+      },
+      "domain": "en.defence-ua.com",
+      "url": "https://en.defence-ua.com/news/even_north_korea_has_upgraded_its_su_25s_to_carry_storm_shadow_clone_cruise_missile_while_russia_has_failed_to_do_the_same-20598.html",
+      "publication_date": "2026-11-30",
+      "accessed_date": "2026-12-06",
+      "source_type": "OSINT",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "civil-12-06-2",
+      "title": {
+        "ru": "Ещё одна группа проевропейских протестующих и участников демонстраций 4 октября вышли из тюрьмы",
+        "en": "Another Group of Pro-EU Protesters, October 4 Demonstrators Leave Prison"
+      },
+      "domain": "civil.ge",
+      "url": "https://civil.ge/archives/762790",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "oc-media-12-06-1",
+      "title": {
+        "ru": "Часть проевропейских протестующих вышли из тюрьмы, пока украинцев отправили в изолятор",
+        "en": "Some pro-European protesters leave prison while Ukrainians sent to detention facility"
+      },
+      "domain": "oc-media.org",
+      "url": "https://oc-media.org/some-pro-european-protesters-leave-prison-while-ukrainians-sent-to-detention-facility/",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "aljazeera-12-06-4",
+      "title": {
+        "ru": "Лидеры ультраортодоксов Израиля обсуждают коалиционное предложение Эйзенкота",
+        "en": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal"
+      },
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal",
+      "publication_date": "2026-12-06",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "english-12-06-1",
+      "title": {
+        "ru": "Развёртывание войск Пакистана в Саудовской Аравии: что это значит для региональной безопасности",
+        "en": "Pakistan’s troop deployment to Saudi Arabia: What it means for regional security"
+      },
+      "domain": "english.alarabiya.net",
+      "url": "https://english.alarabiya.net/features/2026/12/02/pakistan-s-troop-deployment-to-saudi-arabia-what-it-means-for-regional-security",
+      "publication_date": "2026-12-02",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "english-12-06-2",
+      "title": {
+        "ru": "Южный Судан отправит 750 военных в ДР Конго для борьбы с повстанцами",
+        "en": "S. Sudan to send 750 troops to DR Congo to fight rebels"
+      },
+      "domain": "english.ahram.org.eg",
+      "url": "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=483353",
+      "publication_date": "2026-12-01",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "aljazeera-12-06-5",
+      "title": {
+        "ru": "Иран заявил, что пять нефтяных танкеров загорелись в Ормузском проливе",
+        "en": "Five oil tankers catch fire in Strait of Hormuz, Iran says"
+      },
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "africanews-12-06-1",
+      "title": {
+        "ru": "Миграционное агентство ООН прекращает поддержку депортированных США в Камерун",
+        "en": "UN migration agency ends support for US deportees to Cameroon"
+      },
+      "domain": "africanews.com",
+      "url": "http://www.africanews.com/2026/12/03/un-migration-agency-ends-support-for-us-deportees-to-cameroon/",
+      "publication_date": "2026-12-03",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "timesofisrael-12-06-1",
+      "title": {
+        "ru": "Генсек ООН: Израиль стремится максимально дестабилизировать регион",
+        "en": "UN chief: Israel seeking to destabilize the region as much as possible"
+      },
+      "domain": "timesofisrael.com",
+      "url": "https://www.timesofisrael.com/liveblog_entry/un-chief-israel-seeking-to-destabilize-the-region-as-much-as-possible/",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "civil-12-06-3",
+      "title": {
+        "ru": "Мандат мониторинговой миссии ЕС в Грузии продлён на два года",
+        "en": "EU Monitoring Mission Mandate in Georgia Extended for Two Years"
+      },
+      "domain": "civil.ge",
+      "url": "https://civil.ge/archives/762935",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "aljazeera-12-06-6",
+      "title": {
+        "ru": "Генсек ООН осудил удар дрона по гуманитарному объекту в Судане",
+        "en": "UN chief condemns drone strike on humanitarian site in Sudan"
+      },
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan",
+      "publication_date": "2026-12-03",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-31",
+      "title": {
+        "ru": "Эмир Катара и президент США обсудили деэскалацию на Ближнем Востоке",
+        "en": "Qatar's Amir, US president discuss de-escalation in Middle East"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/other-countries/qatar-s-amir-us-president-discuss-de-escalation-in-middle-east",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "scmp-12-06-10",
+      "title": {
+        "ru": "Шивон Хоги оправилась от гриппа и вышла в финал на 200 м вольным стилем среди женщин в Пекине",
+        "en": "Siobhan Haughey shakes off flu, qualifies for women’s 200m freestyle final in Beijing"
+      },
+      "domain": "scmp.com",
+      "url": "https://www.scmp.com/sport/hong-kong/article/3377001/siobhan-haughey-shakes-flu-qualifies-womens-200m-freestyle-final-beijing",
+      "publication_date": "2026-12-06",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "yahoo-12-06-3",
+      "title": {
+        "ru": "«Тяжёлые потери»: украинские дроны в третий раз ударили по российской базе «Рубикон» — видео",
+        "en": "\"Heavy casualties\": Ukrainian drones strike Russian Rubicon base for third time – video"
+      },
+      "domain": "yahoo.com",
+      "url": "https://www.yahoo.com/news/world/articles/heavy-casualties-ukrainian-drones-strike-161400141.html",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "africanews-12-06-2",
+      "title": {
+        "ru": "Атаки дронов перегрузили больницу на фоне обострения боёв на востоке ДР Конго",
+        "en": "Drone attacks overwhelm hospital as fighting intensifies in eastern DR Congo"
+      },
+      "domain": "africanews.com",
+      "url": "http://www.africanews.com/2026/12/03/drone-attacks-overwhelm-hospital-as-fighting-intensifies-in-eastern-dr-congo/",
+      "publication_date": "2026-12-04",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "scmp-12-06-11",
+      "title": {
+        "ru": "Рост внутри страны или зарубежная доходность? Индонезийский Danantara гонится за обоими",
+        "en": "Local growth or foreign yields? Indonesia’s Danantara chases both"
+      },
+      "domain": "scmp.com",
+      "url": "https://www.scmp.com/week-asia/economics/article/3376829/local-growth-or-foreign-yields-indonesias-danantara-chases-both",
+      "publication_date": "2026-12-06",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-33",
+      "title": {
+        "ru": "Ключевые индикаторы мировых сырьевых, фондовых и валютных рынков (05.12.2026)",
+        "en": "Key indicators of world commodity, stock, and currency markets (05.12.2026)"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/finance/key-indicators-of-world-commodity-stock-and-currency-markets-05-12-2026",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "report-12-06-35",
+      "title": {
+        "ru": "Германия обратилась к резервным электростанциям из-за падения выработки ветра и солнца",
+        "en": "Germany turns to reserve power plants as wind and solar output falls"
+      },
+      "domain": "report.az",
+      "url": "https://report.az/en/other-countries/germany-turns-to-reserve-power-plants-as-wind-and-solar-output-falls",
+      "publication_date": "2026-12-05",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "thediplomat-12-06-3",
+      "title": {
+        "ru": "Узбекистан принял первый самостоятельный закон о мобилизации",
+        "en": "Uzbekistan Passes Its First Standalone Mobilization Law"
+      },
+      "domain": "thediplomat.com",
+      "url": "https://thediplomat.com/2026/11/uzbekistan-passes-its-first-standalone-mobilization-law/",
+      "publication_date": "2026-11-30",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "restofworld-12-06-1",
+      "title": {
+        "ru": "Миф о спутниковой сети, устойчивой к отключениям",
+        "en": "The myth of the shutdown-proof satellite network"
+      },
+      "domain": "restofworld.org",
+      "url": "https://restofworld.org/2026/satellite-internet-starlink-shutdown/",
+      "publication_date": "2026-12-03",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "hromadske-12-06-1",
+      "title": {
+        "ru": "Британия в новом пакете санкций нацелилась на разработчиков российского конкурента Starlink",
+        "en": "UK targets developers of Russia’s Starlink rival in new sanctions package"
+      },
+      "domain": "hromadske.ua",
+      "url": "https://hromadske.ua/en/heopolityka/275373-uk-targets-developers-of-russias-starlink-rival-in-new-sanctions-package",
+      "publication_date": "2026-12-02",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "civil-12-06-4",
+      "title": {
+        "ru": "Ещё четверых осуждённых за проевропейские протесты освободили после двухлетнего заключения",
+        "en": "Four More Jailed Over Pro-EU Protests Released After Serving Two-Year Prison Sentences"
+      },
+      "domain": "civil.ge",
+      "url": "https://civil.ge/archives/762752",
+      "publication_date": "2026-12-03",
+      "accessed_date": "2026-12-06",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    }
+  ],
+  "rejected": []
+}

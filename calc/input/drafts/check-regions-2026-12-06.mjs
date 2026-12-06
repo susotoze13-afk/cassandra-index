@@ -1,0 +1,15 @@
+﻿import { readFileSync } from 'node:fs';
+import { PARAMS } from '../../params.js';
+import { regionIdsFor } from '../../../js/data.js';
+import { expandRegionAttribution } from '../../country-layer.js';
+import { attributedSignals } from '../../engine.js';
+const input = JSON.parse(readFileSync('calc/input/2026-12-06.json', 'utf8'));
+const overlay = JSON.parse(readFileSync('calc/input/countries/2026-12-06.json', 'utf8'));
+const ref = JSON.parse(readFileSync('data/regions/reference.json', 'utf8'));
+const regionIds = regionIdsFor('2.0');
+const base = attributedSignals(input.criteria, regionIds, PARAMS, '2026-12-06', 'regions');
+const expandedCriteria = expandRegionAttribution(input.criteria, ref, '2.0');
+const exp = attributedSignals(expandedCriteria, regionIds, PARAMS, '2026-12-06', 'regions');
+console.log('base signals', JSON.stringify(Object.fromEntries(regionIds.map(r => [r, base[r]?.nReg ?? 0]))));
+console.log('expanded   ', JSON.stringify(Object.fromEntries(regionIds.map(r => [r, exp[r]?.nReg ?? 0]))));
+console.log('all >=2 expanded:', regionIds.every(r => (exp[r]?.nReg ?? 0) >= 2));

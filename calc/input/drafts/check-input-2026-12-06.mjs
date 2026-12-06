@@ -1,0 +1,13 @@
+﻿import { readFileSync } from 'node:fs';
+import { validate } from '../../engine.js';
+import { PARAMS } from '../../params.js';
+import { regionIdsFor } from '../../../js/data.js';
+import { validateInputSources, validateSourceIndependence } from '../../calc.js';
+const input = JSON.parse(readFileSync('calc/input/2026-12-06.json', 'utf8'));
+const regionIds = regionIdsFor('2.0');
+const e1 = validate(input, PARAMS, regionIds);
+const e2 = validateInputSources(input.sources, PARAMS);
+const e3 = validateSourceIndependence(input, PARAMS);
+console.log('validate:', e1.length, e1.slice(0, 10));
+console.log('sources:', e2.length, e2.slice(0, 10));
+console.log('independence:', e3.length, e3.slice(0, 10));

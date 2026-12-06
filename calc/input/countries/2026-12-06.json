@@ -1,0 +1,635 @@
+{
+  "week": "2026-12-06",
+  "criteria": {
+    "D1.1": {
+      "countries": [
+        "LT",
+        "IR",
+        "CN"
+      ],
+      "basis": "Атрибуция по источникам недели: Iran warns nations assisting US naval blockade they will be treated as adversaries; US blockade pushes Iran toward zero oil income; Lithuania Suspends Extra Troop Deployment on Kaliningrad Border",
+      "sources": [
+        "https://www.tbsnews.net/worldbiz/middle-east/iran-warns-nations-assisting-us-naval-blockade-they-will-be-treated-adversaries",
+        "https://shafaq.com/en/World/US-blockade-pushes-Iran-toward-zero-oil-income",
+        "https://thedefensepost.com/2026/12/06/lithuania-suspends-extra-troop-deployment-on-kaliningrad-border/",
+        "https://www.scmp.com/news/china/military/article/3376969/chinas-interest-trimaran-warships-deepens-satellite-spots-new-vessel"
+      ]
+    },
+    "D1.2": {
+      "countries": [
+        "RU",
+        "UA",
+        "PL",
+        "SA",
+        "YE"
+      ],
+      "basis": "Атрибуция по источникам недели: Airspace closed, jets scrambled: Russia's drone, missile strike on Ukraine prompts Poland, NATO to take action - What's happening; Saudi-led coalition announces military operation against Houthis",
+      "sources": [
+        "https://www.wionews.com/world/airspace-closed-jets-scrambled-russia-s-drone-missile-strike-on-ukraine-prompts-poland-nato-to-take-action-what-s-happening-1759038305001",
+        "https://report.az/en/other-countries/saudi-led-coalition-announces-military-operation-against-houthis"
+      ]
+    },
+    "D1.3": {
+      "countries": [
+        "RU",
+        "UA",
+        "US",
+        "GE"
+      ],
+      "basis": "Атрибуция по источникам недели: Hegseth seeks ‘bare minimum’ of US$1.5 trillion to ‌boost weapons stockpile; Massive Russian missile attack forces Ukraine to urgently relocate combat aircraft; ADB approves €219.2M loan to modernize Georgia's railways",
+      "sources": [
+        "https://www.scmp.com/news/world/united-states-canada/article/3376996/hegseth-seeks-bare-minimum-us15-trillion-boost-weapons-stockpile",
+        "https://voennoedelo.com/en/posts/id23089-ukrainian-air-force-urgently-redeploys-aircraft-amid-russian-missile-strikes",
+        "https://report.az/en/region/adb-approves-219-2m-loan-to-modernize-georgia-s-railways"
+      ]
+    },
+    "D1.4": {
+      "countries": [
+        "RU",
+        "UA",
+        "IL",
+        "PS",
+        "SD"
+      ],
+      "basis": "Атрибуция по источникам недели: Middle East live: Israel says it killed Hamas military chief in Gaza strike; Israel says it killed Hamas commander Nafez Sabih in Gaza attack; ‘Patient’ Putin banking on another winter offensive to break Ukraine: CIA chief",
+      "sources": [
+        "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike",
+        "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack",
+        "https://www.scmp.com/news/world/russia-central-asia/article/3377000/patient-putin-banking-another-winter-offensive-break-ukraine-cia-chief",
+        "https://www.theguardian.com/world/video/2026/dec/05/cctv-shows-russian-drone-strike-on-people-next-to-christmas-tree-in-ukraine-video",
+        "https://allafrica.com/stories/202612050099.html",
+        "https://www.radiotamazuj.org/en/news/article/drone-strikes-kill-35-civilians-in-west-kordofan",
+        "https://report.az/en/other-countries/six-killed-children-injured-in-russian-attacks-on-ukraine-s-zaporizhzhia"
+      ]
+    },
+    "D1.5": {
+      "countries": [
+        "RU",
+        "UA",
+        "JP",
+        "KP",
+        "KR"
+      ],
+      "basis": "Атрибуция по источникам недели: Russia stops providing UN with information about its military satellites following reports of possible launch of satellite carrying nuclear payload; Why Japan Is Weighing Nuclear Submarines; After 60 years, Russia stops registering military satellites with UN",
+      "sources": [
+        "https://ukranews.com/en/news/1192281-russia-has-stopped-providing-the-un-with-information-about-its-military-satellites-following",
+        "https://www.europesays.com/3422999/",
+        "https://www.heise.de/en/news/After-60-years-Russia-stops-registering-military-satellites-with-UN-11549416.html",
+        "https://www.yahoo.com/news/world/articles/north-korea-first-nuclear-submarine-112359683.html",
+        "https://report.az/en/other-countries/european-commission-disburses-1-79b-to-ukraine-for-drones-ammunition-air-defense-systems"
+      ]
+    },
+    "D1.6": {
+      "countries": [
+        "RU",
+        "LT"
+      ],
+      "basis": "Атрибуция по источникам недели: Lithuania Suspends Extra Troop Deployment on Kaliningrad Border; Local ceasefire takes effect at Zaporizhzhia NPP, says Grossi; Lithuania Suspends Troop Deployment Near Kaliningrad Following Russia’s Warning",
+      "sources": [
+        "https://thedefensepost.com/2026/12/06/lithuania-suspends-extra-troop-deployment-on-kaliningrad-border/",
+        "https://report.az/en/other-countries/local-ceasefire-takes-effect-at-zaporizhzhia-npp-says-grossi",
+        "https://voennoedelo.com/en/posts/id23051-lithuania-halts-troop-deployment-along-kaliningrad-border-after-moscow-s-warning",
+        "https://www.kyivpost.com/post/92065"
+      ]
+    },
+    "D2.1": {
+      "countries": [
+        "US",
+        "IR"
+      ],
+      "basis": "Атрибуция по источникам недели: On Cam: Araghchi's Final Nuclear Warning To Trump; Iran FM Drops Khamenei's Nuke Fatwa Bombshell; ‘If Iran pursues nuclear weapons again, we will act’: Reuven Azar; Hegseth: US operations will guarantee Iran never acquires nuclear weapons",
+      "sources": [
+        "https://timesofindia.indiatimes.com/videos/international/on-cam-araghchis-final-nuclear-warning-to-trump-iran-fm-drops-khameneis-nuke-fatwa-bombshell/videoshow/136488912.cms",
+        "https://www.theweek.in/magazine/theweek/more/2026/12/04/if-iran-pursues-nuclear-weapons-again-we-will-act-reuven-azar.html",
+        "https://www.israelnationalnews.com/news/437920",
+        "https://www.republicworld.com/global-news/iran-has-been-militarily-destroyed-pete-hegseth-says-us-operations-will-ensure-tehran-never-gets-nuclear-weapons-2026-12-06-142632",
+        "https://report.az/en/region/external-power-restored-to-zaporizhzhia-nuclear-plant"
+      ]
+    },
+    "D2.2": {
+      "countries": [
+        "US",
+        "IR",
+        "SA"
+      ],
+      "basis": "Атрибуция по источникам недели: Iran’s foreign minister says nuclear doctrine is being debated — The National; Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general; Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?",
+      "sources": [
+        "https://ua.news/en/dovkolo-svitu/glava-mzs-iranu-zaiaviv-pro-debati-shchodo-iadernoyi-doktrini-the-national",
+        "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+        "https://www.armscontrol.org/media-citations/al-jazeera/2026-12-03"
+      ]
+    },
+    "D2.3": {
+      "countries": [
+        "JP",
+        "KP",
+        "KR"
+      ],
+      "basis": "Атрибуция по источникам недели: Why Japan Is Weighing Nuclear Submarines; External power restored to Zaporizhzhia nuclear plant; North Korea’s first nuclear submarine nears deployment",
+      "sources": [
+        "https://www.europesays.com/3422999/",
+        "https://report.az/en/region/external-power-restored-to-zaporizhzhia-nuclear-plant",
+        "https://www.yahoo.com/news/world/articles/north-korea-first-nuclear-submarine-112359683.html",
+        "https://www.armyrecognition.com/news/navy-news/2026/north-korea-nears-completion-of-its-first-8700-ton-nuclear-powered-strategic-missile-submarine"
+      ]
+    },
+    "D2.4": {
+      "countries": [
+        "RU",
+        "IR"
+      ],
+      "basis": "Атрибуция по источникам недели: Russia stops providing UN with information about its military satellites following reports of possible launch of satellite carrying nuclear payload; Iran’s foreign minister says nuclear doctrine is being debated — The National; Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+      "sources": [
+        "https://ukranews.com/en/news/1192281-russia-has-stopped-providing-the-un-with-information-about-its-military-satellites-following",
+        "https://ua.news/en/dovkolo-svitu/glava-mzs-iranu-zaiaviv-pro-debati-shchodo-iadernoyi-doktrini-the-national",
+        "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+        "https://report.az/en/region/external-power-restored-to-zaporizhzhia-nuclear-plant"
+      ]
+    },
+    "D2.5": {
+      "countries": [
+        "US",
+        "IR",
+        "SA"
+      ],
+      "basis": "Атрибуция по источникам недели: Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general; Why are Democrats seeking to block Trump’s nuclear deal with Saudi Arabia?",
+      "sources": [
+        "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+        "https://www.armscontrol.org/media-citations/al-jazeera/2026-12-03"
+      ]
+    },
+    "D3.1": {
+      "countries": [
+        "RU",
+        "UA",
+        "DE",
+        "CN",
+        "TW",
+        "AZ"
+      ],
+      "basis": "Атрибуция по источникам недели: Germany’s ties with Taiwan are not up to China, top diplomat in Taipei says; Taiwan and Germany ties not up to China: diplomat; Ukraine's Embassy in Baku lowers flag to half-mast in memory of victims of Russian missile strikes",
+      "sources": [
+        "https://www.straitstimes.com/asia/east-asia/germanys-ties-with-taiwan-are-not-up-to-china-top-diplomat-in-taipei-says",
+        "https://www.taipeitimes.com/News/taiwan/archives/2026/12/05/2003868919",
+        "https://report.az/en/other-countries/ukraine-s-embassy-in-baku-lowers-flag-to-half-mast-in-memory-of-victims-of-russian-missile-strikes",
+        "https://www.euronews.com/video/2026/12/03/footage-shows-german-embassy-in-kyiv-damaged-by-russian-drone-strike",
+        "https://balkaninsight.com/2026/12/03/un-protests-kosovos-designation-of-two-unmik-employees-as-personae-non-grata/bi/"
+      ]
+    },
+    "D3.2": {
+      "countries": [
+        "IR",
+        "LB"
+      ],
+      "basis": "Атрибуция по источникам недели: Iran warns nations assisting US naval blockade they will be treated as adversaries; Hezbollah chief vows more protests against Lebanese government; Incoming NATO military chief warns of risk of war spreading in Europe",
+      "sources": [
+        "https://www.tbsnews.net/worldbiz/middle-east/iran-warns-nations-assisting-us-naval-blockade-they-will-be-treated-adversaries",
+        "https://www.al-monitor.com/originals/2026/12/hezbollah-chief-vows-more-protests-against-lebanese-government",
+        "https://report.az/en/other-countries/incoming-nato-military-chief-warns-of-risk-of-war-spreading-in-europe",
+        "https://iranwire.com/en/news/161136-irgc-navy-official-warns-countries-joining-us-blockade-will-face-networked-response/"
+      ]
+    },
+    "D3.3": {
+      "countries": [
+        "RU",
+        "IR",
+        "IL",
+        "LB",
+        "CN",
+        "IN"
+      ],
+      "basis": "Атрибуция по источникам недели: China backs Africa’s call for greater influence on UN Security Council; UN finding of likely Israeli war crimes in Lebanon may be non‑binding – but that doesn’t mean it isn’t important; The 22nd Sanctions Package: How to Cut Off Russia’s Financial Infrastructure for War",
+      "sources": [
+        "https://www.scmp.com/news/china/diplomacy/article/3377006/china-backs-africas-call-greater-influence-un-security-council",
+        "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121",
+        "https://ukranews.com/en/publication/4837-the-22nd-round-of-sanctions-how-to-disrupt-russias-financial-infrastructure-for-war",
+        "https://report.az/en/region/iran-says-us-sanctions-affect-patients-access-to-medicines",
+        "https://www.cnbctv18.com/business/gtri-warns-against-rushing-into-us-trade-deal-says-17-pc-tariff-could-leave-indian-exporters-at-disadvantage-20047418.htm"
+      ]
+    },
+    "D3.4": {
+      "countries": [
+        "RU",
+        "UA",
+        "IL",
+        "QA",
+        "PK",
+        "KZ"
+      ],
+      "basis": "Атрибуция по источникам недели: Hajiyev, Simonyan tour Ganja after talks on peace agenda; Israel’s Middle East policies come under scrutiny at Doha Forum; Putin snubs West’s urgent call for peace talks as despot strikes key Ukrainian electricity station in huge missile blitz",
+      "sources": [
+        "https://report.az/en/foreign-politics/hajiyev-simonyan-tour-ganja-after-talks-on-peace-agenda",
+        "https://www.thenationalnews.com/news/mena/2026/12/05/israels-middle-east-policies-come-under-scrutiny-at-doha-forum/",
+        "https://www.thesun.co.uk/news/41272912/putin-snubs-peace-talks-missile-blitz/",
+        "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy",
+        "https://thediplomat.com/2026/12/pakistans-core-interests-find-space-in-moscow-talks/",
+        "https://report.az/en/finance/kazakhstan-calls-for-accelerating-formation-of-project-pipeline-for-turkic-investment-fund"
+      ]
+    },
+    "D3.5": {
+      "countries": [
+        "UA",
+        "PK",
+        "AZ",
+        "GE"
+      ],
+      "basis": "Атрибуция по источникам недели: Released supporters of Eurointegration joined the Saturday march in Tbilisi.; At least five killed in Pakistan mine attack, dozens still held hostage; Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+      "sources": [
+        "https://www.eng.kavkaz-uzel.eu/articles/80739",
+        "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage",
+        "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+        "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
+        "https://report.az/en/foreign-politics/seymur-mardaliyev-azerbaijan-s-humanitarian-aid-to-ukraine-reaches-55-million"
+      ]
+    },
+    "D4.1": {
+      "countries": [
+        "RU",
+        "IN"
+      ],
+      "basis": "Атрибуция по источникам недели: Tariffs and blockades: How the UK’s whisky trade deal with India unravelled; The 22nd Sanctions Package: How to Cut Off Russia’s Financial Infrastructure for War; GTRI warns against rushing into US trade deal, says 17% tariff could leave Indian exporters at disadvantage",
+      "sources": [
+        "https://www.scotsman.com/business/scotch-whisky-india-tariffs-uk-trade-deal-9487715",
+        "https://ukranews.com/en/publication/4837-the-22nd-round-of-sanctions-how-to-disrupt-russias-financial-infrastructure-for-war",
+        "https://www.cnbctv18.com/business/gtri-warns-against-rushing-into-us-trade-deal-says-17-pc-tariff-could-leave-indian-exporters-at-disadvantage-20047418.htm",
+        "https://www.indiaweekly.biz/india-us-trade-talks-end-as-tariff-pressure-raises-stakes-for-exporters/"
+      ]
+    },
+    "D4.2": {
+      "countries": [
+        "UA",
+        "US"
+      ],
+      "basis": "Атрибуция по источникам недели: Hegseth seeks ‘bare minimum’ of US$1.5 trillion to ‌boost weapons stockpile; European Commission disburses €1.79B to Ukraine for drones, ammunition, air defense systems",
+      "sources": [
+        "https://www.scmp.com/news/world/united-states-canada/article/3376996/hegseth-seeks-bare-minimum-us15-trillion-boost-weapons-stockpile",
+        "https://report.az/en/other-countries/european-commission-disburses-1-79b-to-ukraine-for-drones-ammunition-air-defense-systems"
+      ]
+    },
+    "D4.3": {
+      "countries": [
+        "IR",
+        "QA"
+      ],
+      "basis": "Атрибуция по источникам недели: Araghchi, Guterres discuss Strait of Hormuz situation in Doha; Iran Says Five Tankers Caught Fire on ‘Unauthorized’ Hormuz Route; Iran claims five tanker explosions in Hormuz as US probes F-16 crash",
+      "sources": [
+        "https://report.az/en/region/araghchi-guterres-discuss-strait-of-hormuz-situation-in-doha",
+        "https://thedefensepost.com/2026/12/06/iran-says-five-tankers-caught-fire-on-unauthorized-hormuz-route/",
+        "https://www.nationthailand.com/news/world/40074334",
+        "https://beninwebtv.bj/en/strait-of-hormuz-five-tankers-hit-by-explosions-according-to-tehran/"
+      ]
+    },
+    "D4.4": {
+      "countries": [
+        "IR"
+      ],
+      "basis": "Атрибуция по источникам недели: Iran Says Five Tankers Caught Fire on ‘Unauthorized’ Hormuz Route; Iran claims five tanker explosions in Hormuz as US probes F-16 crash; Strait of Hormuz: Five Tankers Hit by Explosions, According to Tehran",
+      "sources": [
+        "https://thedefensepost.com/2026/12/06/iran-says-five-tankers-caught-fire-on-unauthorized-hormuz-route/",
+        "https://www.nationthailand.com/news/world/40074334",
+        "https://beninwebtv.bj/en/strait-of-hormuz-five-tankers-hit-by-explosions-according-to-tehran/",
+        "https://www.tbsnews.net/worldbiz/middle-east/iran-warns-nations-assisting-us-naval-blockade-they-will-be-treated-adversaries",
+        "https://report.az/en/other-countries/iran-says-five-oil-tankers-caught-fire-after-striking-mines-near-hormuz"
+      ]
+    },
+    "D4.5": {
+      "countries": [
+        "IN",
+        "RS"
+      ],
+      "basis": "Атрибуция по источникам недели: Tariffs and blockades: How the UK’s whisky trade deal with India unravelled; Daniel Serwer: Political normalization between Kosovo and Serbia seems distant; Pristina should strengthen ties with the US and EU; GTRI warns against rushing into US trade deal, says 17% tariff could leave Indian exporters at disadvantage",
+      "sources": [
+        "https://www.scotsman.com/business/scotch-whisky-india-tariffs-uk-trade-deal-9487715",
+        "https://albeu.com/english/daniel-serwer-political-normalization-between-kosovo-and-serbia-seems-distant-pristina-should-strengthen-ties-with-the-us-and-eu/1127564/",
+        "https://www.cnbctv18.com/business/gtri-warns-against-rushing-into-us-trade-deal-says-17-pc-tariff-could-leave-indian-exporters-at-disadvantage-20047418.htm",
+        "https://www.newindianexpress.com/business/2026/Dec/03/us-largely-puts-tariff-framework-in-place-says-goyal-hopeful-of-crossing-hump-on-trade-deal-in-near-future-2"
+      ]
+    },
+    "D4.6": {
+      "countries": [
+        "KZ",
+        "GE"
+      ],
+      "basis": "Атрибуция по источникам недели: Azeri Light crude falls below $106 per barrel; Kazakhstan’s central bank holds base rate steady; Global central banks to announce policy decisions next week, with focus on the Fed's CPI data",
+      "sources": [
+        "https://report.az/en/energy/azeri-light-crude-falls-below-106-per-barrel",
+        "https://kz.kursiv.media/en/2026-12-04/engk-nknk-kazakhstans-central-bank-holds-base-rate-steady/",
+        "https://www.kucoin.com/news/flash/global-central-banks-to-announce-policy-decisions-next-week-focusing-on-fed-s-cpi-data",
+        "https://civil.ge/archives/762812",
+        "https://note.com/limber_nerine545/n/n6027a2ed9605?hl=en"
+      ]
+    },
+    "D5.1": {
+      "countries": [
+        "US",
+        "IR",
+        "SA",
+        "QA",
+        "EG",
+        "TR",
+        "PK"
+      ],
+      "basis": "Атрибуция по источникам недели: Iran war live: Saudi, Iran, Qatar, Turkiye, Pakistan, Egypt urge diplomacy; On Cam: Araghchi's Final Nuclear Warning To Trump; Iran FM Drops Khamenei's Nuke Fatwa Bombshell; 'Iran Has Been Militarily Destroyed': Pete Hegseth Says US Operations Will Ensure Tehran Never Gets Nuclear Weapons",
+      "sources": [
+        "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut",
+        "https://timesofindia.indiatimes.com/videos/international/on-cam-araghchis-final-nuclear-warning-to-trump-iran-fm-drops-khameneis-nuke-fatwa-bombshell/videoshow/136488912.cms",
+        "https://www.republicworld.com/global-news/iran-has-been-militarily-destroyed-pete-hegseth-says-us-operations-will-ensure-tehran-never-gets-nuclear-weapons-2026-12-06-142632",
+        "https://www.tbsnews.net/worldbiz/middle-east/iran-warns-nations-assisting-us-naval-blockade-they-will-be-treated-adversaries",
+        "https://thehill.com/opinion/national-security/6259597-iran-war-escalation-incentives/",
+        "https://report.az/en/other-countries/incoming-nato-military-chief-warns-of-risk-of-war-spreading-in-europe"
+      ]
+    },
+    "D5.2": {
+      "countries": [
+        "GB",
+        "IR"
+      ],
+      "basis": "Атрибуция по источникам недели: Manulife latest victim in AI-driven cyberattacks as 300 institutions seek scans; FBI warns hackers increasingly use AI to target governments and companies; Iranian hackers integrate AI into cyberattacks targeting critical infrastructure in the West",
+      "sources": [
+        "https://www.scmp.com/news/hong-kong/article/3377007/manulife-latest-victim-ai-driven-cyberattacks-300-institutions-seek-scans",
+        "https://report.az/en/other-countries/fbi-warns-hackers-increasingly-use-ai-to-target-governments-and-companies",
+        "https://www.ynetnews.com/tech-and-digital/article/rk7qg4ml7e",
+        "https://www.channelnewsasia.com/business/britain-ban-ransom-payments-tighten-cyberattack-reporting-rules-6602231"
+      ]
+    },
+    "D5.3": {
+      "countries": [
+        "RU",
+        "FR"
+      ],
+      "basis": "Атрибуция по источникам недели: France to halve number of tourist visas to Russians amid growing fears of foreign interference; CCTV+: Global Video Media Forum participants visit museums and technology parks in Changsha; Participants in Global South Media Dialogue discuss responsible use of AI",
+      "sources": [
+        "https://www.france24.com/en/europe/20261205-france-to-halve-number-of-tourist-visas-to-russians-amid-fears-of-foreign-interference",
+        "https://report.az/en/media/cctv-global-video-media-forum-participants-visit-museums-and-technology-parks-in-changsha",
+        "https://report.az/en/media/participants-in-global-south-media-dialogue-discuss-responsible-use-of-ai"
+      ]
+    },
+    "D5.4": {
+      "countries": [
+        "IN"
+      ],
+      "basis": "Атрибуция по источникам недели: How India’s IT Rules Enable Algorithmic Censorship; CCTV+: Global Video Media Forum participants visit museums and technology parks in Changsha",
+      "sources": [
+        "https://thediplomat.com/2026/12/how-indias-it-rules-enable-algorithmic-censorship/",
+        "https://report.az/en/media/cctv-global-video-media-forum-participants-visit-museums-and-technology-parks-in-changsha"
+      ]
+    },
+    "D6.1": {
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Атрибуция по источникам недели: Uzbekistan proposes drafting agreement on legal assistance in commercial matters among OTS member countries; Two years after martial law: How politics tore apart everyday life; Rival parties trade barbs on 2nd anniv. of martial law declaration",
+      "sources": [
+        "https://report.az/en/business/uzbekistan-proposes-drafting-agreement-on-legal-assistance-in-commercial-matters-among-ots-member-countries",
+        "https://biz.heraldcorp.com/article/10958244",
+        "https://en.yna.co.kr/view/AEN20261203009000315",
+        "https://www.kmib.co.kr/en/article/20261202502358"
+      ]
+    },
+    "D6.2": {
+      "countries": [
+        "RU",
+        "PS",
+        "KP",
+        "KR",
+        "SD",
+        "PT"
+      ],
+      "basis": "Атрибуция по источникам недели: Cars swept away as floods devastate Portugal’s Azores; Sudan: Drone Strikes Kill Seven Displaced Civilians in Blue Nile and Damage UN Aid Workers' Guest House in South Darfur; Communities in Atlanta are still recovering from the storm that hit Florida's coast",
+      "sources": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores",
+        "https://allafrica.com/stories/202612050099.html",
+        "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+        "https://www.scmp.com/news/world/middle-east/article/3376988/gaza-floods-increase-health-risks-tent-families",
+        "https://en.defence-ua.com/news/even_north_korea_has_upgraded_its_su_25s_to_carry_storm_shadow_clone_cruise_missile_while_russia_has_failed_to_do_the_same-20598.html"
+      ]
+    },
+    "D6.3": {
+      "countries": [
+        "UA",
+        "US"
+      ],
+      "basis": "Атрибуция по источникам недели: Hegseth seeks ‘bare minimum’ of US$1.5 trillion to ‌boost weapons stockpile; European Commission disburses €1.79B to Ukraine for drones, ammunition, air defense systems",
+      "sources": [
+        "https://www.scmp.com/news/world/united-states-canada/article/3376996/hegseth-seeks-bare-minimum-us15-trillion-boost-weapons-stockpile",
+        "https://report.az/en/other-countries/european-commission-disburses-1-79b-to-ukraine-for-drones-ammunition-air-defense-systems"
+      ]
+    },
+    "D6.4": {
+      "countries": [
+        "UA",
+        "GE"
+      ],
+      "basis": "Атрибуция по источникам недели: Released supporters of Eurointegration joined the Saturday march in Tbilisi.; Another Group of Pro-EU Protesters, October 4 Demonstrators Leave Prison; Some pro-European protesters leave prison while Ukrainians sent to detention facility",
+      "sources": [
+        "https://www.eng.kavkaz-uzel.eu/articles/80739",
+        "https://civil.ge/archives/762790",
+        "https://oc-media.org/some-pro-european-protesters-leave-prison-while-ukrainians-sent-to-detention-facility/",
+        "https://report.az/en/region/external-power-restored-to-zaporizhzhia-nuclear-plant"
+      ]
+    },
+    "D7.1": {
+      "countries": [
+        "IL",
+        "SA",
+        "YE",
+        "PK",
+        "SD",
+        "CD"
+      ],
+      "basis": "Атрибуция по источникам недели: Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal; Saudi-led coalition announces military operation against Houthis; Pakistan’s troop deployment to Saudi Arabia: What it means for regional security",
+      "sources": [
+        "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal",
+        "https://report.az/en/other-countries/saudi-led-coalition-announces-military-operation-against-houthis",
+        "https://english.alarabiya.net/features/2026/12/02/pakistan-s-troop-deployment-to-saudi-arabia-what-it-means-for-regional-security",
+        "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=483353"
+      ]
+    },
+    "D7.2": {
+      "countries": [
+        "IR",
+        "SD"
+      ],
+      "basis": "Атрибуция по источникам недели: Iran Says Five Tankers Caught Fire on ‘Unauthorized’ Hormuz Route; Iran claims five tanker explosions in Hormuz as US probes F-16 crash; Strait of Hormuz: Five Tankers Hit by Explosions, According to Tehran",
+      "sources": [
+        "https://thedefensepost.com/2026/12/06/iran-says-five-tankers-caught-fire-on-unauthorized-hormuz-route/",
+        "https://www.nationthailand.com/news/world/40074334",
+        "https://beninwebtv.bj/en/strait-of-hormuz-five-tankers-hit-by-explosions-according-to-tehran/",
+        "https://allafrica.com/stories/202612050099.html",
+        "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+        "https://report.az/en/other-countries/iran-says-five-oil-tankers-caught-fire-after-striking-mines-near-hormuz"
+      ]
+    },
+    "D7.3": {
+      "countries": [
+        "RU",
+        "UA",
+        "PL",
+        "SA",
+        "YE"
+      ],
+      "basis": "Атрибуция по источникам недели: Saudi-led coalition announces military operation against Houthis; Airspace closed, jets scrambled: Russia's drone, missile strike on Ukraine prompts Poland, NATO to take action - What's happening",
+      "sources": [
+        "https://report.az/en/other-countries/saudi-led-coalition-announces-military-operation-against-houthis",
+        "https://www.wionews.com/world/airspace-closed-jets-scrambled-russia-s-drone-missile-strike-on-ukraine-prompts-poland-nato-to-take-action-what-s-happening-1759038305001"
+      ]
+    },
+    "D7.4": {
+      "countries": [
+        "RU",
+        "LT"
+      ],
+      "basis": "Атрибуция по источникам недели: Lithuania Suspends Extra Troop Deployment on Kaliningrad Border; Lithuania Suspends Troop Deployment Near Kaliningrad Following Russia’s Warning; Lithuania Halts Extra Troop Deployment at Kaliningrad Border",
+      "sources": [
+        "https://thedefensepost.com/2026/12/06/lithuania-suspends-extra-troop-deployment-on-kaliningrad-border/",
+        "https://voennoedelo.com/en/posts/id23051-lithuania-halts-troop-deployment-along-kaliningrad-border-after-moscow-s-warning",
+        "https://www.kyivpost.com/post/92065",
+        "http://www.africanews.com/2026/12/03/un-migration-agency-ends-support-for-us-deportees-to-cameroon/"
+      ]
+    },
+    "D8.1": {
+      "countries": [
+        "RU",
+        "UA"
+      ],
+      "basis": "Атрибуция по источникам недели: Local ceasefire takes effect at Zaporizhzhia NPP, says Grossi; Europe pushes for Ukraine peace talks as Russia fuels new controversy",
+      "sources": [
+        "https://report.az/en/other-countries/local-ceasefire-takes-effect-at-zaporizhzhia-npp-says-grossi",
+        "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy"
+      ]
+    },
+    "D8.2": {
+      "countries": [
+        "RU",
+        "UA",
+        "RS"
+      ],
+      "basis": "Атрибуция по источникам недели: Hajiyev, Simonyan tour Ganja after talks on peace agenda; Putin snubs West’s urgent call for peace talks as despot strikes key Ukrainian electricity station in huge missile blitz; Europe pushes for Ukraine peace talks as Russia fuels new controversy",
+      "sources": [
+        "https://report.az/en/foreign-politics/hajiyev-simonyan-tour-ganja-after-talks-on-peace-agenda",
+        "https://www.thesun.co.uk/news/41272912/putin-snubs-peace-talks-missile-blitz/",
+        "https://www.france24.com/en/europe-pushes-for-ukraine-peace-talks-as-russia-fuels-new-controversy",
+        "https://albeu.com/english/daniel-serwer-political-normalization-between-kosovo-and-serbia-seems-distant-pristina-should-strengthen-ties-with-the-us-and-eu/1127564/"
+      ]
+    },
+    "D8.3": {
+      "countries": [
+        "IL",
+        "LB",
+        "GE",
+        "SD"
+      ],
+      "basis": "Атрибуция по источникам недели: UN chief: Israel seeking to destabilize the region as much as possible; UN finding of likely Israeli war crimes in Lebanon may be non‑binding – but that doesn’t mean it isn’t important; EU Monitoring Mission Mandate in Georgia Extended for Two Years",
+      "sources": [
+        "https://www.timesofisrael.com/liveblog_entry/un-chief-israel-seeking-to-destabilize-the-region-as-much-as-possible/",
+        "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121",
+        "https://civil.ge/archives/762935",
+        "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan",
+        "https://report.az/en/foreign-politics/hajiyev-simonyan-tour-ganja-after-talks-on-peace-agenda"
+      ]
+    },
+    "D8.4": {
+      "countries": [
+        "QA"
+      ],
+      "basis": "Атрибуция по источникам недели: Qatar's Amir, US president discuss de-escalation in Middle East; UN Protests After Kosovo Designates Two Employees ‘Personae Non Grata’",
+      "sources": [
+        "https://report.az/en/other-countries/qatar-s-amir-us-president-discuss-de-escalation-in-middle-east",
+        "https://balkaninsight.com/2026/12/03/un-protests-kosovos-designation-of-two-unmik-employees-as-personae-non-grata/bi/"
+      ]
+    },
+    "D9.1": {
+      "countries": [
+        "RU",
+        "UA",
+        "IR",
+        "CN",
+        "CD"
+      ],
+      "basis": "Атрибуция по источникам недели: Siobhan Haughey shakes off flu, qualifies for women’s 200m freestyle final in Beijing; \"Heavy casualties\": Ukrainian drones strike Russian Rubicon base for third time – video; Drone attacks overwhelm hospital as fighting intensifies in eastern DR Congo",
+      "sources": [
+        "https://www.scmp.com/sport/hong-kong/article/3377001/siobhan-haughey-shakes-flu-qualifies-womens-200m-freestyle-final-beijing",
+        "https://www.yahoo.com/news/world/articles/heavy-casualties-ukrainian-drones-strike-161400141.html",
+        "http://www.africanews.com/2026/12/03/drone-attacks-overwhelm-hospital-as-fighting-intensifies-in-eastern-dr-congo/",
+        "https://report.az/en/region/iran-says-us-sanctions-affect-patients-access-to-medicines"
+      ]
+    },
+    "D9.2": {
+      "countries": [
+        "KZ",
+        "ID"
+      ],
+      "basis": "Атрибуция по источникам недели: Local growth or foreign yields? Indonesia’s Danantara chases both; Key indicators of world commodity, stock, and currency markets (05.12.2026); Kazakhstan’s central bank holds base rate steady",
+      "sources": [
+        "https://www.scmp.com/week-asia/economics/article/3376829/local-growth-or-foreign-yields-indonesias-danantara-chases-both",
+        "https://report.az/en/finance/key-indicators-of-world-commodity-stock-and-currency-markets-05-12-2026",
+        "https://kz.kursiv.media/en/2026-12-04/engk-nknk-kazakhstans-central-bank-holds-base-rate-steady/",
+        "https://www.kucoin.com/news/flash/global-central-banks-to-announce-policy-decisions-next-week-focusing-on-fed-s-cpi-data"
+      ]
+    },
+    "D9.3": {
+      "countries": [
+        "IR"
+      ],
+      "basis": "Атрибуция по источникам недели: Iran Says Five Tankers Caught Fire on ‘Unauthorized’ Hormuz Route; Iran claims five tanker explosions in Hormuz as US probes F-16 crash; Strait of Hormuz: Five Tankers Hit by Explosions, According to Tehran",
+      "sources": [
+        "https://thedefensepost.com/2026/12/06/iran-says-five-tankers-caught-fire-on-unauthorized-hormuz-route/",
+        "https://www.nationthailand.com/news/world/40074334",
+        "https://beninwebtv.bj/en/strait-of-hormuz-five-tankers-hit-by-explosions-according-to-tehran/",
+        "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+        "https://report.az/en/other-countries/iran-says-five-oil-tankers-caught-fire-after-striking-mines-near-hormuz"
+      ]
+    },
+    "D9.4": {
+      "countries": [
+        "US",
+        "DE"
+      ],
+      "basis": "Атрибуция по источникам недели: Hegseth seeks ‘bare minimum’ of US$1.5 trillion to ‌boost weapons stockpile; Germany turns to reserve power plants as wind and solar output falls",
+      "sources": [
+        "https://www.scmp.com/news/world/united-states-canada/article/3376996/hegseth-seeks-bare-minimum-us15-trillion-boost-weapons-stockpile",
+        "https://report.az/en/other-countries/germany-turns-to-reserve-power-plants-as-wind-and-solar-output-falls"
+      ]
+    },
+    "D9.5": {
+      "countries": [
+        "UZ"
+      ],
+      "basis": "Атрибуция по источникам недели: Two years after martial law: How politics tore apart everyday life; Rival parties trade barbs on 2nd anniv. of martial law declaration; [Editorial] Ruling and Opposition Parties Have Forgotten Martial Law's Lessons. What Has Changed in Two Years?",
+      "sources": [
+        "https://biz.heraldcorp.com/article/10958244",
+        "https://en.yna.co.kr/view/AEN20261203009000315",
+        "https://www.kmib.co.kr/en/article/20261202502358",
+        "https://thediplomat.com/2026/11/uzbekistan-passes-its-first-standalone-mobilization-law/"
+      ]
+    },
+    "D9.6a": {
+      "countries": [
+        "RU",
+        "IR",
+        "QA",
+        "IN"
+      ],
+      "basis": "Атрибуция по источникам недели: The myth of the shutdown-proof satellite network; How India’s IT Rules Enable Algorithmic Censorship; UK targets developers of Russia’s Starlink rival in new sanctions package",
+      "sources": [
+        "https://restofworld.org/2026/satellite-internet-starlink-shutdown/",
+        "https://thediplomat.com/2026/12/how-indias-it-rules-enable-algorithmic-censorship/",
+        "https://hromadske.ua/en/heopolityka/275373-uk-targets-developers-of-russias-starlink-rival-in-new-sanctions-package",
+        "https://report.az/en/region/araghchi-guterres-discuss-strait-of-hormuz-situation-in-doha"
+      ]
+    },
+    "D9.7": {
+      "countries": [
+        "IR",
+        "GE"
+      ],
+      "basis": "Атрибуция по источникам недели: Released supporters of Eurointegration joined the Saturday march in Tbilisi.; Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general; External power restored to Zaporizhzhia nuclear plant",
+      "sources": [
+        "https://www.eng.kavkaz-uzel.eu/articles/80739",
+        "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+        "https://report.az/en/region/external-power-restored-to-zaporizhzhia-nuclear-plant",
+        "https://civil.ge/archives/762752"
+      ]
+    }
+  }
+}
