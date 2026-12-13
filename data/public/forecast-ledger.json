@@ -245,18 +245,34 @@
         "cluster": "hit",
         "direction": "miss"
       }
+    },
+    {
+      "week": "2026-12-13",
+      "kind": "baseline",
+      "committedAt": "2026-12-06",
+      "verified": true,
+      "expectedCluster": "very",
+      "expectedDirection": "flat",
+      "actualIndex": 56,
+      "actualCluster": "danger",
+      "actualDelta": -5,
+      "actualDirection": "down",
+      "outcome": {
+        "cluster": "miss",
+        "direction": "miss"
+      }
     }
   ],
   "summary": {
     "baseline": {
-      "entries": 14,
+      "entries": 15,
       "cluster": {
         "hits": 13,
-        "total": 14
+        "total": 15
       },
       "direction": {
         "hits": 4,
-        "total": 14
+        "total": 15
       },
       "pending": {
         "cluster": 0,
@@ -352,6 +368,20 @@
     },
     {
       "week": "2026-12-06",
+      "kind": "baseline",
+      "field": "direction",
+      "expected": "flat",
+      "actual": "down"
+    },
+    {
+      "week": "2026-12-13",
+      "kind": "baseline",
+      "field": "cluster",
+      "expected": "very",
+      "actual": "danger"
+    },
+    {
+      "week": "2026-12-13",
       "kind": "baseline",
       "field": "direction",
       "expected": "flat",

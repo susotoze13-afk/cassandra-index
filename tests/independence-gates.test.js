@@ -11,7 +11,13 @@ import { PARAMS } from '../calc/params.js';
 
 const FROM = PARAMS.independenceGateFrom;
 
-const src = (cluster, type) => ({ url: 'https://example.com/x', date: FROM, cluster, ...(type ? { type } : {}) });
+let seq = 0;
+const src = (cluster, type, url) => ({
+  url: url || `https://example${++seq}.com/x`,
+  date: FROM,
+  cluster,
+  ...(type ? { type } : {}),
+});
 
 const input = (week, criteria) => ({ week, criteria });
 
@@ -76,4 +82,65 @@ test('дата ворота сравнивается строково (YYYY-MM-D
     'D1.1': { covered: true, value: 0.5, sources: [src('A-mainstream')] },
   });
   assert.equal(validateSourceIndependence(i, PARAMS).length, 1);
+});
+
+test('дубль URL внутри критерия — ошибка, даже при двух кластерах', () => {
+  const i = input(FROM, {
+    'D1.1': {
+      covered: true,
+      value: 0.5,
+      sources: [src('A-mainstream', undefined, 'https://dup.example/a'), src('B-state-media', undefined, 'https://dup.example/a')],
+    },
+  });
+  const errors = validateSourceIndependence(i, PARAMS);
+  assert.equal(errors.length, 1);
+  assert.match(errors[0], /дубль URL/);
+});
+
+test('одно издание под двумя кластерами — ошибка (www/языковой поддомен)', () => {
+  const i = input(FROM, {
+    'D1.1': {
+      covered: true,
+      value: 0.5,
+      sources: [
+        src('A-mainstream', undefined, 'https://www.aljazeera.com/a'),
+        src('B-state-media', undefined, 'https://aljazeera.com/b'),
+      ],
+    },
+  });
+  const errors = validateSourceIndependence(i, PARAMS);
+  assert.equal(errors.length, 1);
+  assert.match(errors[0], /одно издание/);
+});
+
+test('поддомены одного издателя — один outlet (ca.news.yahoo.com = finance.yahoo.com)', () => {
+  const i = input(FROM, {
+    'D1.1': {
+      covered: true,
+      value: 0.5,
+      sources: [
+        src('A-mainstream', undefined, 'https://ca.news.yahoo.com/a'),
+        src('A-mainstream', undefined, 'https://finance.yahoo.com/b'),
+      ],
+    },
+  });
+  const errors = validateSourceIndependence(i, PARAMS);
+  assert.equal(errors.length, 1);
+  assert.match(errors[0], /издание/);
+});
+
+test('news.un.org и un.org — одно издание (registrable domain)', () => {
+  const i = input(FROM, {
+    'D1.1': {
+      covered: true,
+      value: 0.5,
+      sources: [
+        src('A-mainstream', undefined, 'https://news.un.org/a'),
+        src('C-registries', undefined, 'https://un.org/b'),
+      ],
+    },
+  });
+  const errors = validateSourceIndependence(i, PARAMS);
+  assert.equal(errors.length, 1);
+  assert.match(errors[0], /одно издание/);
 });

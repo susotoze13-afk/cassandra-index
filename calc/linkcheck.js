@@ -25,7 +25,7 @@ const REQUEST_HEADERS = {
 // среды проверки ≠ битая страница).
 export function classify(status) {
   if (typeof status === 'number' && status >= 200 && status < 400) return 'ok';
-  if (status === 401 || status === 403 || status === 406 || status === null) return 'blocked';
+  if (status === 401 || status === 402 || status === 403 || status === 406 || status === null) return 'blocked';
   return 'broken';
 }
 

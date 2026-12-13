@@ -346,7 +346,32 @@ export function renderCountryPart(week, rows) {
 // buildCountryRows: writeWeek передаёт свежий расчёт runWeek (internal глобала
 // на диске не сохранён, на диске его не восстановить). root — шов тестов на
 // временном дереве (по умолчанию корень репозитория).
+// Ворота перед записью: строка страны обязана нести числовые index (0..100) и
+// delta. Ловит вызов с неверной формой globalOut (раньше писал null и ломал
+// week.js, что обнаруживал только public-export).
+export function validateCountryRows(rows) {
+  const errors = [];
+  const map = rows && rows.rows;
+  if (!map || typeof map !== 'object' || Array.isArray(map)) return ['rows.rows: object required'];
+  for (const [iso, row] of Object.entries(map)) {
+    if (!/^[A-Z]{2}$/.test(iso)) errors.push(`rows.${iso}: ISO2 required`);
+    if (!row || typeof row !== 'object') { errors.push(`rows.${iso}: object required`); continue; }
+    if (typeof row.index !== 'number' || !Number.isFinite(row.index) || row.index < 0 || row.index > 100) {
+      errors.push(`rows.${iso}.index: 0..100`);
+    }
+    if (typeof row.delta !== 'number' || !Number.isFinite(row.delta)) {
+      errors.push(`rows.${iso}.delta: number`);
+    }
+    if (typeof row.background !== 'boolean') errors.push(`rows.${iso}.background: boolean`);
+    if (!Number.isInteger(row.signals) || row.signals < 0) errors.push(`rows.${iso}.signals: int >= 0`);
+  }
+  return errors;
+}
 export function writeCountryLayer(week, rows, root = ROOT) {
+  const rowErrors = validateCountryRows(rows);
+  if (rowErrors.length) {
+    throw new Error(`writeCountryLayer: ${week}: строки стран невалидны — ${rowErrors.slice(0, 3).join('; ')}`);
+  }
   const dir = path.join(root, 'data', week);
   writeFileSync(path.join(dir, 'countries.js'), renderCountryPart(week, rows), 'utf8');
   const parts = loadWeekParts(week, root);

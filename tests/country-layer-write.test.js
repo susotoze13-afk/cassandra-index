@@ -121,3 +121,19 @@ test('writeCountryLayer: renderCountryPart совпадает с формой ч
 function readSnapshotPartFile(file) {
   return readSnapshot(file);
 }
+
+test('writeCountryLayer: null index/delta — исключение, файлы не тронуты', () => {
+  const { root, dir } = makeTree();
+  const broken = {
+    total: 1,
+    published: 1,
+    rows: {
+      RU: {
+        index: null, delta: null, background: false, region: 'russia-belarus', signals: 1,
+        name: { ru: 'Россия', en: 'Russia' },
+      },
+    },
+  };
+  assert.throws(() => writeCountryLayer(WEEK, broken, root), /строки стран невалидны/);
+  assert.throws(() => readFileSync(path.join(dir, 'countries.js'), 'utf8'), /ENOENT/);
+});

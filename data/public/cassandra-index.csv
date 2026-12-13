@@ -180,3 +180,16 @@ cassandra-index-public,2,2026-12-06,2026-12-06,2026-12-06,4.0,2.0,published,midd
 cassandra-index-public,2,2026-12-06,2026-12-06,2026-12-06,4.0,2.0,published,north-america,60.8,-4.2,very,1,full,44,46,false
 cassandra-index-public,2,2026-12-06,2026-12-06,2026-12-06,4.0,2.0,published,south-asia,61.3,-3.1,very,1,full,44,46,false
 cassandra-index-public,2,2026-12-06,2026-12-06,2026-12-06,4.0,2.0,published,africa,61.2,-3.5,very,1,full,44,46,false
+cassandra-index-public,2,2026-12-13,2026-12-13,2026-12-13,4.0,2.0,published,global,56,-5,danger,1,full,46,46,false
+cassandra-index-public,2,2026-12-13,2026-12-13,2026-12-13,4.0,2.0,published,russia-belarus,57.4,-1.8,danger,1,full,46,46,false
+cassandra-index-public,2,2026-12-13,2026-12-13,2026-12-13,4.0,2.0,published,ukraine-moldova,56.9,-3.4,danger,1,full,46,46,false
+cassandra-index-public,2,2026-12-13,2026-12-13,2026-12-13,4.0,2.0,published,baltic,56.4,-3.9,danger,1,full,46,46,false
+cassandra-index-public,2,2026-12-13,2026-12-13,2026-12-13,4.0,2.0,published,balkans,56.2,-4.7,danger,1,full,46,46,false
+cassandra-index-public,2,2026-12-13,2026-12-13,2026-12-13,4.0,2.0,published,eu-north-europe,56.6,-3.9,danger,1,full,46,46,false
+cassandra-index-public,2,2026-12-13,2026-12-13,2026-12-13,4.0,2.0,published,south-caucasus,55,-4.7,danger,1,full,46,46,false
+cassandra-index-public,2,2026-12-13,2026-12-13,2026-12-13,4.0,2.0,published,central-asia,55,-5.5,danger,1,full,46,46,false
+cassandra-index-public,2,2026-12-13,2026-12-13,2026-12-13,4.0,2.0,published,east-asia,57.1,-4.2,danger,1,full,46,46,false
+cassandra-index-public,2,2026-12-13,2026-12-13,2026-12-13,4.0,2.0,published,middle-east,56.1,-6.5,danger,1,full,46,46,false
+cassandra-index-public,2,2026-12-13,2026-12-13,2026-12-13,4.0,2.0,published,north-america,55.9,-4.9,danger,1,full,46,46,false
+cassandra-index-public,2,2026-12-13,2026-12-13,2026-12-13,4.0,2.0,published,south-asia,55,-6.3,danger,1,full,46,46,false
+cassandra-index-public,2,2026-12-13,2026-12-13,2026-12-13,4.0,2.0,published,africa,56.7,-4.5,danger,1,full,46,46,false

@@ -1,0 +1,239 @@
+{
+  "schema": "cassandra-index-countries",
+  "schema_version": 2,
+  "site": "https://cassindex.ru",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "attribution": "Cassandra Index — https://cassindex.ru, лицензия CC BY 4.0",
+    "note": "Атрибуция обязательна: при переиспользовании укажите «Cassandra Index, версия, дата недели, https://cassindex.ru» и лицензию CC BY 4.0.",
+    "placeholder": false
+  },
+  "week": "2026-12-13",
+  "methodology": "4.0",
+  "countries": {
+    "total": 152,
+    "published": 27,
+    "rows": {
+      "AF": {
+        "index": 55.6,
+        "delta": -5.7,
+        "background": false,
+        "region": "south-asia",
+        "signals": 1
+      },
+      "AM": {
+        "index": 55.3,
+        "delta": -4.4,
+        "background": false,
+        "region": "south-caucasus",
+        "signals": 1
+      },
+      "AZ": {
+        "index": 55.3,
+        "delta": -5,
+        "background": false,
+        "region": "south-caucasus",
+        "signals": 1
+      },
+      "CA": {
+        "index": 55.4,
+        "delta": -5.4,
+        "background": true,
+        "region": "north-america",
+        "signals": 0
+      },
+      "CD": {
+        "index": 56.5,
+        "delta": -4.1,
+        "background": false,
+        "region": "africa",
+        "signals": 2
+      },
+      "CN": {
+        "index": 55.9,
+        "delta": -5.2,
+        "background": false,
+        "region": "east-asia",
+        "signals": 5
+      },
+      "DE": {
+        "index": 55.2,
+        "delta": -5.4,
+        "background": false,
+        "region": "eu-north-europe",
+        "signals": 2
+      },
+      "EE": {
+        "index": 55.5,
+        "delta": -4.8,
+        "background": false,
+        "region": "baltic",
+        "signals": 1
+      },
+      "GB": {
+        "index": 55.3,
+        "delta": -5.4,
+        "background": true,
+        "region": "eu-north-europe",
+        "signals": 0
+      },
+      "IL": {
+        "index": 56.8,
+        "delta": -4.3,
+        "background": false,
+        "region": "middle-east",
+        "signals": 11
+      },
+      "IN": {
+        "index": 54.9,
+        "delta": -5.4,
+        "background": true,
+        "region": "south-asia",
+        "signals": 0
+      },
+      "IR": {
+        "index": 56.1,
+        "delta": -6.3,
+        "background": false,
+        "region": "middle-east",
+        "signals": 4
+      },
+      "IT": {
+        "index": 55.2,
+        "delta": -5.3,
+        "background": false,
+        "region": "eu-north-europe",
+        "signals": 2
+      },
+      "KP": {
+        "index": 55.6,
+        "delta": -5.1,
+        "background": false,
+        "region": "east-asia",
+        "signals": 2
+      },
+      "KZ": {
+        "index": 55.3,
+        "delta": -5,
+        "background": false,
+        "region": "central-asia",
+        "signals": 1
+      },
+      "LB": {
+        "index": 55.4,
+        "delta": -5.6,
+        "background": false,
+        "region": "middle-east",
+        "signals": 3
+      },
+      "LT": {
+        "index": 55.9,
+        "delta": -4.4,
+        "background": false,
+        "region": "baltic",
+        "signals": 3
+      },
+      "LV": {
+        "index": 55.5,
+        "delta": -4.8,
+        "background": false,
+        "region": "baltic",
+        "signals": 1
+      },
+      "PS": {
+        "index": 56.5,
+        "delta": -4.4,
+        "background": false,
+        "region": "middle-east",
+        "signals": 2
+      },
+      "RS": {
+        "index": 55.6,
+        "delta": -5.1,
+        "background": false,
+        "region": "balkans",
+        "signals": 3
+      },
+      "RU": {
+        "index": 57.4,
+        "delta": -1.8,
+        "background": false,
+        "region": "russia-belarus",
+        "signals": 10
+      },
+      "SA": {
+        "index": 55.5,
+        "delta": -5.1,
+        "background": false,
+        "region": "middle-east",
+        "signals": 5
+      },
+      "SD": {
+        "index": 56.7,
+        "delta": -4.7,
+        "background": false,
+        "region": "africa",
+        "signals": 4
+      },
+      "SG": {
+        "index": 55.6,
+        "delta": -5.7,
+        "background": false,
+        "region": "east-asia",
+        "signals": 1
+      },
+      "SS": {
+        "index": 55.8,
+        "delta": -5.4,
+        "background": true,
+        "region": "africa",
+        "signals": 0
+      },
+      "SY": {
+        "index": 55.6,
+        "delta": -7,
+        "background": false,
+        "region": "middle-east",
+        "signals": 2
+      },
+      "TW": {
+        "index": 55.6,
+        "delta": -5,
+        "background": false,
+        "region": "east-asia",
+        "signals": 2
+      },
+      "UA": {
+        "index": 57,
+        "delta": -3.3,
+        "background": false,
+        "region": "ukraine-moldova",
+        "signals": 9
+      },
+      "US": {
+        "index": 55.7,
+        "delta": -5.1,
+        "background": false,
+        "region": "north-america",
+        "signals": 18
+      },
+      "UZ": {
+        "index": 55.3,
+        "delta": -5.5,
+        "background": false,
+        "region": "central-asia",
+        "signals": 1
+      },
+      "YE": {
+        "index": 55.3,
+        "delta": -5.2,
+        "background": false,
+        "region": "middle-east",
+        "signals": 4
+      }
+    }
+  },
+  "sensitivity": 0,
+  "note": "Страновой слой наследует sensitivity недели: чувствительность страновых индексов к исключению доменов/кластеров источников раскрывается числом недели, отдельной метрики по странам не считается."
+}

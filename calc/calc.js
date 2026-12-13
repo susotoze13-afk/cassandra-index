@@ -54,7 +54,7 @@ export { classifyPublication, nextChainState, loadSnapshotPart, taxonomyForWeek,
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.dirname(HERE);
-export const RECALC_WEEKS = ['2026-08-30', '2026-09-06', '2026-09-13', '2026-09-20', '2026-09-27', '2026-10-04', '2026-10-11', '2026-10-18', '2026-10-25', '2026-11-01', '2026-11-08', '2026-11-15', '2026-11-22', '2026-11-29', '2026-12-06'];
+export const RECALC_WEEKS = ['2026-08-30', '2026-09-06', '2026-09-13', '2026-09-20', '2026-09-27', '2026-10-04', '2026-10-11', '2026-10-18', '2026-10-25', '2026-11-01', '2026-11-08', '2026-11-15', '2026-11-22', '2026-11-29', '2026-12-06', '2026-12-13'];
 export const PREV_WEEK = '2026-08-23'; // опубликованная демо-неделя перед цепочкой
 const RECALC_SET = new Set(RECALC_WEEKS);
 
@@ -148,6 +148,31 @@ export function validateInputSources(sources, params = PARAMS) {
 // цепочка 08-30…10-04 поведение не меняет); недели раньше даты — []
 // безусловно. state_affiliated primary допустим (пометка — таск 04).
 // Ошибка входа → неделя не считается (loadInput, раньше linkcheck).
+// Издание (outlet) — хост без www и без языковых/news-поддоменов. Ворота
+// независимости считают кластеры по изданиям, а не по ярлыкам записей: один
+// outlet под двумя кластерами или двумя URL не даёт независимости.
+const MULTI_LABEL_SUFFIXES = new Set([
+  'co.uk', 'org.uk', 'com.tr', 'org.eg', 'co.kr', 'com.au', 'co.za',
+  'com.cn', 'org.cn', 'co.jp', 'com.sg', 'com.my', 'com.pk', 'com.bd',
+  'co.in', 'com.hk', 'com.tw', 'org.il', 'co.il',
+]);
+
+// Издание (outlet) — registrable domain: без www, языковых поддоменов и
+// поддоменов издателя (ca.news.yahoo.com → yahoo.com, news.un.org → un.org).
+export function outletOf(url) {
+  let host = '';
+  try {
+    host = new URL(url).hostname.toLowerCase();
+  } catch {
+    return '';
+  }
+  const parts = host.replace(/^www\./, '').split('.').filter(Boolean);
+  if (parts.length <= 2) return parts.join('.');
+  const last2 = parts.slice(-2).join('.');
+  const base = MULTI_LABEL_SUFFIXES.has(last2) ? parts.slice(-3) : parts.slice(-2);
+  return base.join('.');
+}
+
 export function validateSourceIndependence(input, params = PARAMS) {
   const from = params.independenceGateFrom;
   if (typeof from !== 'string' || from === '') return [];
@@ -156,19 +181,68 @@ export function validateSourceIndependence(input, params = PARAMS) {
   for (const [id, entry] of Object.entries(input.criteria || {})) {
     if (!entry || typeof entry !== 'object' || entry.covered !== true) continue;
     const sources = Array.isArray(entry.sources) ? entry.sources : [];
-    const clusters = new Set(
-      sources.map((s) => s && s.cluster).filter((c) => typeof c === 'string' && c !== ''),
-    );
+    const urls = sources.map((s) => s && s.url).filter((u) => typeof u === 'string' && u !== '');
+    if (urls.length !== new Set(urls).size) {
+      errors.push(`criteria.${id}: дубль URL в источниках критерия (§4.1.2)`);
+      continue;
+    }
+    const outlets = new Map();
+    for (const s of sources) {
+      if (!s || typeof s.url !== 'string') continue;
+      const outlet = outletOf(s.url);
+      if (!outlet) continue;
+      if (!outlets.has(outlet)) outlets.set(outlet, new Set());
+      if (typeof s.cluster === 'string' && s.cluster !== '') outlets.get(outlet).add(s.cluster);
+    }
+    const mixed = [...outlets.entries()].filter(([, cl]) => cl.size > 1);
+    if (mixed.length) {
+      errors.push(`criteria.${id}: одно издание под разными кластерами (${mixed.map(([o]) => o).join(', ')}) (§4.1.2)`);
+      continue;
+    }
+    const clusters = new Set();
+    for (const cl of outlets.values()) for (const c of cl) clusters.add(c);
     const hasPrimary = sources.some((s) => s && (s.type === 'primary' || s.type === 'OSINT'));
     if (clusters.size < 2 && !hasPrimary) {
       errors.push(
-        `criteria.${id}: независимость источников — покрытие на ${clusters.size} ` +
-        `кластере без primary/OSINT; нужно ≥2 кластеров whitelist или ≥1 primary|OSINT (§4.1.2)`,
+        `criteria.${id}: независимость источников — ${outlets.size} издание(й) на ${clusters.size} кластере без primary/OSINT; ` +
+        'нужно ≥2 изданий разных кластеров или ≥1 primary|OSINT (§4.1.2)',
       );
     }
   }
   return errors;
 }
+
+// Основание значения критерия (ADR 0040-совместимая дисциплина доказательств):
+// с PARAMS.criterionBasisFrom каждый покрытый критерий обязан нести basis
+// (текст) и basis_sources (url из sources критерия). Forward-only.
+export function validateCriterionBasis(input, params = PARAMS) {
+  const from = params.criterionBasisFrom;
+  if (typeof from !== 'string' || from === '') return [];
+  if (!input || typeof input.week !== 'string' || input.week < from) return [];
+  const errors = [];
+  for (const [id, entry] of Object.entries(input.criteria || {})) {
+    if (!entry || typeof entry !== 'object' || entry.covered !== true) continue;
+    const basis = typeof entry.basis === 'string' ? entry.basis.trim() : '';
+    if (basis.length < 20) {
+      errors.push(`criteria.${id}: basis обязателен с ${from} (не короче 20 символов) — значение должно опираться на источник`);
+      continue;
+    }
+    const urls = new Set(
+      (Array.isArray(entry.sources) ? entry.sources : []).map((s) => s && s.url).filter(Boolean),
+    );
+    const refs = Array.isArray(entry.basis_sources) ? entry.basis_sources : [];
+    if (refs.length === 0) {
+      errors.push(`criteria.${id}: basis_sources обязателен с ${from} — укажите url(ы) источника(ов) основания`);
+      continue;
+    }
+    const unknown = refs.filter((u) => !urls.has(u));
+    if (unknown.length) {
+      errors.push(`criteria.${id}: basis_sources вне sources критерия (${unknown.length})`);
+    }
+  }
+  return errors;
+}
+
 
 // --- Ядро источников недели (R03, ADR 0020) ---
 // Чистый шов: пересечение доменов источников входа (критериальные по url +
@@ -486,6 +560,9 @@ function loadInput(week, regionIds) {
   if (!errors.length) {
     errors.push(...validateSourceIndependence(input, PARAMS));
   }
+  if (!errors.length) {
+    errors.push(...validateCriterionBasis(input, PARAMS));
+  }
   return errors.length ? { errors } : { input };
 }
 
@@ -546,6 +623,35 @@ export function regionCriteriaForWeek(week, input, resolved) {
 // --- Прогон одной недели цепочки ---
 // state: {prevInternal, prevPublished, prevRegions, sbLeft, sbReason} —
 // состояние недельного цикла (инерция и персистентность override живут тут).
+// Flash по изменению, а не по уровню (с PARAMS.flashDeltaFrom): событие
+// severity 2.0, которое уже было у того же критерия неделю назад, повторного
+// алерта не даёт. Правило §4.3.8 (detectFlashTriggers) не меняется.
+export function flashDelta(details, input, prevInput, week, params = PARAMS) {
+  const list = Array.isArray(details) ? details : [];
+  const from = params.flashDeltaFrom;
+  if (typeof from !== 'string' || from === '' || week < from) return list;
+  if (!prevInput || !prevInput.criteria) return list;
+  return list.filter((d) => {
+    const a = prevInput.criteria[d.criterion] && prevInput.criteria[d.criterion].events;
+    const b = input && input.criteria[d.criterion] && input.criteria[d.criterion].events;
+    return JSON.stringify(a || null) !== JSON.stringify(b || null);
+  });
+}
+
+function flashForWeek(week, input, state) {
+  const details = detectFlashTriggers(input.criteria, PARAMS) ? flashDetails(input.criteria, PARAMS) : [];
+  if (!details.length) return details;
+  const prevWeek = state && state.prevWeek;
+  if (!prevWeek) return details;
+  let prevInput = null;
+  try {
+    prevInput = JSON.parse(readFileSync(path.join(HERE, 'input', `${prevWeek}.json`), 'utf8'));
+  } catch {
+    return details;
+  }
+  return flashDelta(details, input, prevInput, week, PARAMS);
+}
+
 export function runWeek(week, state) {
   const regionIds = regionIdsFor(taxonomyForWeek(week));
   const { input, errors } = loadInput(week, regionIds);
@@ -625,7 +731,7 @@ export function runWeek(week, state) {
     sbLeft,
     sbReason,
     sources: input.sources,
-    flash: detectFlashTriggers(input.criteria, PARAMS) ? flashDetails(input.criteria, PARAMS) : [],
+    flash: flashForWeek(week, input, state),
     core: checkCoreSources(input, PARAMS),
     ignoredAttribution: ignoredRegionalAttribution(input.criteria),
     // §4.1.5 (ADR 0046): id критериев с intersection: true — отсортированные,
