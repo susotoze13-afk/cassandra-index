@@ -254,3 +254,24 @@ UN News — новостная служба, а не первичный доку
 написания идёт `calc.js --write 2026-12-13`; после него нужны
 `public-export → backtest → ledger → digest-export → blog-build → build` и
 `node --test`.
+
+## 11. Закрытие страновых пробелов (CA, GB, IN, SS)
+
+Четыре строки были `background: true`, потому что их единственные атрибуции
+попадали в игнорируемые драйверы (Д4/Д9, кроме D9.3). Добавлены атрибуции на
+допускаемых драйверах с источниками недели:
+
+| Страна | Критерий | Основание |
+|---|---|---|
+| CA | D1.2 «Учения необычного масштаба» | U.S.–Canada military exercises, reported exclusions (webtech360) |
+| GB | D7.1 «Вовлечение новых государств» | Britain to give Ukraine more long-range missiles (AP); UK soldiers on Russia's border (militarnyi) |
+| IN | D9.3 «Транспорт и страхование» | New direct India–Jeddah shipping services amid Red Sea port threats (chemanalyst) |
+| SS | D8.3 «Наблюдение и верификация» | Hunger monitor: eight areas in South Sudan face famine risk (The Star) |
+
+Результат: `published` 27 → **31 из 152**, `background`-строк нет. Глобальный
+индекс не изменился (56, Δ −5), но региональные индексы сдвинулись — по ADR 0068
+атрибуция региона расширяется регионами его стран (north-america 55.9 → 57.8,
+eu-north-europe 56.6 → 57.1, east-asia 57.1 → 56.5 и т.д.).
+
+Остаётся честным ограничением: у GB и SS по одному учитываемому сигналу, и
+предупреждения ADR 0067 п.8 (один кластер) для части строк сохраняются.

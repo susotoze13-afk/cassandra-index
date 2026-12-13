@@ -2,9 +2,9 @@
 // document.write-загрузка week.js + article.js. Статический блог (ADR 0056) его не
 // использует; файл оставлен для совместимости. Генерируется article-build.js.
 window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
-window.CI_ARTICLES = ["2026-10-18","2026-10-25","2026-11-01","2026-11-08","2026-11-15","2026-11-22","2026-11-29","2026-12-06"];
+window.CI_ARTICLES = ["2026-10-18","2026-10-25","2026-11-01","2026-11-08","2026-11-15","2026-11-22","2026-11-29","2026-12-06","2026-12-13"];
 (function () {
-  window.CI_DATA.latest = "2026-12-06";
+  window.CI_DATA.latest = "2026-12-13";
   document.write('<script src="data/2026-10-18/week.js"><\/script>');
   document.write('<script src="data/2026-10-18/article.js"><\/script>');
   document.write('<script src="data/2026-10-25/week.js"><\/script>');
@@ -21,4 +21,6 @@ window.CI_ARTICLES = ["2026-10-18","2026-10-25","2026-11-01","2026-11-08","2026-
   document.write('<script src="data/2026-11-29/article.js"><\/script>');
   document.write('<script src="data/2026-12-06/week.js"><\/script>');
   document.write('<script src="data/2026-12-06/article.js"><\/script>');
+  document.write('<script src="data/2026-12-13/week.js"><\/script>');
+  document.write('<script src="data/2026-12-13/article.js"><\/script>');
 })();

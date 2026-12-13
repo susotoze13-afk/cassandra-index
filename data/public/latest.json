@@ -56,10 +56,10 @@
       },
       {
         "id": "eu-north-europe",
-        "index": 56.6,
-        "delta": -3.9,
+        "index": 57,
+        "delta": -3.5,
         "background": false,
-        "signals": 8
+        "signals": 9
       },
       {
         "id": "south-caucasus",

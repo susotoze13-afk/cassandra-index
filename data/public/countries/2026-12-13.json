@@ -13,7 +13,7 @@
   "methodology": "4.0",
   "countries": {
     "total": 152,
-    "published": 27,
+    "published": 31,
     "rows": {
       "AF": {
         "index": 55.6,
@@ -37,11 +37,11 @@
         "signals": 1
       },
       "CA": {
-        "index": 55.4,
-        "delta": -5.4,
-        "background": true,
+        "index": 55.5,
+        "delta": -5.3,
+        "background": false,
         "region": "north-america",
-        "signals": 0
+        "signals": 1
       },
       "CD": {
         "index": 56.5,
@@ -72,11 +72,11 @@
         "signals": 1
       },
       "GB": {
-        "index": 55.3,
-        "delta": -5.4,
-        "background": true,
+        "index": 55.8,
+        "delta": -4.9,
+        "background": false,
         "region": "eu-north-europe",
-        "signals": 0
+        "signals": 1
       },
       "IL": {
         "index": 56.8,
@@ -86,11 +86,11 @@
         "signals": 11
       },
       "IN": {
-        "index": 54.9,
-        "delta": -5.4,
-        "background": true,
+        "index": 55.5,
+        "delta": -4.8,
+        "background": false,
         "region": "south-asia",
-        "signals": 0
+        "signals": 1
       },
       "IR": {
         "index": 56.1,
@@ -184,11 +184,11 @@
         "signals": 1
       },
       "SS": {
-        "index": 55.8,
-        "delta": -5.4,
-        "background": true,
+        "index": 55.6,
+        "delta": -5.6,
+        "background": false,
         "region": "africa",
-        "signals": 0
+        "signals": 1
       },
       "SY": {
         "index": 55.6,

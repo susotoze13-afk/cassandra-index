@@ -31,11 +31,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "signals": 4
   },
   "eu-north-europe": {
-    "index": 56.6,
-    "delta": -3.9,
+    "index": 57,
+    "delta": -3.5,
     "status": "danger",
     "background": false,
-    "signals": 8
+    "signals": 9
   },
   "south-caucasus": {
     "index": 55,

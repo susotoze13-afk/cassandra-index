@@ -3,7 +3,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   var s = window.CI_DATA.snapshots["2026-12-13"] = window.CI_DATA.snapshots["2026-12-13"] || {};
   s.countries = {
   "total": 152,
-  "published": 27,
+  "published": 31,
   "rows": {
     "AF": {
       "index": 55.6,
@@ -39,11 +39,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "CA": {
-      "index": 55.4,
-      "delta": -5.4,
-      "background": true,
+      "index": 55.5,
+      "delta": -5.3,
+      "background": false,
       "region": "north-america",
-      "signals": 0,
+      "signals": 1,
       "name": {
         "ru": "Канада",
         "en": "Canada"
@@ -94,11 +94,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "GB": {
-      "index": 55.3,
-      "delta": -5.4,
-      "background": true,
+      "index": 55.8,
+      "delta": -4.9,
+      "background": false,
       "region": "eu-north-europe",
-      "signals": 0,
+      "signals": 1,
       "name": {
         "ru": "Великобритания",
         "en": "United Kingdom"
@@ -116,11 +116,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "IN": {
-      "index": 54.9,
-      "delta": -5.4,
-      "background": true,
+      "index": 55.5,
+      "delta": -4.8,
+      "background": false,
       "region": "south-asia",
-      "signals": 0,
+      "signals": 1,
       "name": {
         "ru": "Индия",
         "en": "India"
@@ -270,11 +270,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "SS": {
-      "index": 55.8,
-      "delta": -5.4,
-      "background": true,
+      "index": 55.6,
+      "delta": -5.6,
+      "background": false,
       "region": "africa",
-      "signals": 0,
+      "signals": 1,
       "name": {
         "ru": "Южный Судан",
         "en": "South Sudan"

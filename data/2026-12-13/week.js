@@ -28,9 +28,9 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   "uncovered": []
 };
   s.recalc = {
-  "at": "2026-12-13T12:18:18.661Z",
+  "at": "2026-12-13T13:20:11.305Z",
   "reason": "Еженедельный пересчёт",
-  "previous": 47,
+  "previous": 56,
   "methodologyBefore": "4.0",
   "methodologyAfter": "4.0",
   "approvedBy": "Editor-in-Chief"
@@ -65,11 +65,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "signals": 4
   },
   "eu-north-europe": {
-    "index": 56.6,
-    "delta": -3.9,
+    "index": 57,
+    "delta": -3.5,
     "status": "danger",
     "background": false,
-    "signals": 8
+    "signals": 9
   },
   "south-caucasus": {
     "index": 55,
@@ -525,8 +525,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   ]
 };
   s.regions["eu-north-europe"] = {
-  "index": 56.6,
-  "delta": -3.9,
+  "index": 57,
+  "delta": -3.5,
   "status": "danger",
   "background": false,
   "confidence": "high",
@@ -1740,7 +1740,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "Iran links Hormuz reopening to US steps, insists war deal include Lebanon",
       "en": "Iran links Hormuz reopening to US steps, insists war deal include Lebanon"
     },
-    "domain": "ahram.org.eg",
+    "domain": "english.ahram.org.eg",
     "url": "https://english.ahram.org.eg/News/585333.aspx",
     "publication_date": "2026-12-07",
     "accessed_date": "2026-12-13",
@@ -1825,6 +1825,21 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "origin": "collected-in-week"
   },
   {
+    "id": "wwwwebtech360c-1213-115",
+    "title": {
+      "ru": "U.S.–Canada Military Exercises: What Officials Say About Reported Exclusions | Dec. 9, 2026",
+      "en": "U.S.–Canada Military Exercises: What Officials Say About Reported Exclusions | Dec. 9, 2026"
+    },
+    "domain": "webtech360.com",
+    "url": "https://www.webtech360.com/detail/u-s-canada-military-exercise-exclusion-what-it-en-trend-hp2-99929629.html",
+    "publication_date": "2026-12-07",
+    "accessed_date": "2026-12-13",
+    "source_type": "secondary",
+    "cluster_id": "A-mainstream",
+    "state_affiliated": false,
+    "origin": "collected-in-week"
+  },
+  {
     "id": "wwwaerotimeaer-1213-9",
     "title": {
       "ru": "Ukraine reports sixfold rise in interceptions of Russia’s Kh-101 missiles",
@@ -1860,7 +1875,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "Russia aims to launch 200 jet-powered attack drones daily — HUR",
       "en": "Russia aims to launch 200 jet-powered attack drones daily — HUR"
     },
-    "domain": "nv.ua",
+    "domain": "english.nv.ua",
     "url": "https://english.nv.ua/russian-war/russia-aims-to-use-at-least-200-jet-powered-drones-a-day-ukraine-s-hur-says-50667321.html",
     "publication_date": "2026-12-10",
     "accessed_date": "2026-12-13",
@@ -1875,13 +1890,28 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "Who holds the nuclear powers accountable?",
       "en": "Who holds the nuclear powers accountable?"
     },
-    "domain": "ahram.org.eg",
+    "domain": "english.ahram.org.eg",
     "url": "https://english.ahram.org.eg/News/585111.aspx",
     "publication_date": "2026-12-07",
     "accessed_date": "2026-12-13",
     "source_type": "secondary",
     "cluster_id": "A-mainstream",
     "state_affiliated": false,
+    "origin": "collected-in-week"
+  },
+  {
+    "id": "aljazeeracom-1213-126",
+    "title": {
+      "ru": "Iran war live: Tehran says air defences rebuilt; fighting rages in Yemen",
+      "en": "Iran war live: Tehran says air defences rebuilt; fighting rages in Yemen"
+    },
+    "domain": "aljazeera.com",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
+    "publication_date": "2026-12-13",
+    "accessed_date": "2026-12-13",
+    "source_type": "secondary",
+    "cluster_id": "B-state-media",
+    "state_affiliated": true,
     "origin": "collected-in-week"
   },
   {
@@ -1975,6 +2005,21 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "origin": "collected-in-week"
   },
   {
+    "id": "newsunorg-1213-128",
+    "title": {
+      "ru": "Ukraine: WHO delivers trauma kits amid spike in casualties",
+      "en": "Ukraine: WHO delivers trauma kits amid spike in casualties"
+    },
+    "domain": "news.un.org",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+    "publication_date": "2026-12-11",
+    "accessed_date": "2026-12-13",
+    "source_type": "secondary",
+    "cluster_id": "C-registries",
+    "state_affiliated": false,
+    "origin": "collected-in-week"
+  },
+  {
     "id": "wwwaerotimeaer-1213-19",
     "title": {
       "ru": "North Korea fires ballistic missiles for second consecutive day",
@@ -2040,13 +2085,28 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "IAEA to assess damage at key substations after Zaporizhzhia nuclear plant outage",
       "en": "IAEA to assess damage at key substations after Zaporizhzhia nuclear plant outage"
     },
-    "domain": "news.cn",
+    "domain": "english.news.cn",
     "url": "https://english.news.cn/20261212/1c9fc3e8801745d19cf6dee990819c04/c.html",
     "publication_date": "2026-12-11",
     "accessed_date": "2026-12-13",
     "source_type": "secondary",
     "cluster_id": "A-mainstream",
     "state_affiliated": false,
+    "origin": "collected-in-week"
+  },
+  {
+    "id": "aacomtr-1213-138",
+    "title": {
+      "ru": "Saudi-led coalition says Houthi drone intercepted over Riyadh",
+      "en": "Saudi-led coalition says Houthi drone intercepted over Riyadh"
+    },
+    "domain": "aa.com.tr",
+    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-houthi-drone-intercepted-over-riyadh/4157161",
+    "publication_date": "2026-12-13",
+    "accessed_date": "2026-12-13",
+    "source_type": "secondary",
+    "cluster_id": "B-state-media",
+    "state_affiliated": true,
     "origin": "collected-in-week"
   },
   {
@@ -2110,6 +2170,21 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "origin": "collected-in-week"
   },
   {
+    "id": "aacomtr-1213-145",
+    "title": {
+      "ru": "Draft US initiative proposes international effort to disarm Hezbollah, support Lebanon: Report",
+      "en": "Draft US initiative proposes international effort to disarm Hezbollah, support Lebanon: Report"
+    },
+    "domain": "aa.com.tr",
+    "url": "https://www.aa.com.tr/en/middle-east/draft-us-initiative-proposes-international-effort-to-disarm-hezbollah-support-lebanon-report/4157151",
+    "publication_date": "2026-12-13",
+    "accessed_date": "2026-12-13",
+    "source_type": "secondary",
+    "cluster_id": "B-state-media",
+    "state_affiliated": true,
+    "origin": "collected-in-week"
+  },
+  {
     "id": "manaramagazine-1213-28",
     "title": {
       "ru": "The Growing Debate over Iran’s Withdrawal from the NPT",
@@ -2145,7 +2220,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "IAEA Chief Warns Nuclear Arms Control Framework Nears Collapse Amidst Tripartite Summit",
       "en": "IAEA Chief Warns Nuclear Arms Control Framework Nears Collapse Amidst Tripartite Summit"
     },
-    "domain": "webangah.ir",
+    "domain": "en.webangah.ir",
     "url": "https://en.webangah.ir/2026-12-12/news=411330/",
     "publication_date": "2026-12-11",
     "accessed_date": "2026-12-13",
@@ -2197,21 +2272,6 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "source_type": "secondary",
     "cluster_id": "A-mainstream",
     "state_affiliated": false,
-    "origin": "collected-in-week"
-  },
-  {
-    "id": "aljazeeracom-1213-126",
-    "title": {
-      "ru": "Iran war live: Tehran says air defences rebuilt; fighting rages in Yemen",
-      "en": "Iran war live: Tehran says air defences rebuilt; fighting rages in Yemen"
-    },
-    "domain": "aljazeera.com",
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza?traffic_source=rss",
-    "publication_date": "2026-12-13",
-    "accessed_date": "2026-12-13",
-    "source_type": "secondary",
-    "cluster_id": "B-state-media",
-    "state_affiliated": true,
     "origin": "collected-in-week"
   },
   {
@@ -2280,27 +2340,12 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "Civilian harm in Ukraine at highest level since early 2022, new report finds",
       "en": "Civilian harm in Ukraine at highest level since early 2022, new report finds"
     },
-    "domain": "un.org",
+    "domain": "news.un.org",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168969",
     "publication_date": "2026-12-09",
     "accessed_date": "2026-12-13",
     "source_type": "secondary",
     "cluster_id": "C-registries",
-    "state_affiliated": false,
-    "origin": "collected-in-week"
-  },
-  {
-    "id": "wwwthestarcomm-1213-38",
-    "title": {
-      "ru": "North Korea fires multiple ballistic missiles: Seoul",
-      "en": "North Korea fires multiple ballistic missiles: Seoul"
-    },
-    "domain": "thestar.com.my",
-    "url": "https://www.thestar.com.my/aseanplus/2026/12/09/north-korea-fires-multiple-ballistic-missiles-seoul",
-    "publication_date": "2026-12-09",
-    "accessed_date": "2026-12-13",
-    "source_type": "secondary",
-    "cluster_id": "A-mainstream",
     "state_affiliated": false,
     "origin": "collected-in-week"
   },
@@ -2316,21 +2361,6 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "accessed_date": "2026-12-13",
     "source_type": "secondary",
     "cluster_id": "A-mainstream",
-    "state_affiliated": false,
-    "origin": "collected-in-week"
-  },
-  {
-    "id": "newsunorg-1213-128",
-    "title": {
-      "ru": "Ukraine: WHO delivers trauma kits amid spike in casualties",
-      "en": "Ukraine: WHO delivers trauma kits amid spike in casualties"
-    },
-    "domain": "un.org",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
-    "publication_date": "2026-12-11",
-    "accessed_date": "2026-12-13",
-    "source_type": "secondary",
-    "cluster_id": "C-registries",
     "state_affiliated": false,
     "origin": "collected-in-week"
   },
@@ -2490,7 +2520,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "UN rights chief warns of worsening conflicts, shrinking freedoms",
       "en": "UN rights chief warns of worsening conflicts, shrinking freedoms"
     },
-    "domain": "un.org",
+    "domain": "news.un.org",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168967",
     "publication_date": "2026-12-09",
     "accessed_date": "2026-12-13",
@@ -2535,7 +2565,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "Security Council LIVE: Afghanistan in the spotlight",
       "en": "Security Council LIVE: Afghanistan in the spotlight"
     },
-    "domain": "un.org",
+    "domain": "news.un.org",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168975",
     "publication_date": "2026-12-10",
     "accessed_date": "2026-12-13",
@@ -2875,21 +2905,6 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "origin": "collected-in-week"
   },
   {
-    "id": "aacomtr-1213-138",
-    "title": {
-      "ru": "Saudi-led coalition says Houthi drone intercepted over Riyadh",
-      "en": "Saudi-led coalition says Houthi drone intercepted over Riyadh"
-    },
-    "domain": "aa.com.tr",
-    "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-houthi-drone-intercepted-over-riyadh/4157161",
-    "publication_date": "2026-12-13",
-    "accessed_date": "2026-12-13",
-    "source_type": "secondary",
-    "cluster_id": "B-state-media",
-    "state_affiliated": true,
-    "origin": "collected-in-week"
-  },
-  {
     "id": "wwwtrendaz-1213-67",
     "title": {
       "ru": "Azerbaijan's G20 invitation highlights South Caucasus' strategic importance - professor of King’s College London",
@@ -2965,21 +2980,6 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "origin": "collected-in-week"
   },
   {
-    "id": "wwwwebtech360c-1213-71",
-    "title": {
-      "ru": "Why Is Brent Oil Down Today? December 11, 2026 — 6% Drop and Next-Session Outlook",
-      "en": "Why Is Brent Oil Down Today? December 11, 2026 — 6% Drop and Next-Session Outlook"
-    },
-    "domain": "webtech360.com",
-    "url": "https://www.webtech360.com/detail/why-is-brent-oil-down-today-december-11-2026-6-hp2-99931127.html",
-    "publication_date": "2026-12-10",
-    "accessed_date": "2026-12-13",
-    "source_type": "secondary",
-    "cluster_id": "A-mainstream",
-    "state_affiliated": false,
-    "origin": "collected-in-week"
-  },
-  {
     "id": "wwwwebtech360c-1213-72",
     "title": {
       "ru": "Why WTI crude oil is down today — December 11, 2026: causes and next-session outlook",
@@ -3000,7 +3000,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "Bringing war-torn Gaza’s historic Firas Market back to life",
       "en": "Bringing war-torn Gaza’s historic Firas Market back to life"
     },
-    "domain": "un.org",
+    "domain": "news.un.org",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168987",
     "publication_date": "2026-12-12",
     "accessed_date": "2026-12-13",
@@ -3105,7 +3105,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
       "en": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen"
     },
-    "domain": "un.org",
+    "domain": "news.un.org",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
     "publication_date": "2026-12-10",
     "accessed_date": "2026-12-13",
@@ -3235,21 +3235,6 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "origin": "collected-in-week"
   },
   {
-    "id": "aacomtr-1213-145",
-    "title": {
-      "ru": "Draft US initiative proposes international effort to disarm Hezbollah, support Lebanon: Report",
-      "en": "Draft US initiative proposes international effort to disarm Hezbollah, support Lebanon: Report"
-    },
-    "domain": "aa.com.tr",
-    "url": "https://www.aa.com.tr/en/middle-east/draft-us-initiative-proposes-international-effort-to-disarm-hezbollah-support-lebanon-report/4157151",
-    "publication_date": "2026-12-13",
-    "accessed_date": "2026-12-13",
-    "source_type": "secondary",
-    "cluster_id": "B-state-media",
-    "state_affiliated": true,
-    "origin": "collected-in-week"
-  },
-  {
     "id": "indiapostcom-1213-84",
     "title": {
       "ru": "AAPI Presents $60,000 for Nepal Flood Relief",
@@ -3330,7 +3315,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "Serbia Factory Blasts: Death Toll Rises to 11, More Than 1,600 Injured",
       "en": "Serbia Factory Blasts: Death Toll Rises to 11, More Than 1,600 Injured"
     },
-    "domain": "tempo.co",
+    "domain": "en.tempo.co",
     "url": "https://en.tempo.co/read/2125540/serbia-factory-blasts-death-toll-rises-to-11-more-than-1600-injured",
     "publication_date": "2026-12-12",
     "accessed_date": "2026-12-13",
@@ -3405,7 +3390,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "Humanitarian truce needed in DRC to contain Ebola, WHO warns",
       "en": "Humanitarian truce needed in DRC to contain Ebola, WHO warns"
     },
-    "domain": "un.org",
+    "domain": "news.un.org",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168970",
     "publication_date": "2026-12-09",
     "accessed_date": "2026-12-13",
@@ -3495,7 +3480,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
       "en": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen"
     },
-    "domain": "un.org",
+    "domain": "news.un.org",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168971",
     "publication_date": "2026-12-09",
     "accessed_date": "2026-12-13",
@@ -3540,7 +3525,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
       "en": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief"
     },
-    "domain": "un.org",
+    "domain": "news.un.org",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
     "publication_date": "2026-12-10",
     "accessed_date": "2026-12-13",
@@ -3645,7 +3630,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
       "en": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future"
     },
-    "domain": "un.org",
+    "domain": "news.un.org",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168960",
     "publication_date": "2026-12-10",
     "accessed_date": "2026-12-13",
@@ -3705,7 +3690,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "‘A minister of water without water’: UN conference closes with call for action, not just talk",
       "en": "‘A minister of water without water’: UN conference closes with call for action, not just talk"
     },
-    "domain": "un.org",
+    "domain": "news.un.org",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168977",
     "publication_date": "2026-12-10",
     "accessed_date": "2026-12-13",
@@ -3735,7 +3720,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "North Korea's First Nuclear-Powered Submarine Resembles Soviet Delta-Class Design, But Carries Just 10 Missiles",
       "en": "North Korea's First Nuclear-Powered Submarine Resembles Soviet Delta-Class Design, But Carries Just 10 Missiles"
     },
-    "domain": "defence-ua.com",
+    "domain": "en.defence-ua.com",
     "url": "https://en.defence-ua.com/news/north_koreas_first_nuclear_powered_submarine_resembles_soviet_delta_class_design_but_carries_just_10_missiles-20683.html",
     "publication_date": "2026-12-07",
     "accessed_date": "2026-12-13",
@@ -3750,7 +3735,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027",
       "en": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027"
     },
-    "domain": "un.org",
+    "domain": "news.un.org",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168972",
     "publication_date": "2026-12-10",
     "accessed_date": "2026-12-13",
@@ -3780,7 +3765,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
       "en": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence"
     },
-    "domain": "un.org",
+    "domain": "news.un.org",
     "url": "https://news.un.org/en/story/2026/12/1168945",
     "publication_date": "2026-12-07",
     "accessed_date": "2026-12-13",
@@ -3795,7 +3780,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
       "en": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties"
     },
-    "domain": "un.org",
+    "domain": "news.un.org",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
     "publication_date": "2026-12-10",
     "accessed_date": "2026-12-13",
@@ -3888,21 +3873,6 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "domain": "intellinews.com",
     "url": "https://www.intellinews.com/reuters-reports-idb-approved-2-87bn-venezuela-loan-but-public-record-conflicts/",
     "publication_date": "2026-12-09",
-    "accessed_date": "2026-12-13",
-    "source_type": "secondary",
-    "cluster_id": "A-mainstream",
-    "state_affiliated": false,
-    "origin": "collected-in-week"
-  },
-  {
-    "id": "wwwwebtech360c-1213-115",
-    "title": {
-      "ru": "U.S.–Canada Military Exercises: What Officials Say About Reported Exclusions | Dec. 9, 2026",
-      "en": "U.S.–Canada Military Exercises: What Officials Say About Reported Exclusions | Dec. 9, 2026"
-    },
-    "domain": "webtech360.com",
-    "url": "https://www.webtech360.com/detail/u-s-canada-military-exercise-exclusion-what-it-en-trend-hp2-99929629.html",
-    "publication_date": "2026-12-07",
     "accessed_date": "2026-12-13",
     "source_type": "secondary",
     "cluster_id": "A-mainstream",
@@ -4005,7 +3975,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
       "en": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen"
     },
-    "domain": "un.org",
+    "domain": "news.un.org",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168973",
     "publication_date": "2026-12-10",
     "accessed_date": "2026-12-13",
@@ -4020,7 +3990,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "Trump to receive leaders of Azerbaijan, Armenia, Kazakhstan and Uzbekistan, documents to be signed",
       "en": "Trump to receive leaders of Azerbaijan, Armenia, Kazakhstan and Uzbekistan, documents to be signed"
     },
-    "domain": "apa.az",
+    "domain": "en.apa.az",
     "url": "https://en.apa.az/america/trump-to-receive-leaders-of-azerbaijan-armenia-kazakhstan-and-uzbekistan-documents-to-be-signed-541880",
     "publication_date": "2026-12-12",
     "accessed_date": "2026-12-13",
@@ -4050,7 +4020,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
       "en": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns"
     },
-    "domain": "un.org",
+    "domain": "news.un.org",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168982",
     "publication_date": "2026-12-10",
     "accessed_date": "2026-12-13",
@@ -4140,7 +4110,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       "ru": "Security Council LIVE: Armed violence wreaking havoc in Central Africa",
       "en": "Security Council LIVE: Armed violence wreaking havoc in Central Africa"
     },
-    "domain": "un.org",
+    "domain": "news.un.org",
     "url": "https://news.un.org/feed/view/en/story/2026/12/1168985",
     "publication_date": "2026-12-11",
     "accessed_date": "2026-12-13",
@@ -4148,11 +4118,41 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
     "cluster_id": "C-registries",
     "state_affiliated": false,
     "origin": "collected-in-week"
+  },
+  {
+    "id": "src-1213-restore-d24",
+    "title": {
+      "ru": "North Korea fires multiple ballistic missiles: Seoul",
+      "en": "North Korea fires multiple ballistic missiles: Seoul"
+    },
+    "domain": "thestar.com.my",
+    "url": "https://www.thestar.com.my/aseanplus/2026/12/09/north-korea-fires-multiple-ballistic-missiles-seoul",
+    "publication_date": "2026-12-09",
+    "accessed_date": "2026-12-13",
+    "source_type": "secondary",
+    "cluster_id": "A-mainstream",
+    "state_affiliated": false,
+    "origin": "collected-in-week"
+  },
+  {
+    "id": "src-1213-restore-brent",
+    "title": {
+      "ru": "Why is Brent oil down today (11 Dec 2026)",
+      "en": "Why is Brent oil down today (11 Dec 2026)"
+    },
+    "domain": "webtech360.com",
+    "url": "https://www.webtech360.com/detail/why-is-brent-oil-down-today-december-11-2026-6-hp2-99931127.html",
+    "publication_date": "2026-12-11",
+    "accessed_date": "2026-12-13",
+    "source_type": "secondary",
+    "cluster_id": "A-mainstream",
+    "state_affiliated": false,
+    "origin": "collected-in-week"
   }
 ];
   s.countries = {
   "total": 152,
-  "published": 27,
+  "published": 31,
   "rows": {
     "AF": {
       "index": 55.6,
@@ -4188,11 +4188,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "CA": {
-      "index": 55.4,
-      "delta": -5.4,
-      "background": true,
+      "index": 55.5,
+      "delta": -5.3,
+      "background": false,
       "region": "north-america",
-      "signals": 0,
+      "signals": 1,
       "name": {
         "ru": "Канада",
         "en": "Canada"
@@ -4243,11 +4243,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "GB": {
-      "index": 55.3,
-      "delta": -5.4,
-      "background": true,
+      "index": 55.8,
+      "delta": -4.9,
+      "background": false,
       "region": "eu-north-europe",
-      "signals": 0,
+      "signals": 1,
       "name": {
         "ru": "Великобритания",
         "en": "United Kingdom"
@@ -4265,11 +4265,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "IN": {
-      "index": 54.9,
-      "delta": -5.4,
-      "background": true,
+      "index": 55.5,
+      "delta": -4.8,
+      "background": false,
       "region": "south-asia",
-      "signals": 0,
+      "signals": 1,
       "name": {
         "ru": "Индия",
         "en": "India"
@@ -4419,11 +4419,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "SS": {
-      "index": 55.8,
-      "delta": -5.4,
-      "background": true,
+      "index": 55.6,
+      "delta": -5.6,
+      "background": false,
       "region": "africa",
-      "signals": 0,
+      "signals": 1,
       "name": {
         "ru": "Южный Судан",
         "en": "South Sudan"
@@ -4501,7 +4501,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   s.regions["ukraine-moldova"].signals = 11;
   s.regions["baltic"].signals = 7;
   s.regions["balkans"].signals = 4;
-  s.regions["eu-north-europe"].signals = 8;
+  s.regions["eu-north-europe"].signals = 9;
   s.regions["south-caucasus"].signals = 4;
   s.regions["central-asia"].signals = 2;
   s.regions["east-asia"].signals = 12;

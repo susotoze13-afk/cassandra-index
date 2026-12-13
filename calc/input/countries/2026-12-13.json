@@ -20,18 +20,20 @@
     },
     "D1.2": {
       "countries": [
-        "US",
+        "CA",
         "CN",
-        "RU",
-        "LT",
         "EE",
-        "LV"
+        "LT",
+        "LV",
+        "RU",
+        "US"
       ],
-      "basis": "Атрибуция по источникам недели: «Учения необычного масштаба» — US, CN, RU, LT, EE, LV.",
+      "basis": "Атрибуция по источникам недели: «Учения необычного масштаба» — CA, CN, EE, LT, LV, RU, US.",
       "sources": [
         "https://www.war.gov/News/Releases/Release/Article/4674361/readout-of-december-2026-us-china-defense-policy-coordination-talks/",
         "https://www.yahoo.com/news/world/articles/russia-overrun-baltic-states-days-070613095.html",
-        "https://www.kyivpost.com/post/92244"
+        "https://www.kyivpost.com/post/92244",
+        "https://www.webtech360.com/detail/u-s-canada-military-exercise-exclusion-what-it-en-trend-hp2-99929629.html"
       ]
     },
     "D1.3": {
@@ -325,11 +327,11 @@
     },
     "D5.2": {
       "countries": [
-        "US",
         "CN",
-        "SG"
+        "SG",
+        "US"
       ],
-      "basis": "Атрибуция по источникам недели: «Кибероперации» — US, CN, SG.",
+      "basis": "Атрибуция по источникам недели: «Кибероперации» — CN, SG, US.",
       "sources": [
         "https://inspenet.com/en/news/changi-airport-cyberattack-exposes-data/",
         "https://www.androidauthority.com/lg-cyberattack-3743402/"
@@ -403,16 +405,19 @@
     },
     "D7.1": {
       "countries": [
-        "US",
+        "GB",
         "IL",
+        "LT",
         "RU",
-        "LT"
+        "US"
       ],
-      "basis": "Атрибуция по источникам недели: «Вовлечение новых государств» — US, IL, RU, LT.",
+      "basis": "Атрибуция по источникам недели: «Вовлечение новых государств» — GB, IL, LT, RU, US.",
       "sources": [
         "https://nordicmonitor.com/2026/12/turkey-revives-military-intelligence-pact-with-serbia-despite-warnings-over-kosovo-and-bosnia/",
         "https://theasialive.com/chinas-aircraft-carrier-liaoning-sets-new-record-with-60-day-deployment-expanding-far-seas-operational-capabilities/",
-        "https://news.un.org/feed/view/en/story/2026/12/1168970"
+        "https://news.un.org/feed/view/en/story/2026/12/1168970",
+        "https://apnews.com/article/ukraine-russia-zelenskyy-uk-hybrid-war-2f0247d2509be9571da8c6d4e2fa473c",
+        "https://militarnyi.com/en/news/uk-soldiers-on-russia-s-border-build-nato-s-first-line-of-defense/"
       ]
     },
     "D7.2": {
@@ -481,11 +486,12 @@
     "D8.3": {
       "countries": [
         "AF",
+        "SD",
+        "SS",
         "SY",
-        "UA",
-        "SD"
+        "UA"
       ],
-      "basis": "Атрибуция по источникам недели: «Наблюдение и верификация» — AF, SY, UA, SD.",
+      "basis": "Атрибуция по источникам недели: «Наблюдение и верификация» — AF, SD, SS, SY, UA.",
       "sources": [
         "https://www.channelafrica.co.za/channelafrica/news/conflict-hunger-overshadow-international-human-rights-day-across-africa/",
         "https://www.thestar.com.my/news/world/2026/12/10/hunger-monitor-says-eight-areas-in-south-sudan-face-risk-of-famine-in-april-july-2027",
@@ -532,13 +538,15 @@
     },
     "D9.3": {
       "countries": [
-        "YE",
-        "SA"
+        "IN",
+        "SA",
+        "YE"
       ],
-      "basis": "Атрибуция по источникам недели: «Транспорт и страхование» — YE, SA.",
+      "basis": "Атрибуция по источникам недели: «Транспорт и страхование» — IN, SA, YE.",
       "sources": [
         "https://hiiraan.com/news4/2026/Dec/206970/ports_gold_and_power_inside_the_uaes_expanding_role_in_africa.aspx",
-        "https://www.intellinews.com/reuters-reports-idb-approved-2-87bn-venezuela-loan-but-public-record-conflicts/"
+        "https://www.intellinews.com/reuters-reports-idb-approved-2-87bn-venezuela-loan-but-public-record-conflicts/",
+        "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/new-direct-india-jeddah-shipping-services-announced-45897"
       ]
     },
     "D9.4": {
