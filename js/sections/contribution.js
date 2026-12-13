@@ -229,8 +229,8 @@ function renderWhat(model, lang) {
     state: model.up.state ? t(lang, `status.${model.up.state}`) : '—',
     gap: gapText(model.up.gap),
   }));
-  if (thresholds.length) {
-    wrap.appendChild(el('p', 'contribution-note', thresholds.join(' ')));
+  for (const line of thresholds) {
+    wrap.appendChild(el('p', 'contribution-note', line));
   }
 
   const list = el('ul', 'contribution-what-list');
