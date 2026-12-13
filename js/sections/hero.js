@@ -452,13 +452,16 @@ export function render(appState) {
   // недели (R18/R10.2): на старой v1-неделе v2-регион не показываем как личный.
   const weekSet = region.regionForTaxonomy(viewed?.regions_taxonomy);
   const inWeek = !!regId && weekSet.some((r) => r.id === regId);
+  const emptyHint = $('[data-role="region-empty-hint"]');
   if (!inWeek) {
     // Нераспознанный пояс / регион вне сетки недели: нейтральный hero + CTA.
     card.hidden = true;
     cta.hidden = false;
+    if (emptyHint) emptyHint.hidden = false;
   } else {
     card.hidden = false;
     cta.hidden = true;
+    if (emptyHint) emptyHint.hidden = true;
     const reg = region.get(regId);
     $('[data-role="region-city"]').textContent = displayedPlace(reg, chosenPlace, lang);
     $('[data-role="region-name"]').textContent = reg.name[lang];

@@ -113,6 +113,10 @@ a,
   gap: 16px;
 }
 
+/* Skip-link: скрыт, виден при фокусе с клавиатуры. */
+.skip-link { position: absolute; left: -9999px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+.skip-link:focus-visible { left: 16px; top: 12px; width: auto; height: auto; padding: 10px 14px; background: var(--surface); color: var(--text); border: 2px solid var(--focus); border-radius: 8px; z-index: 1000; }
+
 /* Логотип выравнивается по центральной линии пунктов навигации: глобальная
    touch-цель (min-height: 44px) растягивает ссылку, а у пунктов nav текст
    дополнительно опускают padding 10px — поэтому строка бренда центрируется
@@ -144,6 +148,24 @@ a,
   background: var(--surface-2);
   text-decoration: none;
 }
+
+.nav-toggle {
+  display: none;
+  margin-left: auto;
+  min-height: 44px;
+  padding: 8px 14px;
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+.nav-toggle:hover { border-color: var(--accent-line); }
+.nav-toggle:focus-visible,
+.back-to-top:focus-visible,
+.hero-howto-link:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 
 main {
   max-width: 1120px;
@@ -227,6 +249,18 @@ main {
 .status {
   font-weight: 600;
 }
+
+.hero-howto-link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 0;
+  color: var(--accent);
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  min-height: 44px;
+}
+.hero-howto-link:hover { color: var(--accent-line); }
 
 /* Значения не только цветом: знак и текстовая метка рядом с тоном */
 .delta--rise {
@@ -319,11 +353,24 @@ main {
 }
 
 .region-note,
-.region-unavailable {
+.region-unavailable,
+.region-empty-hint {
   margin: 10px 0 0;
   color: var(--text-muted);
   font-size: 13px;
   max-width: 420px;
+}
+.region-empty-hint { color: var(--text-secondary); }
+
+.region-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.region-cell .region-card {
+  flex: 1 1 auto;
 }
 
 /* Пометка у региона без региональных данных (R02): вместо Δ в строке списка,
@@ -479,6 +526,13 @@ main {
   color: var(--text-muted);
   font-size: 14px;
   padding: 8px 10px;
+}
+
+.picker-broad {
+  color: var(--text-muted);
+  font-size: 13px;
+  padding: 8px 10px;
+  margin: 0;
 }
 
 .picker-row {
@@ -1303,6 +1357,16 @@ main {
   height: auto;
 }
 
+@media (max-width: 480px) {
+  .trend-chart {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .trend-chart svg {
+    min-width: 560px;
+  }
+}
+
 /* Ось 30/60/90 — mono 10px muted */
 .trend-grid-label {
   font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -1545,28 +1609,50 @@ main {
 
 @media (max-width: 640px) {
   .header-inner {
-    height: auto; /* иначе фикс базы (64px) не даст вырасти под двухстрочный nav */
-    min-height: 88px;
+    height: auto;
+    min-height: 60px;
     flex-wrap: wrap;
-    padding: 8px 16px;
+    padding: 10px 16px;
     gap: 8px;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
   }
 
   .site-nav {
     order: 3;
     flex-basis: 100%;
-    /* reflow: все пункты переносятся строкой и видны без горизонтального скролла */
     flex-wrap: wrap;
     overflow-x: visible;
-    row-gap: 0;
+    gap: 0;
+  }
+
+  /* Без JS навигация остаётся доступной строкой; сворачивает её только скрипт. */
+  .js-nav .site-nav {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 8px 0 4px;
+    border-top: 1px solid var(--border-soft);
+    margin-top: 4px;
+  }
+
+  .js-nav .site-nav.is-open {
+    display: flex;
   }
 
   .site-nav a {
-    padding: 8px 10px;
+    display: block;
+    width: 100%;
+    padding: 10px 4px;
+    min-height: 44px;
   }
 
   main {
-    padding: 16px 16px 48px;
+    padding: 0 16px 48px;
   }
 }
 
@@ -1843,12 +1929,16 @@ main {
 
 /* Дисклеймер §17 рядом с данными + кнопка «Поделиться» — компактный ряд,
    не сдвигает global/region на первом вьюпорте (добавлен ниже hero-numbers). */
-.hero-legal {
+.hero-actions {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
   flex-wrap: wrap;
-  margin-top: 16px;
+  margin-top: 18px;
+}
+
+.hero-legal {
+  margin-top: 14px;
   max-width: 720px;
 }
 
@@ -2269,15 +2359,21 @@ main {
 
 .footer-nav {
   margin-top: 12px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0 16px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px 24px;
 }
+
+.footer-group { display: flex; flex-direction: column; gap: 8px; }
+.footer-group-title { margin: 0 0 4px; color: var(--text-muted); font-size: 12px; letter-spacing: .04em; text-transform: uppercase; }
 
 .footer-nav a {
   color: var(--text-secondary);
   font-size: 14px;
 }
+
+.back-to-top { display: inline-flex; align-items: center; margin: 0 0 16px; color: var(--text-secondary); font-size: 14px; text-decoration: underline; text-underline-offset: 3px; min-height: 44px; }
+.back-to-top:hover { color: var(--text); }
 
 /* ---------- privacy.html: политика приватности (История 27, R49) ---------- */
 

@@ -103,9 +103,35 @@ function navigateToWeek(week) {
   }
 }
 
+let navToggleInit = false;
+
+function initNavToggle() {
+  if (navToggleInit) return;
+  const btn = document.querySelector('[data-role="nav-toggle"]');
+  const nav = document.getElementById('site-nav');
+  if (!btn || !nav) return;
+  navToggleInit = true;
+  document.documentElement.classList.add('js-nav');
+  const setOpen = (open) => {
+    btn.setAttribute('aria-expanded', String(open));
+    nav.classList.toggle('is-open', open);
+  };
+  btn.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') === 'true';
+    setOpen(!open);
+  });
+  nav.addEventListener('click', (e) => {
+    if (e.target && e.target.closest('a')) setOpen(false);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') setOpen(false);
+  });
+}
+
 export function init() {
   const state = buildState();
   if (typeof document !== 'undefined') {
+    initNavToggle();
     // Демо-панель A01: ci:demo меняет только сессионный режим подмены.
     document.addEventListener('ci:demo', (e) => {
       demoMode = e.detail?.mode ?? null;

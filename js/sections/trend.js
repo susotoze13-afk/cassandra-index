@@ -195,11 +195,18 @@ export function axisLabels(lang, points, width = VIEW_W, pad = PAD) {
   const list = Array.isArray(points) ? points : [];
   const n = list.length;
   if (n < 2) return [];
-  return list.map((p, i) => ({
-    x: plotX(i, n, width, pad),
-    text: p && p.date ? axisDate(lang, p.date) : '',
-    anchor: 'middle',
-  }));
+  const step = n > 8 ? 2 : 1;
+  return list.map((p, i) => {
+    const show = i === 0 || i === n - 1 || i % step === 0;
+    // Avoid crowding the last label.
+    if (!show) return null;
+    if (i !== n - 1 && i !== 0 && (n - 1 - i) < step) return null;
+    return {
+      x: plotX(i, n, width, pad),
+      text: p && p.date ? axisDate(lang, p.date) : '',
+      anchor: 'middle',
+    };
+  }).filter(Boolean);
 }
 
 export function render(appState) {

@@ -1605,12 +1605,15 @@ const DICTS = {
     'nav.howto': 'Как читать индекс',
     'nav.sources': 'История и источники',
     'nav.label': 'Основная навигация',
+    'nav.menu': 'Меню',
+    'skip.toContent': 'Перейти к содержанию',
     'regions.title': 'Что это значит для моего региона?',
     'regions.yours': 'ваш регион',
     'regions.drivers': 'Главные драйверы',
     'hero.title': 'Индекс риска глобального военного конфликта',
     'hero.index.label': 'Мировой индекс',
     'hero.subtitle': 'Индекс состояния риска по шкале от 0 до 100, рассчитываемый еженедельно по открытым данным: уровень и направление изменения риска.',
+    'hero.howto': 'Как читать индекс',
     'hero.legal.disclaimer': 'Оценка состояния, а не прогноз даты.',
     'hero.preliminary': 'Предварительная оценка — неполное покрытие источников',
     'meta.published': 'Последняя публикация',
@@ -1639,6 +1642,8 @@ const DICTS = {
     'country.background': 'Индекс отражает глобальный фон; страновых данных недостаточно',
     'country.note': 'Индекс страны считается по событиям, атрибутированным этой стране; индекс региона может включать и региональные события и не равен среднему по странам.',
     'country.count': '{n} {n, plural, one{страна} few{страны} many{стран} other{стран}}',
+    'region.empty': 'Регион не выбран',
+    'region.empty.hint': 'Выберите город или регион, чтобы увидеть локальный риск.',
     'region.note': 'Это контекстный региональный риск, а не прогноз атаки на этот город.',
     'region.cta': 'Узнать риск для моего региона →',
     'region.panel.title': 'Выбор региона',
@@ -1831,6 +1836,10 @@ const DICTS = {
     'precursor.note': 'Это доля косвенных сигналов Д9 — отдельный показатель, не сравнимо с индексом',
     'precursor.disclaimer': 'Косвенные индикаторы, не подтверждено прямыми наблюдениями.',
     'footer.nav': 'Сервисные ссылки',
+    'footer.group.project': 'О проекте',
+    'footer.group.data': 'Данные и методология',
+    'footer.group.legal': 'Правовое',
+    'backToTop': 'Наверх',
     'feedback.title': 'Обратная связь',
     'feedback.topic.label': 'Тема',
     'feedback.topic.wish': 'Пожелание',
@@ -3190,13 +3199,16 @@ function render(appState) {
   // недели (R18/R10.2): на старой v1-неделе v2-регион не показываем как личный.
   const weekSet = region.regionForTaxonomy(viewed?.regions_taxonomy);
   const inWeek = !!regId && weekSet.some((r) => r.id === regId);
+  const emptyHint = $('[data-role="region-empty-hint"]');
   if (!inWeek) {
     // Нераспознанный пояс / регион вне сетки недели: нейтральный hero + CTA.
     card.hidden = true;
     cta.hidden = false;
+    if (emptyHint) emptyHint.hidden = false;
   } else {
     card.hidden = false;
     cta.hidden = true;
+    if (emptyHint) emptyHint.hidden = true;
     const reg = region.get(regId);
     $('[data-role="region-city"]').textContent = displayedPlace(reg, chosenPlace, lang);
     $('[data-role="region-name"]').textContent = reg.name[lang];
@@ -4579,11 +4591,18 @@ function axisLabels(lang, points, width = VIEW_W, pad = PAD) {
   const list = Array.isArray(points) ? points : [];
   const n = list.length;
   if (n < 2) return [];
-  return list.map((p, i) => ({
-    x: plotX(i, n, width, pad),
-    text: p && p.date ? axisDate(lang, p.date) : '',
-    anchor: 'middle',
-  }));
+  const step = n > 8 ? 2 : 1;
+  return list.map((p, i) => {
+    const show = i === 0 || i === n - 1 || i % step === 0;
+    // Avoid crowding the last label.
+    if (!show) return null;
+    if (i !== n - 1 && i !== 0 && (n - 1 - i) < step) return null;
+    return {
+      x: plotX(i, n, width, pad),
+      text: p && p.date ? axisDate(lang, p.date) : '',
+      anchor: 'middle',
+    };
+  }).filter(Boolean);
 }
 
 function render(appState) {
@@ -6364,9 +6383,35 @@ function navigateToWeek(week) {
   }
 }
 
+let navToggleInit = false;
+
+function initNavToggle() {
+  if (navToggleInit) return;
+  const btn = document.querySelector('[data-role="nav-toggle"]');
+  const nav = document.getElementById('site-nav');
+  if (!btn || !nav) return;
+  navToggleInit = true;
+  document.documentElement.classList.add('js-nav');
+  const setOpen = (open) => {
+    btn.setAttribute('aria-expanded', String(open));
+    nav.classList.toggle('is-open', open);
+  };
+  btn.addEventListener('click', () => {
+    const open = btn.getAttribute('aria-expanded') === 'true';
+    setOpen(!open);
+  });
+  nav.addEventListener('click', (e) => {
+    if (e.target && e.target.closest('a')) setOpen(false);
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') setOpen(false);
+  });
+}
+
 function init() {
   const state = buildState();
   if (typeof document !== 'undefined') {
+    initNavToggle();
     // Демо-панель A01: ci:demo меняет только сессионный режим подмены.
     document.addEventListener('ci:demo', (e) => {
       demoMode = e.detail?.mode ?? null;

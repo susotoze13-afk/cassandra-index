@@ -201,16 +201,16 @@ test('диск: тренд 11-01 — 10 точек методологии 4.0 б
 // R01: подписи горизонтальной оси — дата расчёта индекса каждой недели
 // в читаемом формате «12 июл»; все подписи центрированы (иначе краевые
 // пересекаются соседними при формате «ДД мон»).
-test('axisLabels: по подписи на точку, формат «12 июл», все якоря middle', () => {
+test('axisLabels: прореженные подписи на длинном ряде, формат «12 июл», все якоря middle', () => {
   const dates = ['2026-07-12', '2026-07-19', '2026-07-26', '2026-08-02', '2026-08-09', '2026-08-16', '2026-08-23', '2026-08-30', '2026-09-06', '2026-09-13', '2026-09-20', '2026-09-27'];
   const points = dates.map((date, i) => ({ date, value: 40 + i }));
   const labels = axisLabels('ru', points);
-  assert.equal(labels.length, 12);
+  assert.ok(labels.length >= 5 && labels.length <= 7);
   assert.equal(labels[0].anchor, 'middle');
-  assert.equal(labels[11].anchor, 'middle');
-  assert.equal(labels[1].anchor, 'middle');
+  assert.equal(labels[labels.length - 1].anchor, 'middle');
+  assert.ok(labels.every((l) => l.anchor === 'middle'));
   assert.equal(labels[0].text, '12 июл');
-  assert.equal(labels[11].text, '27 сент');
+  assert.equal(labels[labels.length - 1].text, '27 сент');
   // x монотонно растёт и не выходит за viewBox (0…640).
   for (let i = 1; i < labels.length; i += 1) assert.ok(labels[i].x > labels[i - 1].x);
   assert.ok(labels.every((l) => l.x >= 0 && l.x <= 640));
@@ -225,7 +225,7 @@ test('axisLabels: меньше двух точек — нет подписей; 
 });
 
 // R01.2: при 12 точках подписи не пересекаются и не выходят за viewBox (640×280).
-test('axisLabels: 12 подписей не пересекаются в системе координат графика', () => {
+test('axisLabels: прореженные подписи не пересекаются в системе координат графика', () => {
   const dates = ['2026-07-12', '2026-07-19', '2026-07-26', '2026-08-02', '2026-08-09', '2026-08-16', '2026-08-23', '2026-08-30', '2026-09-06', '2026-09-13', '2026-09-20', '2026-09-27'];
   const labels = axisLabels('ru', dates.map((date, i) => ({ date, value: 40 + i })));
   // Моноширинный 11px: «12 июл» — 6 знаков ≈ 6.6px/знак (верхняя граница —
@@ -233,10 +233,17 @@ test('axisLabels: 12 подписей не пересекаются в сист�
   const w = (l) => l.text.length * 6.6;
   const box = (l) => [l.x - w(l) / 2, l.x + w(l) / 2];
   for (let i = 1; i < labels.length; i += 1) {
-    const [pl, pr] = box(labels[i - 1]);
-    const [cl, cr] = box(labels[i]);
-    assert.ok(cl >= pr, `подписи ${labels[i - 1].text} и ${labels[i].text} пересекаются`);
-    assert.ok(cl >= 0 && cr <= 640, 'подпись выходит за viewBox');
-    assert.ok(pl >= 0 && pr <= 640, 'подпись выходит за viewBox');
+    const [l1, r1] = box(labels[i - 1]);
+    const [l2] = box(labels[i]);
+    assert.ok(r1 <= l2, `пересечение/слипание подписей ${i - 1} и ${i}: [${l1},${r1}] vs [${l2},...]`);
   }
+  // Крайние подписи не вылезают за viewBox.
+  const [l0, r0] = box(labels[0]);
+  const [ln, rn] = box(labels[labels.length - 1]);
+  assert.ok(l0 >= 0, 'левая подпись вылезает влево');
+  assert.ok(rn <= 640, 'правая подпись вылезает вправо');
+  // Крайние подписи центрированы по своим точкам (с запасом >= 1px).
+  assert.ok(Math.abs(labels[0].x - (l0 + r0) / 2) <= 1);
+  assert.ok(Math.abs(labels[labels.length - 1].x - (ln + rn) / 2) <= 1);
 });
+
