@@ -13,7 +13,7 @@ window.STATE =
   "skillDir": "C:/Users/1/.agents/skills/autopilot",
   "baseCommit": "251d9ad",
   "startedAt": "2026-12-20T20:20:49+03:00",
-  "updatedAt": "2026-12-20T21:50:42+03:00",
+  "updatedAt": "2026-12-20T21:55:14+03:00",
   "finishedAt": null,
   "stages": [
     {
@@ -49,16 +49,20 @@ window.STATE =
     },
     {
       "id": "build",
-      "status": "active",
-      "startedAt": "2026-12-20T21:47:34+03:00"
+      "status": "done",
+      "startedAt": "2026-12-20T21:47:34+03:00",
+      "finishedAt": "2026-12-20T21:50:46+03:00"
     },
     {
       "id": "review",
-      "status": "pending"
+      "status": "done",
+      "startedAt": "2026-12-20T21:50:46+03:00",
+      "finishedAt": "2026-12-20T21:51:59+03:00"
     },
     {
       "id": "final",
-      "status": "pending"
+      "status": "active",
+      "startedAt": "2026-12-20T21:51:59+03:00"
     }
   ],
   "requirements": {
@@ -102,19 +106,46 @@ window.STATE =
       "review": "нет",
       "model": "обычная",
       "status": "done",
-      "retries": 0,
-      "repairs": 0,
       "startedAt": "2026-12-20T21:47:35+03:00",
       "finishedAt": "2026-12-20T21:50:40+03:00",
+      "retries": 0,
+      "repairs": 0,
       "tests": {
         "passed": 1015,
         "failed": 0
       },
       "commit": "9d152a3"
+    },
+    {
+      "id": "F1",
+      "title": "Постер hero при prefers-reduced-motion: не растягивать по атрибуту height",
+      "requirements": [
+        "R03",
+        "R05i",
+        "R07i"
+      ],
+      "blockedBy": [],
+      "wave": 2,
+      "zone": [
+        "css/styles.css",
+        "tests/hero-media.test.js"
+      ],
+      "review": "да — ремонт ветки",
+      "model": "сильная",
+      "status": "done",
+      "retries": 0,
+      "repairs": 0,
+      "startedAt": "2026-12-20T21:53:22+03:00",
+      "finishedAt": "2026-12-20T21:55:14+03:00",
+      "tests": {
+        "passed": 1016,
+        "failed": 0
+      },
+      "commit": "55f29cd"
     }
   ],
   "tests": {
-    "passed": 1015,
+    "passed": 1016,
     "failed": 0
   },
   "debt": {
@@ -139,7 +170,13 @@ window.STATE =
     "items": []
   },
   "concerns": [],
-  "blind": null,
+  "blind": {
+    "checked": 6,
+    "matched": 5,
+    "mismatches": [
+      "R08i — слепая проверка: в клоне по пути C:\\Users\\1\\oc-temp\\opencode\\autopilot-blind-check node --test падает целиком (SyntaxError: Cannot use import statement outside a module) из-за внешнего C:\\Users\\1\\oc-temp\\opencode\\package.json с type=commonjs; копия клона вне opencode — 1015/1015 pass, рабочая папка — 13/13 hero-media; среда, не код"
+    ]
+  },
   "beats": [
     "2026-12-20T20:20:49+03:00",
     "2026-12-20T20:21:05+03:00",
@@ -156,9 +193,16 @@ window.STATE =
     "2026-12-20T21:47:34+03:00",
     "2026-12-20T21:47:35+03:00",
     "2026-12-20T21:50:40+03:00",
-    "2026-12-20T21:50:42+03:00"
+    "2026-12-20T21:50:42+03:00",
+    "2026-12-20T21:50:46+03:00",
+    "2026-12-20T21:51:59+03:00",
+    "2026-12-20T21:53:20+03:00",
+    "2026-12-20T21:53:22+03:00",
+    "2026-12-20T21:53:48+03:00",
+    "2026-12-20T21:54:28+03:00",
+    "2026-12-20T21:55:14+03:00"
   ],
-  "rev": 19,
+  "rev": 27,
   "waiting": null,
   "waits": [],
   "log": [
@@ -268,6 +312,66 @@ window.STATE =
       "k": "add",
       "key": "additions",
       "n": 1
+    },
+    {
+      "t": "2026-12-20T21:50:46+03:00",
+      "k": "stage",
+      "id": "review",
+      "act": "start"
+    },
+    {
+      "t": "2026-12-20T21:51:59+03:00",
+      "k": "stage",
+      "id": "final",
+      "act": "start"
+    },
+    {
+      "t": "2026-12-20T21:53:20+03:00",
+      "k": "tickets",
+      "n": 2
+    },
+    {
+      "t": "2026-12-20T21:53:22+03:00",
+      "k": "gate",
+      "g": "G3",
+      "ok": true,
+      "problems": 0
+    },
+    {
+      "t": "2026-12-20T21:53:22+03:00",
+      "k": "ticket",
+      "ids": [
+        "F1"
+      ],
+      "act": "start"
+    },
+    {
+      "t": "2026-12-20T21:53:48+03:00",
+      "k": "gate",
+      "g": "G4",
+      "ok": false,
+      "checked": 6,
+      "matched": 5
+    },
+    {
+      "t": "2026-12-20T21:54:28+03:00",
+      "k": "ticket",
+      "ids": [
+        "F1"
+      ],
+      "act": "review"
+    },
+    {
+      "t": "2026-12-20T21:55:14+03:00",
+      "k": "ticket",
+      "ids": [
+        "F1"
+      ],
+      "act": "done",
+      "tests": {
+        "passed": 1016,
+        "failed": 0
+      }
     }
   ],
   "reqList": [
@@ -338,8 +442,14 @@ window.STATE =
     },
     "G3": {
       "ok": true,
-      "at": "2026-12-20T21:47:08+03:00",
+      "at": "2026-12-20T21:53:22+03:00",
       "problems": 0
+    },
+    "G4": {
+      "ok": false,
+      "at": "2026-12-20T21:53:48+03:00",
+      "checked": 6,
+      "matched": 5
     }
   },
   "result": null,
