@@ -1,5 +1,5 @@
 // js/bundle.js — СГЕНЕРИРОВАН build.js, не править вручную.
-// Исходники: js/criteria.js, js/data.js, js/region.js, js/risk.js, js/ui.js, js/i18n.js, js/analytics.js, js/geo.js, js/sections/states.js, js/sections/hero-media.js, js/sections/hero.js, js/sections/precursor.js, js/sections/trust.js, js/sections/contribution.js, js/sections/drivers.js, js/sections/trend.js, js/sections/regions.js, js/sections/history.js, js/sections/methodology.js, js/sections/feedback.js, js/render.js, js/demo.js, js/app.js, js/share.js. Пересборка: node build.js
+// Исходники: js/criteria.js, js/data.js, js/region.js, js/risk.js, js/ui.js, js/i18n.js, js/analytics.js, js/sections/hero-media.js, js/sections/hero.js, js/sections/precursor.js, js/sections/trust.js, js/sections/contribution.js, js/sections/drivers.js, js/sections/trend.js, js/sections/regions.js, js/sections/states.js, js/sections/history.js, js/sections/methodology.js, js/sections/feedback.js, js/render.js, js/demo.js, js/app.js, js/share.js. Пересборка: node build.js
 (function () {
 'use strict';
 const modules = {};
@@ -2284,467 +2284,6 @@ exports["maybeInit"] = maybeInit;
 exports["maybeShowBanner"] = maybeShowBanner;
 return exports;
 }]);
-factories.push(["js/geo.js", function (exports) {
-// js/geo.js — ленивая загрузка статического справочника городов и стран
-// (ADR 0029). Данные — два классических скрипта data/geo/cities.js и
-// countries.js (window.CI_GEO_*; запись страны несёт `capital: {ru,en}|null`
-// для блока регионального индекса): работают с file://, в бандл не входят и в
-// index.html статически не подключены. Первый вызов loadGeo() инжектит их
-// <script>-тегами, ждёт загрузку, кэширует в памяти сессии; повторный вызов
-// отдаёт кэш. Поиск и резолв региона — чистые функции над каталогом.
-
-let cache = null;
-let loading = null;
-
-// Инъекция классического скрипта (по умолчанию). Тесты передают свой inject в
-// loadGeo, чтобы не ходить в сеть/DOM.
-function injectScript(src) {
-  return new Promise((resolve, reject) => {
-    const s = document.createElement('script');
-    s.src = src;
-    s.onload = () => resolve();
-    s.onerror = () => reject(new Error(`Не удалось загрузить справочник: ${src}`));
-    document.head.appendChild(s);
-  });
-}
-
-// loadGeo(inject?) -> Promise<{cities, countries}>. Кэш в памяти: повторный
-// вызов не инжектит заново. `inject` — шов тестов (src -> Promise).
-function loadGeo(inject) {
-  if (cache) return Promise.resolve(cache);
-  if (loading) return loading;
-  const put = inject ?? injectScript;
-  loading = Promise.all([
-    Promise.resolve(put('data/geo/cities.js')),
-    Promise.resolve(put('data/geo/countries.js')),
-  ]).then(() => {
-    const root = typeof window !== 'undefined' ? window : globalThis;
-    cache = {
-      cities: Array.isArray(root.CI_GEO_CITIES) ? root.CI_GEO_CITIES : [],
-      countries: root.CI_GEO_COUNTRIES ?? {},
-    };
-    loading = null;
-    return cache;
-  }, (err) => {
-    loading = null;
-    throw err;
-  });
-  return loading;
-}
-
-// Сброс кэша — шов тестов (в браузере не нужен: справочник неизменен).
-function resetGeoCache() {
-  cache = null;
-  loading = null;
-}
-
-// Поиск по справочнику — единый вход region.search(q, catalog) (см. js/region.js):
-// отдельной обёртки здесь нет, поведение не дублируется.
-
-// resolveRegion(countryOrCity, catalog) -> {country, region_v2, region_v1, name}|null.
-// Принимает ISO2-код, объект-город ({country}) или строку-имя страны/города.
-// Страна вне разбиения → region_*: null (честная пометка). Неизвестное → null.
-function resolveRegion(countryOrCity, catalog) {
-  if (!catalog) return null;
-  const countries = catalog.countries ?? {};
-  let country = null;
-
-  if (typeof countryOrCity === 'string') {
-    const raw = countryOrCity.trim();
-    if (/^[A-Za-z]{2}$/.test(raw) && countries[raw.toUpperCase()]) {
-      country = raw.toUpperCase();
-    } else {
-      const q = raw.toLowerCase();
-      country = Object.keys(countries).find((iso) => {
-        const c = countries[iso];
-        return c.name.ru.toLowerCase() === q || c.name.en.toLowerCase() === q;
-      }) ?? null;
-      if (!country) {
-        const city = (catalog.cities ?? []).find((c) => (
-          c.name.ru.toLowerCase() === q || c.name.en.toLowerCase() === q
-        ));
-        if (city) country = city.country ?? null;
-      }
-    }
-  } else if (countryOrCity && typeof countryOrCity === 'object') {
-    country = countryOrCity.country ?? null;
-  }
-
-  if (!country) return null;
-  const info = countries[country];
-  if (!info) return { country, region_v2: null, region_v1: null, name: null };
-  return {
-    country,
-    region_v2: info.region_v2 ?? null,
-    region_v1: info.region_v1 ?? null,
-    name: info.name ?? null,
-  };
-}
-
-exports["loadGeo"] = loadGeo;
-exports["resetGeoCache"] = resetGeoCache;
-exports["resolveRegion"] = resolveRegion;
-return exports;
-}]);
-factories.push(["js/sections/states.js", function (exports) {
-const { t, date } = __ci_require("js/i18n.js");
-const data = __ci_require("js/data.js");
-// Секция «Состояния данных» (js/render.js регистрирует render как 'states'):
-// бейдж состояния рядом с датами, бейдж качества из q + модалка математики (R59–R61),
-// баннер архивного снапшота, критический режим (функция данных, §6), экран
-// «Model unavailable» с кнопкой повтора, выбор видимого снапшота при insufficient (R14).
-// Чистые швы (criticalModeOn, badgeTone, isHistorical, historyBannerText,
-// QUALITY_THRESHOLDS, qualityBadge, needsPreliminaryNote, pickVisibleSnapshot,
-// visibleSnapshotOf) — без DOM, тестируются.
-
-
-// Критический режим: функция данных — global.index ≥81 (История 16, Решение п.10).
-function criticalModeOn(snapshot) {
-  const index = snapshot?.global?.index;
-  return typeof index === 'number' && index >= 81;
-}
-
-// Бейдж состояния данных (§7): тон — класс-модификатор, текст всегда рядом (не только цветом).
-const BADGE_TONES = {
-  published: 'data-state-badge--published',
-  updating: 'data-state-badge--updating',
-  delayed: 'data-state-badge--delayed',
-  insufficient: 'data-state-badge--insufficient',
-  unavailable: 'data-state-badge--unavailable',
-};
-
-function badgeTone(dataState) {
-  return BADGE_TONES[dataState] ?? BADGE_TONES.unavailable;
-}
-
-// Просмотр недели, отличной от latest — архивный снапшот (История 20 / §7).
-function isHistorical(week, latestWeek) {
-  return !!week && !!latestWeek && week !== latestWeek;
-}
-
-// Текст баннера архивного снапшота с датами просматриваемых данных (§7:
-// устаревшее значение никогда не выглядит текущим — даты в тексте баннера).
-function historyBannerText(lang, snapshot) {
-  return t(lang, 'history.banner', {
-    published: date(lang, snapshot.published),
-    through: date(lang, snapshot.through),
-  });
-}
-
-// ---------- Качество данных (R59–R61) ----------
-
-// Пороги бейджа качества — константа рядом с швом (значения совпадают
-// с PARAMS.qualityThresholds {high: 0.8, medium: 0.6}).
-const QUALITY_THRESHOLDS = { high: 0.8, medium: 0.6 };
-
-// qualityBadge(q) → 'high'|'medium'|'low'|null. null — q нет или не число:
-// недели до введения q бейдж не показывают (нет данных о качестве).
-function qualityBadge(q) {
-  if (typeof q !== 'number' || !Number.isFinite(q)) return null;
-  if (q >= QUALITY_THRESHOLDS.high) return 'high';
-  if (q >= QUALITY_THRESHOLDS.medium) return 'medium';
-  return 'low';
-}
-
-// Порог показа пометки о чувствительности (R02) — равен PARAMS.sensitivityThreshold
-// (calc/params.js); сайт не читает calc/, константа зашита с комментарием.
-const SENSITIVITY_DISPLAY_THRESHOLD = 5; // п.п., = PARAMS.sensitivityThreshold
-
-// Пометка «Предварительная оценка» (R61): q ниже порога 'medium' или явный
-// флаг incompleteCoverage в снапшоте.
-function needsPreliminaryNote(snapshot) {
-  if (!snapshot || typeof snapshot !== 'object') return false;
-  return qualityBadge(snapshot.q) === 'low' || snapshot.incompleteCoverage === true;
-}
-
-// R14/R59.1: insufficient-неделя не публикует число — hero берёт последний
-// валидный снапшот. Чистый шов: идём от конца списка недель, берём первый
-// снапшот с опубликованным глобальным индексом. Недели 'unavailable' пропускаем.
-function pickVisibleSnapshot(weekKeys, getSnapshot) {
-  for (let i = weekKeys.length - 1; i >= 0; i--) {
-    const snapshot = getSnapshot(weekKeys[i]);
-    if (snapshot && !snapshot.unavailable && snapshot.global != null) {
-      return { week: weekKeys[i], snapshot };
-    }
-  }
-  return null;
-}
-
-// Видимый снапшот для appState: своя неделя, если индекс опубликован;
-// иначе — последняя валидная неделя из данных (нет валидной — своя, hero
-// покажет «—», overlay unavailable не включается: insufficient ≠ битый файл).
-function visibleSnapshotOf(state) {
-  const snap = state?.snapshot ?? null;
-  if (!snap || snap.unavailable || snap.global != null) return snap;
-  const found = pickVisibleSnapshot(data.listWeeks(), (w) => data.week(w));
-  return found ? found.snapshot : snap;
-}
-
-// ---------- Бейдж состояния рядом с датами публикации/покрытия ----------
-
-function renderBadge(state) {
-  const meta = document.querySelector('.hero .meta');
-  if (!meta) return;
-  let badge = meta.querySelector('[data-role="data-state-badge"]');
-  if (!badge) {
-    badge = document.createElement('span');
-    badge.className = 'data-state-badge';
-    badge.dataset.role = 'data-state-badge';
-    meta.appendChild(badge);
-  }
-  const dataState = state.dataState ?? 'unavailable';
-  badge.textContent = t(state.lang, `state.${dataState}`);
-  badge.className = `data-state-badge ${badgeTone(dataState)}`;
-}
-
-// ---------- Баннер архивного снапшота ----------
-
-function renderHistoryBanner(state) {
-  const host = document.querySelector('[data-role="history-banner"]');
-  if (!host) return;
-  // R14/R59.1: неделя без публикации (insufficient, global:null) — баннер
-  // «Historical snapshot» с датами последнего ВАЛИДНОГО снапшота (hero на нём).
-  if (!state.unavailable && state.snapshot?.global == null) {
-    const fallback = pickVisibleSnapshot(data.listWeeks(), (w) => data.week(w));
-    if (fallback) {
-      host.hidden = false;
-      host.textContent = historyBannerText(state.lang, fallback.snapshot);
-      return;
-    }
-  }
-  if (!isHistorical(state.week, data.latest()) || !state.snapshot?.published) {
-    host.hidden = true;
-    host.textContent = '';
-    return;
-  }
-  host.hidden = false;
-  host.textContent = historyBannerText(state.lang, state.snapshot);
-}
-
-// ---------- Качество данных: бейдж (R59) и модалка с математикой (R60) ----------
-
-// Диалог живёт вне продакшен-потока renderAll: открывается по клику на бейдж,
-// закрывается сам (X/Escape/вне карточки); при полном перерендере закрываем.
-let qualityModal = null;    // построенный overlay
-let qualityTrigger = null;  // бейдж — вернуть фокус при закрытии
-let qualityKeydown = null;  // обработчик keydown фокус-ловушки
-let currentState = null;    // последний appState (клик по бейджу — текущий язык/снапшот)
-
-function buildQualityModal(lang, snapshot) {
-  const pct = (v) => String(Math.round(v * 100));
-  const addLine = (parent, key, vars) => {
-    const p = document.createElement('p');
-    p.textContent = t(lang, key, vars);
-    parent.appendChild(p);
-  };
-
-  const overlay = document.createElement('div');
-  overlay.className = 'quality-modal';
-  overlay.dataset.role = 'quality-modal';
-
-  const card = document.createElement('div');
-  card.className = 'quality-modal-card';
-  card.setAttribute('role', 'dialog');
-  card.setAttribute('aria-modal', 'true');
-  card.setAttribute('aria-labelledby', 'quality-modal-title');
-
-  const head = document.createElement('div');
-  head.className = 'quality-modal-head';
-  const title = document.createElement('h2');
-  title.id = 'quality-modal-title';
-  title.textContent = t(lang, 'quality.modal.title');
-  const close = document.createElement('button');
-  close.type = 'button';
-  close.className = 'quality-modal-close';
-  close.dataset.role = 'quality-modal-close';
-  close.setAttribute('aria-label', t(lang, 'quality.modal.close'));
-  close.textContent = '×';
-  head.append(title, close);
-
-  const body = document.createElement('div');
-  body.className = 'quality-modal-body';
-  if (qualityBadge(snapshot.q)) addLine(body, 'quality.modal.q', { pct: pct(snapshot.q) });
-  if (typeof snapshot.nullWeight === 'number' && Number.isFinite(snapshot.nullWeight)) {
-    addLine(body, 'quality.modal.nullWeight', { pct: pct(snapshot.nullWeight) });
-  }
-  if (snapshot.coverage && Number.isInteger(snapshot.coverage.coveredDrivers)) {
-    addLine(body, 'quality.modal.coverage', {
-      covered: snapshot.coverage.coveredDrivers,
-      total: snapshot.coverage.totalDrivers,
-    });
-  }
-  addLine(body, 'quality.modal.explained');
-  if (snapshot.incompleteCoverage === true) addLine(body, 'quality.modal.incomplete');
-  // R02: пометка чувствительности — только при превышении порога; поля нет или
-  // значение ≤ порога — строка не показывается.
-  if (typeof snapshot.sensitivity === 'number' && Number.isFinite(snapshot.sensitivity)
-    && snapshot.sensitivity > SENSITIVITY_DISPLAY_THRESHOLD) {
-    addLine(body, 'quality.modal.sensitive');
-  }
-  if (snapshot.confidence === 'reduced') addLine(body, 'quality.modal.reduced');
-  if (snapshot.dataState === 'insufficient') addLine(body, 'quality.modal.insufficient');
-
-  card.append(head, body);
-  overlay.appendChild(card);
-  return overlay;
-}
-
-function openQualityModal(lang, trigger, snapshot) {
-  closeQualityModal(false);
-  qualityTrigger = trigger;
-  qualityModal = buildQualityModal(lang, snapshot);
-  document.body.appendChild(qualityModal);
-  trigger.setAttribute('aria-expanded', 'true');
-
-  const closeBtn = qualityModal.querySelector('[data-role="quality-modal-close"]');
-  closeBtn.addEventListener('click', () => closeQualityModal(true));
-  qualityModal.addEventListener('click', (e) => {
-    if (e.target === qualityModal) closeQualityModal(true);
-  });
-  qualityKeydown = (e) => {
-    if (e.key === 'Escape') {
-      e.preventDefault();
-      closeQualityModal(true);
-      return;
-    }
-    if (e.key !== 'Tab') return;
-    // Фокус-ловушка: Tab циклит внутри карточки диалога.
-    const els = [...qualityModal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])')]
-      .filter((el) => !el.disabled && el.getClientRects().length > 0);
-    if (!els.length) return;
-    const first = els[0];
-    const last = els[els.length - 1];
-    if (e.shiftKey && document.activeElement === first) {
-      e.preventDefault();
-      last.focus();
-    } else if (!e.shiftKey && document.activeElement === last) {
-      e.preventDefault();
-      first.focus();
-    }
-  };
-  document.addEventListener('keydown', qualityKeydown);
-
-  const live = document.querySelector('[data-role="a11y-live"]');
-  if (live) live.textContent = t(lang, 'a11y.quality.opened');
-  closeBtn.focus();
-}
-
-function closeQualityModal(refocus) {
-  if (!qualityModal) return;
-  document.removeEventListener('keydown', qualityKeydown);
-  qualityKeydown = null;
-  qualityModal.remove();
-  qualityModal = null;
-  if (qualityTrigger) {
-    qualityTrigger.setAttribute('aria-expanded', 'false');
-    if (refocus) qualityTrigger.focus();
-    qualityTrigger = null;
-  }
-}
-
-function renderQualityBadge(state) {
-  const meta = document.querySelector('.hero .meta');
-  if (!meta) return;
-  let badge = meta.querySelector('[data-role="quality-badge"]');
-  if (!badge) {
-    badge = document.createElement('button');
-    badge.type = 'button';
-    badge.className = 'quality-badge';
-    badge.dataset.role = 'quality-badge';
-    badge.setAttribute('aria-haspopup', 'dialog');
-    badge.setAttribute('aria-expanded', 'false');
-    badge.addEventListener('click', () => openQualityModal(currentState.lang, badge, currentState.snapshot));
-    meta.appendChild(badge);
-  }
-  // Качество — просматриваемой недели: при insufficient-снапшоте герой показывает
-  // последний валидный индекс, но состояние данных недели — своё (R59.1, R26).
-  const level = qualityBadge(state.snapshot?.q);
-  if (!level) {
-    badge.hidden = true;
-    return;
-  }
-  badge.hidden = false;
-  const levelText = t(state.lang, `quality.level.${level}`);
-  badge.textContent = t(state.lang, 'quality.badge', { level: levelText });
-  badge.setAttribute('aria-label', t(state.lang, 'quality.badge.aria', { level: levelText }));
-}
-
-// ---------- Критический режим (§6): спокойная плашка, без §6.4 ----------
-
-function renderCriticalPanel(state) {
-  const host = document.querySelector('[data-role="critical-panel"]');
-  if (!host) return;
-  if (!criticalModeOn(state.snapshot)) {
-    host.hidden = true;
-    host.innerHTML = '';
-    return;
-  }
-  const lang = state.lang;
-  host.hidden = false;
-  host.innerHTML = `
-    <section class="critical-panel" aria-labelledby="critical-title">
-      <h2 id="critical-title">${t(lang, 'critical.title')}</h2>
-      <p class="critical-disclaimer">${t(lang, 'critical.disclaimer')}</p>
-      <h3>${t(lang, 'critical.official.title')}</h3>
-      <p>${t(lang, 'critical.official.text')}</p>
-      <h3>${t(lang, 'critical.actions.title')}</h3>
-      <ul>
-        <li>${t(lang, 'critical.action.1')}</li>
-        <li>${t(lang, 'critical.action.2')}</li>
-        <li>${t(lang, 'critical.action.3')}</li>
-        <li>${t(lang, 'critical.action.4')}</li>
-      </ul>
-    </section>`;
-}
-
-// ---------- «Model unavailable»: понятный экран с кнопкой повтора, не белый экран (R63.1) ----------
-
-function renderUnavailable(state) {
-  const overlay = document.querySelector('[data-role="unavailable-overlay"]');
-  if (!overlay) return;
-  if (!state.unavailable) {
-    overlay.hidden = true;
-    overlay.innerHTML = '';
-    return;
-  }
-  const lang = state.lang;
-  overlay.innerHTML = `
-    <div class="unavailable-card" role="alert">
-      <h2>${t(lang, 'unavailable.title')}</h2>
-      <p>${t(lang, 'unavailable.text')}</p>
-      <button type="button" class="retry-btn" data-role="unavailable-retry">${t(lang, 'data.retry')}</button>
-    </div>`;
-  overlay.hidden = false;
-  overlay.querySelector('[data-role="unavailable-retry"]')
-    .addEventListener('click', () => { location.reload(); });
-  overlay.querySelector('[data-role="unavailable-retry"]').focus();
-}
-
-function render(appState) {
-  if (typeof document === 'undefined') return;
-  currentState = appState;
-  // Полный перерендер (язык/неделя/регион) закрывает открытый диалог качества:
-  // его содержимое собрано под прежний язык/снапшот.
-  closeQualityModal(false);
-  renderBadge(appState);
-  renderQualityBadge(appState);
-  renderHistoryBanner(appState);
-  renderCriticalPanel(appState);
-  renderUnavailable(appState);
-}
-
-exports["criticalModeOn"] = criticalModeOn;
-exports["badgeTone"] = badgeTone;
-exports["isHistorical"] = isHistorical;
-exports["historyBannerText"] = historyBannerText;
-exports["QUALITY_THRESHOLDS"] = QUALITY_THRESHOLDS;
-exports["qualityBadge"] = qualityBadge;
-exports["needsPreliminaryNote"] = needsPreliminaryNote;
-exports["pickVisibleSnapshot"] = pickVisibleSnapshot;
-exports["visibleSnapshotOf"] = visibleSnapshotOf;
-exports["render"] = render;
-return exports;
-}]);
 factories.push(["js/sections/hero-media.js", function (exports) {
 // Медиа-блок hero: декоративное видео с автозапуском через JS и статичный постер
 // при prefers-reduced-motion. Чистый шов heroMediaAllowed(reducedMotion) — без DOM;
@@ -2788,17 +2327,13 @@ exports["initHeroMedia"] = initHeroMedia;
 return exports;
 }]);
 factories.push(["js/sections/hero.js", function (exports) {
-const { t, date } = __ci_require("js/i18n.js");
-const risk = __ci_require("js/risk.js");
-const region = __ci_require("js/region.js");
-const analytics = __ci_require("js/analytics.js");
-const { loadGeo } = __ci_require("js/geo.js");
-const { createToast, deltaClass } = __ci_require("js/ui.js");
-const { visibleSnapshotOf, needsPreliminaryNote } = __ci_require("js/sections/states.js");
 const { initHeroMedia } = __ci_require("js/sections/hero-media.js");
-// Секция hero (js/render.js регистрирует render как 'hero'): глобальный индекс,
-// персональная строка региона, inline-панель выбора региона.
-// Чистые функции (formatDelta, deltaArrow, refineRegionFromCoords) — без DOM, тестируются.
+const { maybeShowBanner } = __ci_require("js/analytics.js");
+// Секция hero (js/render.js регистрирует render как 'hero'): моушен-блок
+// (видео + постер, js/sections/hero-media.js) и чистые функции, которые
+// тестируются без DOM (tests/hero.test.js).
+// Статичная вёрстка hero (заголовок, карточки, выбор региона) убрана по слову
+// пользователя: hero — только анимированный макет.
 
 
 // Δ со знаком: +6 / -3 / 0 (значения не только цветом — §12).
@@ -2862,442 +2397,15 @@ function refineRegionFromCoords(lat, lon) {
   return null;
 }
 
-// Состояние модуля: место из автокомплита живёт в сессии модуля (сигнатуры region.js не трогаем).
-let chosenPlace = null;     // { name: {ru,en}, region: id } — город из поиска или столица выбранной страны
-let panel = null;           // построенный DOM панели (переживает перерендеры)
-let panelOpen = false;
-let activeOption = -1;      // активный пункт автокомплита
-let current = null;         // последний appState (для синхронизации панели)
-let lastTrigger = null;     // кнопка, открывшая панель (для возврата фокуса)
-let catalog = null;         // ленивый справочник городов/стран (js/geo.js) после загрузки
-let geoRequested = false;   // loadGeo запрошен (не повторяем попытку)
-
-function setDelta(el, value) {
-  if (!el) return;
-  const val = el.querySelector('[data-role$="-delta-value"]') ?? el;
-  val.textContent = `${deltaArrow(value)} ${formatDelta(value)}`;
-  el.classList.remove('delta--rise', 'delta--fall', 'delta--same');
-  const cls = deltaClass(value);
-  if (cls) el.classList.add(cls);
-}
-
-// Пометка «глобальный фон» для слепого региона (R02): создаётся один раз внутри
-// .region-stats, дальше только скрывается/показывается и переводится.
-function regionBackgroundNote(stats, lang) {
-  let note = stats.querySelector('[data-role="region-background"]');
-  if (!note) {
-    note = document.createElement('span');
-    note.className = 'region-background';
-    note.setAttribute('data-role', 'region-background');
-    stats.appendChild(note);
-  }
-  note.textContent = t(lang, 'region.background');
-  return note;
-}
-
-// Текст статуса — всегда языком интерфейса; цвет не инлайним (контраст §12,
-// тон состояния несёт левая полоса карточки региона).
-function setStatus(el, index, lang, lower) {
-  if (!el) return;
-  const id = risk.status(index);
-  el.textContent = id ? t(lang, lower ? `statusLower.${id}` : `status.${id}`) : '';
-}
-
-// ---------- Панель выбора региона ----------
-
-function buildPanel(host, state) {
-  const lang = state.lang;
-  host.innerHTML = `
-    <div class="picker" role="dialog" data-i18n-aria="region.panel.title" aria-label="${t(lang, 'region.panel.title')}">
-      <div class="picker-chips" data-role="picker-chips"></div>
-      <input class="picker-input" type="text" data-role="picker-input"
-             autocomplete="off" spellcheck="false"
-             placeholder="${t(lang, 'region.panel.search')}"
-             data-i18n-aria="region.panel.search" data-i18n-placeholder="region.panel.search"
-             aria-label="${t(lang, 'region.panel.search')}" aria-expanded="false"
-             aria-controls="picker-list" role="combobox">
-      <ul id="picker-list" class="picker-list" data-role="picker-list" role="listbox" hidden></ul>
-      <div class="picker-row">
-        <button type="button" class="picker-remember" role="switch" aria-checked="false" data-role="picker-remember">
-          <span data-i18n="region.panel.remember">${t(lang, 'region.panel.remember')}</span>
-        </button>
-        <button type="button" class="picker-geo" data-role="picker-geo" data-i18n="region.panel.geolocate">${t(lang, 'region.panel.geolocate')}</button>
-        <span class="picker-hint" data-i18n="region.panel.remember.hint">${t(lang, 'region.panel.remember.hint')}</span>
-        <button type="button" class="picker-cancel" data-role="picker-cancel" data-i18n="region.panel.cancel">${t(lang, 'region.panel.cancel')}</button>
-      </div>
-    </div>`;
-  panel = host.firstElementChild;
-
-  const input = panel.querySelector('[data-role="picker-input"]');
-  const list = panel.querySelector('[data-role="picker-list"]');
-
-  panel.querySelector('[data-role="picker-cancel"]').addEventListener('click', () => closePanel(true));
-  panel.querySelector('[data-role="picker-remember"]').addEventListener('click', (e) => {
-    const sw = e.currentTarget;
-    sw.setAttribute('aria-checked', String(sw.getAttribute('aria-checked') !== 'true'));
-  });
-
-  const geoBtn = panel.querySelector('[data-role="picker-geo"]');
-  if (typeof navigator !== 'undefined' && navigator.geolocation) {
-    geoBtn.addEventListener('click', () => {
-      // Geolocation — только по клику; отказ: ничего не меняется, без ошибок (R51).
-      navigator.geolocation.getCurrentPosition(
-        (pos) => {
-          const id = refineRegionFromCoords(pos.coords.latitude, pos.coords.longitude);
-          if (id) pick(id, null);
-        },
-        () => { /* отказ/таймаут — текущий регион без изменений */ },
-        { timeout: 8000 },
-      );
-    });
-  } else {
-    geoBtn.hidden = true;
-  }
-
-  input.addEventListener('input', () => renderList());
-  input.addEventListener('blur', () => {
-    // Тап по пункту успевает сработать раньше скрытия (mousedown → blur → click).
-    setTimeout(() => {
-      list.hidden = true;
-      input.setAttribute('aria-expanded', 'false');
-      activeOption = -1;
-    }, 150);
-  });
-  input.addEventListener('keydown', (e) => {
-    const options = listItems();
-    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
-      if (list.hidden || !options.length) return;
-      e.preventDefault();
-      const dir = e.key === 'ArrowDown' ? 1 : -1;
-      activeOption = (activeOption + dir + options.length) % options.length;
-      paintActive(options);
-    } else if (e.key === 'Enter') {
-      if (list.hidden || !options.length) return;
-      e.preventDefault();
-      const idx = activeOption >= 0 ? activeOption : 0;
-      options[idx].querySelector('button').click();
-    } else if (e.key === 'Escape') {
-      // Текст не теряется: список закрывается, ввод остаётся (R50).
-      list.hidden = true;
-      input.setAttribute('aria-expanded', 'false');
-      activeOption = -1;
-    }
-  });
-
-  renderChips(state);
-}
-
-function listItems() {
-  return [...panel.querySelectorAll('[data-role="picker-list"] li[data-region]')];
-}
-
-function paintActive(options) {
-  options.forEach((li, i) => {
-    li.classList.toggle('is-active', i === activeOption);
-    li.setAttribute('aria-selected', String(i === activeOption));
-  });
-  options[activeOption]?.scrollIntoView({ block: 'nearest' });
-}
-
-function renderChips(state) {
-  const host = panel.querySelector('[data-role="picker-chips"]');
-  host.innerHTML = '';
-  // Чипы — по набору отображаемой недели (v1 → 6, v2 → 12), а не по текущему:
-  // на старой неделе европейская «europe» остаётся в списке, но выбрать её нельзя
-  // (она вне текущей сетки — app.js покажет одноразовый тост).
-  const set = region.regionForTaxonomy(state.snapshot?.regions_taxonomy);
-  for (const r of set) {
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.className = 'chip';
-    b.setAttribute('aria-pressed', String(r.id === state.region));
-    b.textContent = `${r.name[state.lang]} · ${r.city[state.lang]}`;
-    b.addEventListener('click', () => pick(r.id, null));
-    host.appendChild(b);
-  }
-}
-
-// Ленивый справочник (R16): грузим только при первом открытии пикера; ошибка
-// загрузки — тихий откат к встроенному CITIES (region.search без каталога).
-function ensureCatalog() {
-  if (catalog || geoRequested) return;
-  geoRequested = true;
-  loadGeo().then((c) => {
-    catalog = c;
-    const list = panel?.querySelector('[data-role="picker-list"]');
-    if (panelOpen && list && !list.hidden) renderList();
-  }, () => {
-    // Тихий откат: поиск по встроенному CITIES. Флаг снимаем — повторное
-    // открытие/ввод даёт вторую попытку подгрузки справочника за сессию.
-    geoRequested = false;
-  });
-}
-
-function renderList() {
-  const lang = current.lang;
-  const input = panel.querySelector('[data-role="picker-input"]');
-  const list = panel.querySelector('[data-role="picker-list"]');
-  const q = input.value;
-  // R17: поиск идёт от двух символов — и со справочником, и в офлайн-fallback
-  // по встроенному CITIES. Пустой/короткий запрос — список скрыт, «ничего не
-  // найдено» не мелькает.
-  if (q.trim().length < 2) {
-    list.hidden = true;
-    input.setAttribute('aria-expanded', 'false');
-    activeOption = -1;
-    return;
-  }
-  const results = region.search(q, catalog);
-  list.innerHTML = '';
-  activeOption = -1;
-  if (!results.length) {
-    const li = document.createElement('li');
-    li.className = 'picker-empty';
-    li.textContent = t(lang, 'region.panel.notfound');
-    list.appendChild(li);
-    list.hidden = false;
-    input.setAttribute('aria-expanded', 'true');
-    return;
-  }
-  results.forEach((c, i) => {
-    // regionId един: каталог несёт region_v2, офлайн-fallback — region.
-    const rid = c.region_v2 ?? c.region ?? null;
-    const rname = c.regionName?.[lang] ?? (rid ? region.get(rid)?.name?.[lang] : null);
-    const li = document.createElement('li');
-    li.setAttribute('role', 'option');
-    li.setAttribute('aria-selected', 'false');
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.textContent = rname
-      ? `${c.name[lang]} · ${rname}`
-      : `${c.name[lang]} · ${t(lang, 'region.panel.noregion')}`;
-    if (rid) {
-      li.dataset.region = rid;
-      // Город — сам себя; страна — свою столицу (нет столицы → название страны);
-      // регион из списка — без места (админцентр региона).
-      const place = c.type === 'city'
-        ? { name: c.name }
-        : c.type === 'country'
-          ? { name: c.capital ?? c.name }
-          : null;
-      b.addEventListener('click', () => pick(rid, place));
-    } else {
-      // Страна вне разбиения — честная пометка, выбора нет (R15.2/R17.1).
-      b.disabled = true;
-    }
-    li.appendChild(b);
-    list.appendChild(li);
-    if (i === 0 && rid) activeOption = 0;
-  });
-  if (results.broad) {
-    const hint = document.createElement('li');
-    hint.className = 'picker-broad';
-    hint.textContent = t(lang, 'region.panel.broad');
-    list.appendChild(hint);
-  }
-  paintActive(listItems());
-  list.hidden = false;
-  input.setAttribute('aria-expanded', 'true');
-}
-
-function pick(id, place) {
-  chosenPlace = place ? { name: place.name, region: id } : null;
-  const persist = panel.querySelector('[data-role="picker-remember"]').getAttribute('aria-checked') === 'true';
-  closePanel(false);
-  document.dispatchEvent(new CustomEvent('ci:regionchange', {
-    detail: { id, persist, place: chosenPlace?.name ?? null },
-  }));
-}
-
-function openPanel(state, trigger) {
-  const host = document.querySelector('[data-role="region-picker"]');
-  if (!host) return;
-  if (!panel) buildPanel(host, state);
-  lastTrigger = trigger ?? null;
-  panel.parentElement.hidden = false;
-  panelOpen = true;
-  setTriggersExpanded(true);
-  renderChips(state);
-  ensureCatalog();
-  // Полный список городов не показываем до ввода: фокус в поле, список скрыт.
-  const list = panel.querySelector('[data-role="picker-list"]');
-  list.hidden = true;
-  panel.querySelector('[data-role="picker-input"]').setAttribute('aria-expanded', 'false');
-  panel.querySelector('[data-role="picker-input"]').focus();
-}
-
-function closePanel(refocus) {
-  if (!panel) return;
-  panel.parentElement.hidden = true;
-  panelOpen = false;
-  setTriggersExpanded(false);
-  if (refocus) (lastTrigger ?? document.querySelector('[data-role="region-change"]'))?.focus();
-}
-
-function setTriggersExpanded(v) {
-  document.querySelectorAll('[data-role="region-change"], [data-role="region-cta"]')
-    .forEach((b) => b.setAttribute('aria-expanded', String(v)));
-}
-
-// Синхронизация открытой панели после renderAll (смена языка/региона): текст ввода не трогаем.
-function syncPanel(state) {
-  renderChips(state);
-  const input = panel.querySelector('[data-role="picker-input"]');
-  const list = panel.querySelector('[data-role="picker-list"]');
-  if (!list.hidden && input.value.trim()) renderList();
-}
-
-// ---------- Toast согласия на определение региона (Истории 40–41, R49–R51) ----------
-
-// Один раз за сессию, только когда ответа ещё нет и пользователь не выбрал
-// регион вручную. Неблокирующий: фокус не трогаем, пока пользователь сам не действует.
-let consentToastShown = false;
-
-function maybeShowConsentToast(state) {
-  if (consentToastShown) return;
-  if (region.consent.status().status !== null) return;
-  if (region.current()) return; // ручной выбор сильнее согласия — не мешаем
-  const host = document.querySelector('#overview');
-  if (!host) return;
-  consentToastShown = true;
-  const lang = state.lang;
-  const close = (node) => node.remove();
-  const toast = createToast({
-    text: t(lang, 'region.toast.text'),
-    actions: [
-      {
-        label: t(lang, 'region.toast.change'),
-        onClick: () => { close(toast); openPanel(state, null); },
-      },
-      {
-        label: t(lang, 'region.toast.accept'),
-        className: 'toast-btn toast-btn--primary',
-        onClick: () => {
-          region.consent.grant();
-          close(toast);
-          document.dispatchEvent(new CustomEvent('ci:consent'));
-        },
-      },
-    ],
-    dismiss: {
-      label: t(lang, 'region.toast.dismiss'),
-      onClick: () => { region.consent.dismiss(); close(toast); },
-    },
-  });
-  host.appendChild(toast);
-}
-
-// ---------- Рендер секции ----------
-
+// Рендер секции: запускает видео hero (идемпотентно, с учётом prefers-reduced-motion)
+// и баннер согласия на аналитику. Живых элементов старого статичного hero больше
+// нет — секция состоит из моушен-блока, подписи, действий и дисклеймера.
 function render(appState) {
   if (typeof document === 'undefined') return;
   const root = document.querySelector('#overview');
   if (!root) return;
-  current = appState;
-  const { lang } = appState;
-  const $ = (sel) => root.querySelector(sel);
-
-  if (!root.dataset.heroBound) {
-    root.dataset.heroBound = '1';
-    $('[data-role="region-change"]').addEventListener('click', (e) => openPanel(current, e.currentTarget));
-    $('[data-role="region-cta"]').addEventListener('click', (e) => openPanel(current, e.currentTarget));
-  }
-  // Медиа-блок hero: идемпотентная привязка (root.dataset.heroMediaBound), безопасна при каждом render.
   initHeroMedia(root);
-
-  // R14/R59.1: неделя без публикации (insufficient) — числа и даты hero берутся
-  // из последнего валидного снапшота (баннер «Historical snapshot» — states.js);
-  // качество данных (q) и пометка «Предварительная оценка» — просматриваемой недели.
-  const snapshot = visibleSnapshotOf(appState);
-  const viewed = appState.snapshot;
-
-  // Глобальный индекс + статус + Δ + обе даты.
-  const g = snapshot?.global;
-  const gDelta = $('[data-role="global-delta"]');
-  if (g) {
-    $('[data-role="global-index"]').textContent = String(g.index);
-    setStatus($('[data-role="global-status"]'), g.index, lang, false);
-    setDelta(gDelta, g.delta);
-    gDelta.hidden = false;
-  } else {
-    // Нет глобальных данных: показываем состояние явно, без прошлых чисел (§7).
-    $('[data-role="global-index"]').textContent = '—';
-    $('[data-role="global-status"]').textContent = t(lang, 'state.unavailable');
-    gDelta.hidden = true;
-  }
-  // Пометка «Предварительная оценка» (R61) — качество просматриваемой недели,
-  // а не видимого снапшота: insufficient-неделя объясняется рядом с числом.
-  const prelim = $('[data-role="preliminary-note"]');
-  if (prelim) {
-    const show = needsPreliminaryNote(viewed);
-    prelim.hidden = !show;
-    if (show) prelim.textContent = t(lang, 'hero.preliminary');
-  }
-
-  if (snapshot?.published) $('[data-role="meta-published"]').textContent = date(lang, snapshot.published);
-  if (snapshot?.through) $('[data-role="meta-through"]').textContent = date(lang, snapshot.through);
-
-  // Персональная строка региона.
-  const card = $('[data-role="region-card"]');
-  const cta = $('[data-role="region-cta"]');
-  const regId = appState.region;
-  // Подсветка личного региона — только если он есть в наборе отображаемой
-  // недели (R18/R10.2): на старой v1-неделе v2-регион не показываем как личный.
-  const weekSet = region.regionForTaxonomy(viewed?.regions_taxonomy);
-  const inWeek = !!regId && weekSet.some((r) => r.id === regId);
-  const emptyHint = $('[data-role="region-empty-hint"]');
-  if (!inWeek) {
-    // Нераспознанный пояс / регион вне сетки недели: нейтральный hero + CTA.
-    card.hidden = true;
-    cta.hidden = false;
-    if (emptyHint) emptyHint.hidden = false;
-  } else {
-    card.hidden = false;
-    cta.hidden = true;
-    if (emptyHint) emptyHint.hidden = true;
-    const reg = region.get(regId);
-    $('[data-role="region-city"]').textContent = displayedPlace(reg, chosenPlace, lang);
-    $('[data-role="region-name"]').textContent = reg.name[lang];
-    const stats = $('[data-role="region-stats"]');
-    const rdata = snapshot?.regions?.[regId];
-    if (rdata) {
-      stats.hidden = false;
-      $('[data-role="region-unavailable"]').hidden = true;
-      $('[data-role="region-index"]').textContent = String(rdata.index);
-      setStatus($('[data-role="region-status"]'), rdata.index, lang, true);
-      // R02: слепой регион — Δ не подаётся как региональная, вместо неё пометка.
-      const rDelta = $('[data-role="region-delta"]');
-      const bgNote = regionBackgroundNote(stats, lang);
-      if (isBackgroundRegion(rdata)) {
-        rDelta.hidden = true;
-        bgNote.hidden = false;
-      } else {
-        bgNote.hidden = true;
-        rDelta.hidden = false;
-        setDelta(rDelta, rdata.delta);
-      }
-      card.style.setProperty('--region-tone', `var(${risk.tone(risk.status(rdata.index))})`);
-    } else {
-      // Региональный снапшот недоступен: глобальный жив, строка — fallback (R56.1).
-      stats.hidden = true;
-      const un = $('[data-role="region-unavailable"]');
-      un.hidden = false;
-      un.textContent = t(lang, 'region.unavailable');
-      card.style.setProperty('--region-tone', 'var(--text-muted)');
-    }
-    // Приписка — после выбора места в поиске: города или страны (её столицы);
-    // чипы и геолокация — без неё.
-    $('[data-role="region-note"]').hidden = !chosenPlace;
-  }
-
-  if (panel && panelOpen) syncPanel(appState);
-  maybeShowConsentToast(appState);
-  // Баннер аналитики — только после ответа на региональное согласие (два toast
-  // не наслаиваются), один раз за сессию; внутри — свои ворота (настроен ли счётчик).
-  analytics.maybeShowBanner({
-    lang,
-    regionAnswered: region.consent.status().status !== null,
-  });
+  maybeShowBanner({ lang: appState?.lang ?? 'ru', regionAnswered: true });
 }
 
 exports["formatDelta"] = formatDelta;
@@ -5334,6 +4442,365 @@ exports["formatIndex"] = formatIndex;
 exports["needsSignalsNote"] = needsSignalsNote;
 exports["statusLabel"] = statusLabel;
 exports["countryRows"] = countryRows;
+exports["render"] = render;
+return exports;
+}]);
+factories.push(["js/sections/states.js", function (exports) {
+const { t, date } = __ci_require("js/i18n.js");
+const data = __ci_require("js/data.js");
+// Секция «Состояния данных» (js/render.js регистрирует render как 'states'):
+// бейдж состояния рядом с датами, бейдж качества из q + модалка математики (R59–R61),
+// баннер архивного снапшота, критический режим (функция данных, §6), экран
+// «Model unavailable» с кнопкой повтора, выбор видимого снапшота при insufficient (R14).
+// Чистые швы (criticalModeOn, badgeTone, isHistorical, historyBannerText,
+// QUALITY_THRESHOLDS, qualityBadge, needsPreliminaryNote, pickVisibleSnapshot,
+// visibleSnapshotOf) — без DOM, тестируются.
+
+
+// Критический режим: функция данных — global.index ≥81 (История 16, Решение п.10).
+function criticalModeOn(snapshot) {
+  const index = snapshot?.global?.index;
+  return typeof index === 'number' && index >= 81;
+}
+
+// Бейдж состояния данных (§7): тон — класс-модификатор, текст всегда рядом (не только цветом).
+const BADGE_TONES = {
+  published: 'data-state-badge--published',
+  updating: 'data-state-badge--updating',
+  delayed: 'data-state-badge--delayed',
+  insufficient: 'data-state-badge--insufficient',
+  unavailable: 'data-state-badge--unavailable',
+};
+
+function badgeTone(dataState) {
+  return BADGE_TONES[dataState] ?? BADGE_TONES.unavailable;
+}
+
+// Просмотр недели, отличной от latest — архивный снапшот (История 20 / §7).
+function isHistorical(week, latestWeek) {
+  return !!week && !!latestWeek && week !== latestWeek;
+}
+
+// Текст баннера архивного снапшота с датами просматриваемых данных (§7:
+// устаревшее значение никогда не выглядит текущим — даты в тексте баннера).
+function historyBannerText(lang, snapshot) {
+  return t(lang, 'history.banner', {
+    published: date(lang, snapshot.published),
+    through: date(lang, snapshot.through),
+  });
+}
+
+// ---------- Качество данных (R59–R61) ----------
+
+// Пороги бейджа качества — константа рядом с швом (значения совпадают
+// с PARAMS.qualityThresholds {high: 0.8, medium: 0.6}).
+const QUALITY_THRESHOLDS = { high: 0.8, medium: 0.6 };
+
+// qualityBadge(q) → 'high'|'medium'|'low'|null. null — q нет или не число:
+// недели до введения q бейдж не показывают (нет данных о качестве).
+function qualityBadge(q) {
+  if (typeof q !== 'number' || !Number.isFinite(q)) return null;
+  if (q >= QUALITY_THRESHOLDS.high) return 'high';
+  if (q >= QUALITY_THRESHOLDS.medium) return 'medium';
+  return 'low';
+}
+
+// Порог показа пометки о чувствительности (R02) — равен PARAMS.sensitivityThreshold
+// (calc/params.js); сайт не читает calc/, константа зашита с комментарием.
+const SENSITIVITY_DISPLAY_THRESHOLD = 5; // п.п., = PARAMS.sensitivityThreshold
+
+// Пометка «Предварительная оценка» (R61): q ниже порога 'medium' или явный
+// флаг incompleteCoverage в снапшоте.
+function needsPreliminaryNote(snapshot) {
+  if (!snapshot || typeof snapshot !== 'object') return false;
+  return qualityBadge(snapshot.q) === 'low' || snapshot.incompleteCoverage === true;
+}
+
+// R14/R59.1: insufficient-неделя не публикует число — hero берёт последний
+// валидный снапшот. Чистый шов: идём от конца списка недель, берём первый
+// снапшот с опубликованным глобальным индексом. Недели 'unavailable' пропускаем.
+function pickVisibleSnapshot(weekKeys, getSnapshot) {
+  for (let i = weekKeys.length - 1; i >= 0; i--) {
+    const snapshot = getSnapshot(weekKeys[i]);
+    if (snapshot && !snapshot.unavailable && snapshot.global != null) {
+      return { week: weekKeys[i], snapshot };
+    }
+  }
+  return null;
+}
+
+// Видимый снапшот для appState: своя неделя, если индекс опубликован;
+// иначе — последняя валидная неделя из данных (нет валидной — своя, hero
+// покажет «—», overlay unavailable не включается: insufficient ≠ битый файл).
+function visibleSnapshotOf(state) {
+  const snap = state?.snapshot ?? null;
+  if (!snap || snap.unavailable || snap.global != null) return snap;
+  const found = pickVisibleSnapshot(data.listWeeks(), (w) => data.week(w));
+  return found ? found.snapshot : snap;
+}
+
+// ---------- Бейдж состояния рядом с датами публикации/покрытия ----------
+
+function renderBadge(state) {
+  const meta = document.querySelector('.hero .meta');
+  if (!meta) return;
+  let badge = meta.querySelector('[data-role="data-state-badge"]');
+  if (!badge) {
+    badge = document.createElement('span');
+    badge.className = 'data-state-badge';
+    badge.dataset.role = 'data-state-badge';
+    meta.appendChild(badge);
+  }
+  const dataState = state.dataState ?? 'unavailable';
+  badge.textContent = t(state.lang, `state.${dataState}`);
+  badge.className = `data-state-badge ${badgeTone(dataState)}`;
+}
+
+// ---------- Баннер архивного снапшота ----------
+
+function renderHistoryBanner(state) {
+  const host = document.querySelector('[data-role="history-banner"]');
+  if (!host) return;
+  // R14/R59.1: неделя без публикации (insufficient, global:null) — баннер
+  // «Historical snapshot» с датами последнего ВАЛИДНОГО снапшота (hero на нём).
+  if (!state.unavailable && state.snapshot?.global == null) {
+    const fallback = pickVisibleSnapshot(data.listWeeks(), (w) => data.week(w));
+    if (fallback) {
+      host.hidden = false;
+      host.textContent = historyBannerText(state.lang, fallback.snapshot);
+      return;
+    }
+  }
+  if (!isHistorical(state.week, data.latest()) || !state.snapshot?.published) {
+    host.hidden = true;
+    host.textContent = '';
+    return;
+  }
+  host.hidden = false;
+  host.textContent = historyBannerText(state.lang, state.snapshot);
+}
+
+// ---------- Качество данных: бейдж (R59) и модалка с математикой (R60) ----------
+
+// Диалог живёт вне продакшен-потока renderAll: открывается по клику на бейдж,
+// закрывается сам (X/Escape/вне карточки); при полном перерендере закрываем.
+let qualityModal = null;    // построенный overlay
+let qualityTrigger = null;  // бейдж — вернуть фокус при закрытии
+let qualityKeydown = null;  // обработчик keydown фокус-ловушки
+let currentState = null;    // последний appState (клик по бейджу — текущий язык/снапшот)
+
+function buildQualityModal(lang, snapshot) {
+  const pct = (v) => String(Math.round(v * 100));
+  const addLine = (parent, key, vars) => {
+    const p = document.createElement('p');
+    p.textContent = t(lang, key, vars);
+    parent.appendChild(p);
+  };
+
+  const overlay = document.createElement('div');
+  overlay.className = 'quality-modal';
+  overlay.dataset.role = 'quality-modal';
+
+  const card = document.createElement('div');
+  card.className = 'quality-modal-card';
+  card.setAttribute('role', 'dialog');
+  card.setAttribute('aria-modal', 'true');
+  card.setAttribute('aria-labelledby', 'quality-modal-title');
+
+  const head = document.createElement('div');
+  head.className = 'quality-modal-head';
+  const title = document.createElement('h2');
+  title.id = 'quality-modal-title';
+  title.textContent = t(lang, 'quality.modal.title');
+  const close = document.createElement('button');
+  close.type = 'button';
+  close.className = 'quality-modal-close';
+  close.dataset.role = 'quality-modal-close';
+  close.setAttribute('aria-label', t(lang, 'quality.modal.close'));
+  close.textContent = '×';
+  head.append(title, close);
+
+  const body = document.createElement('div');
+  body.className = 'quality-modal-body';
+  if (qualityBadge(snapshot.q)) addLine(body, 'quality.modal.q', { pct: pct(snapshot.q) });
+  if (typeof snapshot.nullWeight === 'number' && Number.isFinite(snapshot.nullWeight)) {
+    addLine(body, 'quality.modal.nullWeight', { pct: pct(snapshot.nullWeight) });
+  }
+  if (snapshot.coverage && Number.isInteger(snapshot.coverage.coveredDrivers)) {
+    addLine(body, 'quality.modal.coverage', {
+      covered: snapshot.coverage.coveredDrivers,
+      total: snapshot.coverage.totalDrivers,
+    });
+  }
+  addLine(body, 'quality.modal.explained');
+  if (snapshot.incompleteCoverage === true) addLine(body, 'quality.modal.incomplete');
+  // R02: пометка чувствительности — только при превышении порога; поля нет или
+  // значение ≤ порога — строка не показывается.
+  if (typeof snapshot.sensitivity === 'number' && Number.isFinite(snapshot.sensitivity)
+    && snapshot.sensitivity > SENSITIVITY_DISPLAY_THRESHOLD) {
+    addLine(body, 'quality.modal.sensitive');
+  }
+  if (snapshot.confidence === 'reduced') addLine(body, 'quality.modal.reduced');
+  if (snapshot.dataState === 'insufficient') addLine(body, 'quality.modal.insufficient');
+
+  card.append(head, body);
+  overlay.appendChild(card);
+  return overlay;
+}
+
+function openQualityModal(lang, trigger, snapshot) {
+  closeQualityModal(false);
+  qualityTrigger = trigger;
+  qualityModal = buildQualityModal(lang, snapshot);
+  document.body.appendChild(qualityModal);
+  trigger.setAttribute('aria-expanded', 'true');
+
+  const closeBtn = qualityModal.querySelector('[data-role="quality-modal-close"]');
+  closeBtn.addEventListener('click', () => closeQualityModal(true));
+  qualityModal.addEventListener('click', (e) => {
+    if (e.target === qualityModal) closeQualityModal(true);
+  });
+  qualityKeydown = (e) => {
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      closeQualityModal(true);
+      return;
+    }
+    if (e.key !== 'Tab') return;
+    // Фокус-ловушка: Tab циклит внутри карточки диалога.
+    const els = [...qualityModal.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])')]
+      .filter((el) => !el.disabled && el.getClientRects().length > 0);
+    if (!els.length) return;
+    const first = els[0];
+    const last = els[els.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  };
+  document.addEventListener('keydown', qualityKeydown);
+
+  const live = document.querySelector('[data-role="a11y-live"]');
+  if (live) live.textContent = t(lang, 'a11y.quality.opened');
+  closeBtn.focus();
+}
+
+function closeQualityModal(refocus) {
+  if (!qualityModal) return;
+  document.removeEventListener('keydown', qualityKeydown);
+  qualityKeydown = null;
+  qualityModal.remove();
+  qualityModal = null;
+  if (qualityTrigger) {
+    qualityTrigger.setAttribute('aria-expanded', 'false');
+    if (refocus) qualityTrigger.focus();
+    qualityTrigger = null;
+  }
+}
+
+function renderQualityBadge(state) {
+  const meta = document.querySelector('.hero .meta');
+  if (!meta) return;
+  let badge = meta.querySelector('[data-role="quality-badge"]');
+  if (!badge) {
+    badge = document.createElement('button');
+    badge.type = 'button';
+    badge.className = 'quality-badge';
+    badge.dataset.role = 'quality-badge';
+    badge.setAttribute('aria-haspopup', 'dialog');
+    badge.setAttribute('aria-expanded', 'false');
+    badge.addEventListener('click', () => openQualityModal(currentState.lang, badge, currentState.snapshot));
+    meta.appendChild(badge);
+  }
+  // Качество — просматриваемой недели: при insufficient-снапшоте герой показывает
+  // последний валидный индекс, но состояние данных недели — своё (R59.1, R26).
+  const level = qualityBadge(state.snapshot?.q);
+  if (!level) {
+    badge.hidden = true;
+    return;
+  }
+  badge.hidden = false;
+  const levelText = t(state.lang, `quality.level.${level}`);
+  badge.textContent = t(state.lang, 'quality.badge', { level: levelText });
+  badge.setAttribute('aria-label', t(state.lang, 'quality.badge.aria', { level: levelText }));
+}
+
+// ---------- Критический режим (§6): спокойная плашка, без §6.4 ----------
+
+function renderCriticalPanel(state) {
+  const host = document.querySelector('[data-role="critical-panel"]');
+  if (!host) return;
+  if (!criticalModeOn(state.snapshot)) {
+    host.hidden = true;
+    host.innerHTML = '';
+    return;
+  }
+  const lang = state.lang;
+  host.hidden = false;
+  host.innerHTML = `
+    <section class="critical-panel" aria-labelledby="critical-title">
+      <h2 id="critical-title">${t(lang, 'critical.title')}</h2>
+      <p class="critical-disclaimer">${t(lang, 'critical.disclaimer')}</p>
+      <h3>${t(lang, 'critical.official.title')}</h3>
+      <p>${t(lang, 'critical.official.text')}</p>
+      <h3>${t(lang, 'critical.actions.title')}</h3>
+      <ul>
+        <li>${t(lang, 'critical.action.1')}</li>
+        <li>${t(lang, 'critical.action.2')}</li>
+        <li>${t(lang, 'critical.action.3')}</li>
+        <li>${t(lang, 'critical.action.4')}</li>
+      </ul>
+    </section>`;
+}
+
+// ---------- «Model unavailable»: понятный экран с кнопкой повтора, не белый экран (R63.1) ----------
+
+function renderUnavailable(state) {
+  const overlay = document.querySelector('[data-role="unavailable-overlay"]');
+  if (!overlay) return;
+  if (!state.unavailable) {
+    overlay.hidden = true;
+    overlay.innerHTML = '';
+    return;
+  }
+  const lang = state.lang;
+  overlay.innerHTML = `
+    <div class="unavailable-card" role="alert">
+      <h2>${t(lang, 'unavailable.title')}</h2>
+      <p>${t(lang, 'unavailable.text')}</p>
+      <button type="button" class="retry-btn" data-role="unavailable-retry">${t(lang, 'data.retry')}</button>
+    </div>`;
+  overlay.hidden = false;
+  overlay.querySelector('[data-role="unavailable-retry"]')
+    .addEventListener('click', () => { location.reload(); });
+  overlay.querySelector('[data-role="unavailable-retry"]').focus();
+}
+
+function render(appState) {
+  if (typeof document === 'undefined') return;
+  currentState = appState;
+  // Полный перерендер (язык/неделя/регион) закрывает открытый диалог качества:
+  // его содержимое собрано под прежний язык/снапшот.
+  closeQualityModal(false);
+  renderBadge(appState);
+  renderQualityBadge(appState);
+  renderHistoryBanner(appState);
+  renderCriticalPanel(appState);
+  renderUnavailable(appState);
+}
+
+exports["criticalModeOn"] = criticalModeOn;
+exports["badgeTone"] = badgeTone;
+exports["isHistorical"] = isHistorical;
+exports["historyBannerText"] = historyBannerText;
+exports["QUALITY_THRESHOLDS"] = QUALITY_THRESHOLDS;
+exports["qualityBadge"] = qualityBadge;
+exports["needsPreliminaryNote"] = needsPreliminaryNote;
+exports["pickVisibleSnapshot"] = pickVisibleSnapshot;
+exports["visibleSnapshotOf"] = visibleSnapshotOf;
 exports["render"] = render;
 return exports;
 }]);

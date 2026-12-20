@@ -52,59 +52,11 @@
   </header>
 
   <main id="main" tabindex="-1">
-    <!-- Дефолтная RU-разметка hero — в исходном HTML (Решение п.3: первый экран без ожидания JS).
-         Последний ВАЛИДНЫЙ снапшот — 2026-08-23 (global 61, ↑+3): недели 08-30…09-13
-         insufficient (global:null), JS показывает их через этот fallback с баннером. -->
+    <!-- Hero — только моушен-макет (видео + постер): статичная вёрстка (заголовок,
+         карточки индекса, выбор региона) убрана по слову пользователя, чтобы не
+         дублировать hero. h1 остаётся sr-only — для SEO и скринридеров. -->
     <section id="overview" class="hero" aria-labelledby="hero-title">
-      <h1 id="hero-title" data-i18n="hero.title">Индекс риска глобального военного конфликта</h1>
-      <p class="subtitle" data-i18n="hero.subtitle">Индекс состояния риска по шкале от 0 до 100, рассчитываемый еженедельно по открытым данным: уровень и направление изменения риска.</p>
-
-      <div class="meta">
-        <span class="meta-item"><strong data-i18n="meta.published">Последняя публикация</strong>: <span data-role="meta-published">23 августа 2026</span></span>
-        <span class="meta-item"><strong data-i18n="meta.through">Данные по</strong>: <span data-role="meta-through">16 августа 2026</span></span>
-      </div>
-
-      <!-- Состояния данных (таск 06): баннер архивного снапшота — с датами просматриваемых данных. -->
-      <p class="history-banner" data-role="history-banner" hidden></p>
-
-      <div class="hero-numbers">
-        <div class="global-index">
-          <div class="index-overline" data-i18n="hero.index.label">Мировой индекс</div>
-          <div class="big" data-role="global-index">61</div>
-          <div class="index-caption"><span data-i18n="hero.index.of">из 100</span></div>
-          <div class="status-line">
-            <span class="status" data-role="global-status">Очень опасно</span>
-            <span class="delta delta--rise" data-role="global-delta"><span data-role="global-delta-value">↑ +3</span> <span data-i18n="hero.week.change">за неделю</span></span>
-          </div>
-          <!-- R61: пометка при q<0.6/incompleteCoverage — текст кладёт js/sections/hero.js. -->
-          <p class="preliminary-note" data-role="preliminary-note" hidden></p>
-        </div>
-
-        <div class="region-cell" data-role="region-cell">
-          <div class="region-card" data-role="region-card" hidden>
-            <div class="region-overline" data-i18n="region.yours">ВАШ РЕГИОН</div>
-            <div class="region-line">
-              <span class="region-city" data-role="region-city" data-i18n="region.empty">Регион не выбран</span>
-              <span class="region-name" data-role="region-name-wrap">· <span data-role="region-name">—</span></span>
-              <button type="button" class="link-btn" data-role="region-change" data-i18n="region.change"
-                      aria-expanded="false" aria-controls="region-picker">изменить</button>
-            </div>
-            <div class="region-stats" data-role="region-stats" hidden>
-              <span class="region-index" data-role="region-index">—</span>
-              <span class="index-caption"><span data-i18n="hero.index.of">из 100</span></span>
-              <span class="status" data-role="region-status"></span>
-              <span class="delta delta--rise" data-role="region-delta"><span data-role="region-delta-value"></span> <span data-i18n="hero.week.change">за неделю</span></span>
-            </div>
-            <p class="region-unavailable" data-role="region-unavailable" hidden></p>
-            <p class="region-note" data-role="region-note" data-i18n="region.note" hidden>Это контекстный региональный риск, а не прогноз атаки на этот город.</p>
-          </div>
-
-          <!-- Нейтральное состояние: региона нет — карточка скрыта, виден CTA и подсказка. -->
-          <button type="button" class="cta-btn" data-role="region-cta" data-i18n="region.cta"
-                  aria-expanded="false" aria-controls="region-picker">Узнать риск для моего региона →</button>
-          <p class="region-empty-hint" data-role="region-empty-hint" data-i18n="region.empty.hint">Выберите город или регион, чтобы увидеть локальный риск.</p>
-        </div>
-      </div>
+      <h1 id="hero-title" class="sr-only" data-i18n="hero.title">Индекс риска глобального военного конфликта</h1>
 
       <figure class="hero-media" data-role="hero-media">
         <video class="hero-media__video" data-role="hero-video" muted loop playsinline preload="none" poster="velsvisual-output/variant-A-final.png" aria-hidden="true" tabindex="-1">
@@ -125,9 +77,7 @@
         <p class="hero-disclaimer" data-i18n="disclaimer.full">Cassandra Index — экспериментальная оценка риска на основе открытых данных. Это не официальный прогноз правительства или международной организации. Оценка может быть ошибочной.</p>
       </div>
 
-      <div id="region-picker" data-role="region-picker" hidden></div>
-
-      <!-- Скрытый aria-live: объявления скринридеру о смене региона. -->
+      <!-- Скрытый aria-live: объявления скринридеру. -->
       <p class="sr-only" data-role="a11y-live" aria-live="polite"></p>
     </section>
 
@@ -244,6 +194,6 @@
   <script src="data/regions/reference.js"></script>
   <!-- ES-модули Chrome блокирует по CORS на file:// — подключаем classic script,
        собранный build.js из js/** (пересборка: node build.js). Тесты — против исходников. -->
-  <script src="js/bundle.js?v=bae4e59490" defer></script>
+  <script src="js/bundle.js?v=7a8f9539a4" defer></script>
 </body>
 </html>

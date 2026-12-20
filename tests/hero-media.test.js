@@ -55,29 +55,46 @@ test('velsvisual-output: mp4 и png на месте, размеры и сигн�
   assert.deepEqual([...pb], [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a], 'png: нет PNG-сигнатуры');
 });
 
-test('index.html: figure.hero-media внутри #overview между .hero-numbers и .hero-actions', () => {
+test('index.html: #overview — только моушен-hero, без статичного дубля', () => {
   const html = read('index.html');
   const overview = overviewHtml();
-  const media = overview.indexOf('data-role="hero-media"');
-  const numbers = overview.indexOf('class="hero-numbers"');
-  const actions = overview.indexOf('class="hero-actions"');
-  assert.ok(media > -1, 'в #overview нет [data-role="hero-media"]');
-  assert.ok(numbers > -1 && actions > -1, 'в #overview нет .hero-numbers или .hero-actions');
-  assert.ok(numbers < media && media < actions, 'hero-media должен идти после .hero-numbers и до .hero-actions');
+  assert.ok(overview.includes('data-role="hero-media"'), 'в #overview нет [data-role="hero-media"]');
   assert.match(overview, /<figure class="hero-media" data-role="hero-media">/);
   assert.match(overview, /<figcaption class="hero-media__caption" data-i18n="hero\.media\.caption">/);
+
+  // Статичная вёрстка hero убрана: заголовок и карточки не дублируют видео.
+  for (const banned of [
+    'class="hero-numbers"',
+    'class="subtitle"',
+    'class="meta"',
+    'class="global-index"',
+    'class="region-card"',
+    'class="cta-btn"',
+    'data-role="global-index"',
+    'data-role="region-cta"',
+    'data-role="region-card"',
+    'data-role="history-banner"',
+    'id="region-picker"',
+    'data-role="region-picker"',
+  ]) {
+    assert.ok(!overview.includes(banned), `статичный hero-элемент ${banned} должен быть убран из #overview`);
+  }
+
+  // Видимый h1 убран из потока (заголовок есть в видео); sr-only h1 остаётся для SEO/скринридеров.
+  const h1 = overview.match(/<h1\b[^>]*id="hero-title"[^>]*>/);
+  assert.ok(h1, 'в #overview должен остаться h1#hero-title (sr-only)');
+  assert.match(h1[0], /class="sr-only"/, 'h1#hero-title должен быть sr-only');
+
+  // Служебные элементы, нужные другим модулям и тестам приватности/доступности.
+  for (const role of ['share-btn', 'a11y-live']) {
+    assert.ok(overview.includes(`data-role="${role}"`), `data-role="${role}" в hero должен остаться`);
+  }
+  assert.ok(overview.includes('data-i18n="disclaimer.full"'), 'дисклеймер §17 должен остаться');
 
   const ov = html.indexOf('id="overview"');
   const prec = html.indexOf('data-section="precursor"');
   const trust = html.indexOf('class="section trust-section"');
   assert.ok(ov > -1 && prec > ov && trust > prec, 'порядок #overview → #precursor → .trust-section сохранён');
-
-  for (const role of ['global-index', 'global-status', 'global-delta', 'region-cta', 'region-card', 'share-btn', 'region-picker', 'a11y-live']) {
-    assert.ok(overview.includes(`data-role="${role}"`), `существующий data-role="${role}" в hero должен остаться`);
-  }
-  for (const id of ['overview', 'hero-title', 'region-picker']) {
-    assert.ok(overview.includes(`id="${id}"`), `существующий id="${id}" в hero должен остаться`);
-  }
 });
 
 test('index.html: видео, источник, постер и подпись — атрибуты по спецификации', () => {

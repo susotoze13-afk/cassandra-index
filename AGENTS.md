@@ -127,10 +127,11 @@ prevGlobal; публичный файл `data/public/countries/<неделя>.js
 ## Структура
 
 ```
-index.html                главная страница; RU-разметка hero в HTML; медиа-блок
-                          figure.hero-media в #overview (после .hero-numbers, до
-                          .hero-actions: video[data-role="hero-video"] +
-                          img.hero-media__poster + figcaption[data-i18n="hero.media.caption"]);
+index.html                главная страница; hero — только моушен-блок figure.hero-media
+                          в #overview (video[data-role="hero-video"] +
+                          img.hero-media__poster + figcaption[data-i18n="hero.media.caption"]),
+                          статичная вёрстка hero убрана, h1#hero-title — sr-only; рядом
+                          .hero-actions (share-btn, how-to-read) и .hero-legal (дисклеймер);
                           блок «История и источники» скрыт (секция #sources и ссылка
                           навигации удалены — пинит tests/page-structure.test.js)
 privacy.html              политика приватности
@@ -697,21 +698,13 @@ design/cassandra-index.pen макет pen.dev (текстовый JSON), чит�
   region, name}]` | null (null без блока); строка — имя страны, индекс, Δ (для
   background — пометка `country.background`), сортировка по |Δ|, ключи i18n `country.*`.
 - `js/sections/hero.js` — чистые швы `isBackgroundRegion(rdata)` (true только при
-  `background === true`) — импортируется в js/sections/regions.js, и `refineRegionFromCoords
-  (lat,lon)` (грубые bounding-box → v2-id, порядок боксов = приоритет, вне — null, столицы
-  региона — якорь теста); при background:true Δ
-  не подаётся как региональная: пометка i18n-ключа `region.background` («Индекс отражает
-  глобальный фон; региональных данных недостаточно») и CSS-класс `.region-background`
-  (--text-muted) в hero, ranked-строке и раскрытой карточке. Пикер: чипы — по набору
-  отображаемой недели (`regionForTaxonomy`), при первом открытии лениво грузит `js/geo.js`
-  (`loadGeo`) и ищет через `region.search(q, catalog)`; личный регион пиннится вверху.
-  Выбор страны в поиске подставляет в строку города её столицу (`capital` записи
-  страны; у IL/PS столицы нет — показывается название страны), выбор города — сам
-  город, чип/геолокация — админцентр региона: чистый шов `displayedPlace(reg, chosen,
-  lang)`; строка сессионная (в localStorage персистится только регион), `region.note`
-  виден после выбора места, a11y-анонс `a11y.region.changed` берёт отрисованное место.
-  В конце `render` вызывает `initHeroMedia(root)` из `js/sections/hero-media.js` (повторные
-  вызовы безопасны).
+  `background === true`) — импортируется в js/sections/regions.js, `refineRegionFromCoords
+  (lat,lon)` (грубые bounding-box → v2-id, порядок боксов = приоритет, вне — null),
+  `formatDelta`, `deltaArrow`, `displayedPlace` (тесты tests/hero.test.js); плюс `render`,
+  который только вызывает `initHeroMedia(root)` из `js/sections/hero-media.js` и
+  `maybeShowBanner({ lang, regionAnswered: true })` из analytics (повторные вызовы безопасны).
+  Статичная вёрстка hero (живые карточки индекса, выбор региона, пикер, consent-toast)
+  удалена по слову пользователя 2026-12-20 — hero состоит только из моушен-блока.
 - `js/sections/hero-media.js` — политика медиа-блока hero: `heroMediaAllowed(reducedMotion)`
   → boolean (false только при `reducedMotion === true`), `initHeroMedia(root)` → void
   (идемпотентна по `root.dataset.heroMediaBound`, ищет `[data-role="hero-video"]`, слушает
@@ -979,11 +972,12 @@ what_would_change, минимальный JSON-Schema-валидатор на в
 `collectIntersections`, снапшот не меняется); паритет шкалы §9/§1.2/`js/risk.js`:
 `tests/risk-scale-methodology.test.js`.
 медиа-блок hero: `tests/hero-media.test.js` (14 проверок: наличие/размеры/сигнатуры файлов
-`velsvisual-output/*`, разметка `.hero-media` в `#overview` и порядок после `.hero-numbers`
-до `.hero-actions`, атрибуты видео/источника/постера/подписи, CSS-блок и `height: auto`
-у видео/постера, `prefers-reduced-motion`, `heroMediaAllowed`/`initHeroMedia`, ключ
-`hero.media.caption`, строка `cp -r velsvisual-output _site/` в deploy.yml, наличие модуля
-в `js/bundle.js`).
+`velsvisual-output/*`, `#overview` — только моушен-hero без статичного дубля (нет
+`.hero-numbers`/`.region-card`/CTA/пикера, `h1#hero-title` — sr-only, `share-btn`/`a11y-live`/
+`disclaimer.full` на месте), атрибуты видео/источника/постера/подписи, CSS-блок и
+`height: auto` у видео/постера, `prefers-reduced-motion`, `heroMediaAllowed`/`initHeroMedia`,
+ключ `hero.media.caption`, строка `cp -r velsvisual-output _site/` в deploy.yml, наличие
+модуля в `js/bundle.js`).
 
 ## Подводные камни
 
@@ -1133,13 +1127,15 @@ what_would_change, минимальный JSON-Schema-валидатор на в
   старым. bundle руками не править; тесты идут против исходников. `node build.js` пересобирает
   оба бандла и обновляет `?v=` в `index.html` и `privacy.html` (в этой сборке `bundle-privacy.js`
   и `?v=` в `privacy.html` обновились из-за нового ключа в `js/i18n.js` — это ожидаемо).
-- Медиа hero (`index.html`, `#overview`): `figure.hero-media` — после `.hero-numbers` и до
-  `.hero-actions`; видео декоративное (`muted loop playsinline preload="none"`,
-  `aria-hidden="true" tabindex="-1"`, без `controls`), автозапуск только из JS:
-  `initHeroMedia(root)` зовётся из `js/sections/hero.js::render` (идемпотентна по
-  `root.dataset.heroMediaBound`); при `prefers-reduced-motion: reduce` `heroMediaAllowed`
-  даёт false → `video.pause()`, CSS прячет видео и показывает постер; смена режима
-  подхватывается слушателем `matchMedia('(prefers-reduced-motion: reduce)')`.
+- Медиа hero (`index.html`, `#overview`): `figure.hero-media` — единственный видимый контент
+  hero (после sr-only `h1#hero-title`, до `.hero-actions`); статичные `.hero-numbers`,
+  `.region-card`, `.cta-btn`, `#region-picker` из разметки удалены (2026-12-20), `hero.js`
+  больше не рендерит живые карточки и пикер, а только `initHeroMedia(root)` +
+  `maybeShowBanner`; видео декоративное (`muted loop playsinline preload="none"`,
+  `aria-hidden="true" tabindex="-1"`, без `controls`), автозапуск только из JS
+  (`initHeroMedia`, идемпотентна по `root.dataset.heroMediaBound`); при
+  `prefers-reduced-motion: reduce` `heroMediaAllowed` даёт false → `video.pause()`, CSS
+  прячет видео и показывает постер; смена режима подхватывается слушателем `matchMedia`.
 - `.hero-media__poster` и `.hero-media__video` обязаны нести `height: auto` в `css/styles.css`:
   иначе HTML-атрибут `height="1440"` у постера растягивает блок при reduced-motion (баг F1,
   поймала слепая приёмка); тест пинит `height: auto` у обоих селекторов.
