@@ -175,7 +175,9 @@ main {
 
 /* Hero — первый экран читается без JS-ожидания */
 .hero {
-  padding: 32px 0 40px;
+  position: relative;
+  isolation: isolate;
+  padding: 12px 0 40px;
 }
 
 .hero h1 {
@@ -441,48 +443,166 @@ main {
   margin-top: 16px;
 }
 
-/* ---------- Hero media ---------- */
-.hero-media {
-  margin: 24px 0 0;
-  max-width: 100%;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  background: var(--surface);
-  overflow: hidden;
+/* Блок выбора региона в секции «Регионы»: CTA или карточка личного региона */
+.region-choose {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
 }
 
-.hero-media__video {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  pointer-events: none;
-  border: 0;
+.region-choose .cta-btn {
+  align-self: flex-start;
 }
 
-.hero-media__poster {
-  display: none;
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-  pointer-events: none;
-}
-
-.hero-media__caption {
+.region-choose .region-empty-hint {
   margin: 0;
-  padding: 10px 14px;
-  border-top: 1px solid var(--border);
+}
+
+/* ---------- Hero media ---------- */
+/* Фон hero — размытое видео-«аврора» (без читаемого текста и меню), края
+   растворяются маской в фоне страницы. Контент hero — нативная разметка с живыми
+   данными недели поверх фона: hero встроен в дизайн, а не выглядит чужой карточкой. */
+.hero-bg {
+  position: absolute;
+  top: -24px;
+  bottom: -40px;
+  left: 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, black 10%, black 78%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0, black 10%, black 78%, transparent 100%);
+}
+
+.hero-bg__video,
+.hero-bg__poster {
+  position: absolute;
+  inset: -12%;
+  width: 124%;
+  height: 124%;
+  max-width: none;
+  object-fit: cover;
+  filter: blur(46px) saturate(1.2);
+  opacity: .6;
+  pointer-events: none;
+}
+
+.hero-bg__poster {
+  display: none;
+}
+
+/* Стеклянные карточки hero в стиле макета A (только в пределах .hero) */
+.hero .global-index {
+  background: linear-gradient(135deg, rgba(63, 185, 80, .22), rgba(40, 90, 62, .16) 45%, rgba(20, 32, 28, .34));
+  border: 1px solid rgba(255, 255, 255, .14);
+  border-radius: 22px;
+  padding: 26px 30px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, .38), inset 0 1px 0 rgba(255, 255, 255, .12);
+  -webkit-backdrop-filter: blur(22px);
+  backdrop-filter: blur(22px);
+}
+
+.hero .region-card {
+  background: linear-gradient(135deg, rgba(200, 112, 74, .24), rgba(110, 62, 54, .18) 45%, rgba(38, 24, 24, .38));
+  border: 1px solid rgba(255, 255, 255, .14);
+  border-radius: 22px;
+  padding: 26px 30px;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, .38), inset 0 1px 0 rgba(255, 255, 255, .12);
+  -webkit-backdrop-filter: blur(22px);
+  backdrop-filter: blur(22px);
+  min-width: 0;
+}
+
+.hero .big {
+  font-size: clamp(60px, 8vw, 86px);
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  letter-spacing: -.04em;
+}
+
+.hero .global-index .big {
+  color: var(--state-tense);
+}
+
+.hero .region-card .big {
+  color: var(--state-very);
+  margin-top: 2px;
+}
+
+.hero .region-card .region-overline,
+.hero .region-card .index-caption {
   color: var(--text-secondary);
+}
+
+.hero .region-card .region-overline {
+  letter-spacing: .13em;
+}
+
+.hero .region-card .region-city {
+  color: var(--text);
+}
+
+.hero .region-card .region-name {
+  color: var(--text);
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -.01em;
+}
+
+.hero .region-card .region-stats {
+  flex-wrap: wrap;
+  gap: 6px 12px;
+}
+
+.hero .region-card .region-background {
   font-size: 13px;
 }
 
+.hero .region-cell .cta-btn {
+  align-self: center;
+}
+
+/* Шкала 0–100 в карточке мирового индекса: сегменты состояний + маркер значения */
+.hero-scale {
+  margin-top: 16px;
+}
+
+.hero-scale__track {
+  position: relative;
+  height: 7px;
+  border-radius: 999px;
+  background: linear-gradient(90deg,
+    var(--state-calm) 0%, var(--state-tense) 20%, var(--state-danger) 40%,
+    var(--state-very) 60%, var(--state-critical) 80%, var(--state-extreme) 100%);
+}
+
+.hero-scale__tick {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: var(--text);
+  border: 2.5px solid var(--bg);
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 2px var(--text), 0 0 16px rgba(255, 255, 255, .35);
+}
+
+.hero-scale__labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 9px;
+  font-size: 11px;
+  color: var(--text-secondary);
+  font-family: ui-monospace, Consolas, monospace;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .hero-media__video { display: none; }
-  .hero-media__poster { display: block; }
+  .hero-bg__video { display: none; }
+  .hero-bg__poster { display: block; }
 }
 
 .picker {

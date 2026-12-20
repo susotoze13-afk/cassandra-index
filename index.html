@@ -20,7 +20,7 @@
        360×640 без скролла). Мигрировать в css/styles.css при ближайшей правке стилей. -->
   <style>
     @media (max-width: 640px) {
-      .hero { padding: 24px 0 24px; }
+      .hero { padding: 8px 0 24px; }
       .hero h1 { font-size: clamp(30px, 8vw, 40px); margin-bottom: 12px; line-height: 1.12; }
       .hero .subtitle { margin-bottom: 14px; font-size: 16px; line-height: 1.6; }
       .hero .meta { margin-bottom: 18px; font-size: 13px; gap: 6px 16px; }
@@ -52,19 +52,68 @@
   </header>
 
   <main id="main" tabindex="-1">
-    <!-- Hero — только моушен-макет (видео + постер): статичная вёрстка (заголовок,
-         карточки индекса, выбор региона) убрана по слову пользователя, чтобы не
-         дублировать hero. h1 остаётся sr-only — для SEO и скринридеров. -->
+    <!-- Hero: живые данные недели (заголовок, карточки индекса, регион, шкала) на
+         фоне анимированного «аврора»-слоя (видео размыто, без читаемого текста и меню).
+         Дублирования нет: заголовок и числа — только в нативной разметке. -->
     <section id="overview" class="hero" aria-labelledby="hero-title">
-      <h1 id="hero-title" class="sr-only" data-i18n="hero.title">Индекс риска глобального военного конфликта</h1>
-
-      <figure class="hero-media" data-role="hero-media">
-        <video class="hero-media__video" data-role="hero-video" muted loop playsinline preload="none" poster="velsvisual-output/variant-A-final.png" aria-hidden="true" tabindex="-1">
+      <div class="hero-bg" data-role="hero-bg" aria-hidden="true">
+        <video class="hero-bg__video" data-role="hero-video" muted loop playsinline preload="none" poster="velsvisual-output/variant-A-final.png" tabindex="-1">
           <source src="velsvisual-output/variant-A-final-motion.mp4" type="video/mp4">
         </video>
-        <img class="hero-media__poster" src="velsvisual-output/variant-A-final.png" alt="" width="2560" height="1440" loading="lazy" decoding="async">
-        <figcaption class="hero-media__caption" data-i18n="hero.media.caption">Макет оформления · числа иллюстративные</figcaption>
-      </figure>
+        <img class="hero-bg__poster" src="velsvisual-output/variant-A-final.png" alt="" width="2560" height="1320" loading="lazy" decoding="async">
+      </div>
+
+      <h1 id="hero-title" data-i18n="hero.title">Индекс риска глобального военного конфликта</h1>
+      <p class="subtitle" data-i18n="hero.subtitle">Индекс состояния риска по шкале от 0 до 100, рассчитываемый еженедельно по открытым данным: уровень и направление изменения риска.</p>
+
+      <div class="meta">
+        <span class="meta-item"><strong data-i18n="meta.published">Последняя публикация</strong>: <span data-role="meta-published">23 августа 2026</span></span>
+        <span class="meta-item"><strong data-i18n="meta.through">Данные по</strong>: <span data-role="meta-through">16 августа 2026</span></span>
+      </div>
+
+      <p class="history-banner" data-role="history-banner" hidden></p>
+
+      <div class="hero-numbers">
+        <div class="global-index">
+          <div class="index-overline" data-i18n="hero.index.label">Мировой индекс</div>
+          <div class="big" data-role="global-index">—</div>
+          <div class="index-caption"><span data-i18n="hero.index.of">из 100</span></div>
+          <div class="status-line">
+            <span class="status" data-role="global-status"></span>
+            <span class="delta delta--rise" data-role="global-delta"><span data-role="global-delta-value">↑ +3</span> <span data-i18n="hero.week.change">за неделю</span></span>
+          </div>
+          <p class="preliminary-note" data-role="preliminary-note" hidden></p>
+          <div class="hero-scale" aria-hidden="true">
+            <div class="hero-scale__track"><div class="hero-scale__tick" data-role="global-scale-tick"></div></div>
+            <div class="hero-scale__labels"><span>0</span><span>20</span><span>40</span><span>60</span><span>80</span><span>100</span></div>
+          </div>
+        </div>
+
+        <div class="region-cell" data-role="region-cell">
+          <div class="region-card" data-role="region-card" hidden>
+            <div class="region-overline" data-i18n="region.yours">ВАШ РЕГИОН</div>
+            <div class="region-line">
+              <span class="region-city" data-role="region-city">Регион не выбран</span>
+              <span class="region-name" data-role="region-name-wrap">· <span data-role="region-name">—</span></span>
+              <button type="button" class="link-btn" data-role="region-change" data-i18n="region.change"
+                      aria-expanded="false" aria-controls="region-picker">изменить</button>
+            </div>
+            <div class="big" data-role="region-index">—</div>
+            <div class="index-caption"><span data-i18n="hero.index.of">из 100</span></div>
+            <div class="region-stats" data-role="region-stats" hidden>
+              <span class="status" data-role="region-status"></span>
+              <span class="delta delta--rise" data-role="region-delta"><span data-role="region-delta-value"></span> <span data-i18n="hero.week.change">за неделю</span></span>
+              <span class="region-background" data-role="region-background" hidden></span>
+            </div>
+            <p class="region-unavailable" data-role="region-unavailable" hidden></p>
+            <p class="region-note" data-role="region-note" data-i18n="region.note" hidden>Это контекстный региональный риск, а не прогноз атаки на этот город.</p>
+          </div>
+
+          <button type="button" class="cta-btn" data-role="region-cta" data-i18n="region.cta"
+                  aria-controls="region-picker">Узнать риск для моего региона →</button>
+          <p class="region-empty-hint" data-role="region-empty-hint" data-i18n="region.empty.hint">Выберите город или регион, чтобы увидеть локальный риск.</p>
+        </div>
+      </div>
 
       <!-- История 27: дисклеймер §17 дословно рядом с данными, без модалки.
            История 21: кнопка «Поделиться» → карточка 1200×630 (js/share.js). -->
@@ -113,6 +162,9 @@
     <section id="regions" class="section" aria-labelledby="regions-title">
       <h2 id="regions-title" data-i18n="regions.title">Что это значит для моего региона?</h2>
       <div class="section-body" data-section="regions"></div>
+      <!-- Хост пикера выбора региона: вне [data-section="regions"], чтобы
+           переживал перерендер списка регионов. -->
+      <div id="region-picker" data-role="region-picker" hidden></div>
     </section>
 
     <section id="trend" class="section" aria-labelledby="trend-title">
@@ -194,6 +246,6 @@
   <script src="data/regions/reference.js"></script>
   <!-- ES-модули Chrome блокирует по CORS на file:// — подключаем classic script,
        собранный build.js из js/** (пересборка: node build.js). Тесты — против исходников. -->
-  <script src="js/bundle.js?v=7a8f9539a4" defer></script>
+  <script src="js/bundle.js?v=b1f35be0c6" defer></script>
 </body>
 </html>

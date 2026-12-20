@@ -1,15 +1,15 @@
-// Медиа-блок hero (таск 01): файлы velsvisual-output, разметка #overview, CSS,
-// JS-политика heroMediaAllowed/initHeroMedia, i18n, deploy.yml и бандл.
+// Hero (медиа-фон + живые данные): файлы velsvisual-output, разметка #overview,
+// CSS размытого фона и стеклянных карточек, JS-политика heroMediaAllowed/initHeroMedia,
+// отсутствие технических надписей, deploy.yml и бандл.
 // Стиль проекта: node:test + node:assert/strict, без DOM-фреймворков.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, existsSync, statSync } from 'node:fs';
 import path from 'node:path';
-import { DICTS, t } from '../js/i18n.js';
+import { DICTS } from '../js/i18n.js';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const read = (rel) => readFileSync(path.join(ROOT, rel), 'utf8');
-const CAPTION = 'Макет оформления · числа иллюстративные';
 
 function overviewHtml() {
   const html = read('index.html');
@@ -42,54 +42,59 @@ async function withFakeDom(matchMedia, fn) {
   }
 }
 
-test('velsvisual-output: mp4 и png на месте, размеры и сигнатуры совпадают с исходниками', () => {
+test('velsvisual-output: mp4 и png на месте, обрезаны без встроенной шапки, сигнатуры совпадают', () => {
   const mp4 = path.join(ROOT, 'velsvisual-output', 'variant-A-final-motion.mp4');
   const png = path.join(ROOT, 'velsvisual-output', 'variant-A-final.png');
   assert.ok(existsSync(mp4), 'нет velsvisual-output/variant-A-final-motion.mp4');
   assert.ok(existsSync(png), 'нет velsvisual-output/variant-A-final.png');
-  assert.equal(statSync(mp4).size, 3165292, 'mp4: размер должен совпадать с исходником');
-  assert.equal(statSync(png).size, 1685352, 'png: размер должен совпадать с исходником');
+  // Размеры обрезанных версий (без верхней полосы с шапкой макета = дублем меню).
+  assert.equal(statSync(mp4).size, 1470846, 'mp4: размер обрезанного файла (1920×990, h264, 5 с)');
+  assert.equal(statSync(png).size, 1446841, 'png: размер обрезанного постера (2560×1320)');
   const mb = readFileSync(mp4).subarray(0, 12);
   const pb = readFileSync(png).subarray(0, 8);
   assert.equal(mb.subarray(4, 8).toString('latin1'), 'ftyp', 'mp4: нет ftyp-сигнатуры');
   assert.deepEqual([...pb], [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a], 'png: нет PNG-сигнатуры');
 });
 
-test('index.html: #overview — только моушен-hero, без статичного дубля', () => {
+test('index.html: #overview — нативный hero с живыми данными и размытым видео-фоном', () => {
   const html = read('index.html');
   const overview = overviewHtml();
-  assert.ok(overview.includes('data-role="hero-media"'), 'в #overview нет [data-role="hero-media"]');
-  assert.match(overview, /<figure class="hero-media" data-role="hero-media">/);
-  assert.match(overview, /<figcaption class="hero-media__caption" data-i18n="hero\.media\.caption">/);
 
-  // Статичная вёрстка hero убрана: заголовок и карточки не дублируют видео.
-  for (const banned of [
-    'class="hero-numbers"',
+  // Видимый заголовок и живые блоки индекса/региона — не заглушки из видео.
+  assert.match(overview, /<h1 id="hero-title" data-i18n="hero\.title">/, 'нужен видимый h1#hero-title (не sr-only)');
+  assert.ok(!/<h1[^>]*class="sr-only"/.test(overview), 'h1 не должен быть sr-only');
+  for (const marker of [
     'class="subtitle"',
     'class="meta"',
-    'class="global-index"',
-    'class="region-card"',
-    'class="cta-btn"',
+    'data-role="meta-published"',
+    'data-role="meta-through"',
+    'class="hero-numbers"',
     'data-role="global-index"',
-    'data-role="region-cta"',
+    'data-role="global-status"',
+    'data-role="global-delta"',
+    'data-role="global-scale-tick"',
     'data-role="region-card"',
-    'data-role="history-banner"',
-    'id="region-picker"',
-    'data-role="region-picker"',
+    'data-role="region-index"',
+    'data-role="region-status"',
+    'data-role="region-change"',
+    'data-role="region-cta"',
+    'data-role="share-btn"',
+    'data-i18n="disclaimer.full"',
+    'data-role="a11y-live"',
   ]) {
-    assert.ok(!overview.includes(banned), `статичный hero-элемент ${banned} должен быть убран из #overview`);
+    assert.ok(overview.includes(marker), `в #overview нет ${marker}`);
   }
 
-  // Видимый h1 убран из потока (заголовок есть в видео); sr-only h1 остаётся для SEO/скринридеров.
-  const h1 = overview.match(/<h1\b[^>]*id="hero-title"[^>]*>/);
-  assert.ok(h1, 'в #overview должен остаться h1#hero-title (sr-only)');
-  assert.match(h1[0], /class="sr-only"/, 'h1#hero-title должен быть sr-only');
+  // Фон hero: размытое видео + постер, оба декоративные.
+  assert.match(overview, /<div class="hero-bg" data-role="hero-bg" aria-hidden="true">/);
+  assert.match(overview, /<video class="hero-bg__video" data-role="hero-video"/);
+  assert.match(overview, /<img class="hero-bg__poster" src="velsvisual-output\/variant-A-final\.png"/);
 
-  // Служебные элементы, нужные другим модулям и тестам приватности/доступности.
-  for (const role of ['share-btn', 'a11y-live']) {
-    assert.ok(overview.includes(`data-role="${role}"`), `data-role="${role}" в hero должен остаться`);
+  // Технических надписей и старого дубля-макета в hero нет.
+  for (const banned of ['<figcaption', 'hero.media.caption', 'Макет оформления', 'class="hero-media"', 'data-role="hero-media"', 'id="region-picker"']) {
+    assert.ok(!overview.includes(banned), `в #overview не должно быть ${banned}`);
   }
-  assert.ok(overview.includes('data-i18n="disclaimer.full"'), 'дисклеймер §17 должен остаться');
+  assert.equal(Object.hasOwn(DICTS.ru, 'hero.media.caption'), false, 'техническая подпись hero.media.caption удалена из словаря');
 
   const ov = html.indexOf('id="overview"');
   const prec = html.indexOf('data-section="precursor"');
@@ -97,24 +102,24 @@ test('index.html: #overview — только моушен-hero, без стат�
   assert.ok(ov > -1 && prec > ov && trust > prec, 'порядок #overview → #precursor → .trust-section сохранён');
 });
 
-test('index.html: видео, источник, постер и подпись — атрибуты по спецификации', () => {
+test('index.html: фоновое видео, источник и постер — атрибуты по спецификации', () => {
   const overview = overviewHtml();
   const video = overview.match(/<video\b[^>]*data-role="hero-video"[^>]*>/);
   assert.ok(video, 'нет <video data-role="hero-video">');
   const tag = video[0];
-  assert.match(tag, /class="hero-media__video"/);
+  assert.match(tag, /class="hero-bg__video"/);
   for (const attr of ['muted', 'loop', 'playsinline']) {
     assert.match(tag, new RegExp(`\\s${attr}(?=[\\s>])`), `у video нет атрибута ${attr}`);
   }
   for (const attr of [
     'preload="none"',
     'poster="velsvisual-output/variant-A-final.png"',
-    'aria-hidden="true"',
     'tabindex="-1"',
   ]) {
     assert.ok(tag.includes(attr), `у video нет атрибута ${attr}`);
   }
   assert.ok(!/\scontrols(?=[\s>])/.test(tag), 'у видео не должно быть controls');
+  assert.match(overview, /<div class="hero-bg"[^>]*aria-hidden="true"/, 'фон hero должен быть скрыт от скринридеров');
 
   assert.match(
     overview,
@@ -122,13 +127,13 @@ test('index.html: видео, источник, постер и подпись �
     'нет <source> на velsvisual-output/variant-A-final-motion.mp4',
   );
 
-  const img = overview.match(/<img\b[^>]*class="hero-media__poster"[^>]*>/);
-  assert.ok(img, 'нет <img class="hero-media__poster">');
+  const img = overview.match(/<img\b[^>]*class="hero-bg__poster"[^>]*>/);
+  assert.ok(img, 'нет <img class="hero-bg__poster">');
   for (const attr of [
     'src="velsvisual-output/variant-A-final.png"',
     'alt=""',
     'width="2560"',
-    'height="1440"',
+    'height="1320"',
     'loading="lazy"',
     'decoding="async"',
   ]) {
@@ -136,42 +141,31 @@ test('index.html: видео, источник, постер и подпись �
   }
 });
 
-test('css/styles.css: блок Hero media с токенами, 16/9 и reduced-motion', () => {
+test('css/styles.css: блок Hero media — размытый фон, стеклянные карточки, шкала, reduced-motion', () => {
   const { css, block, start } = heroMediaCss();
   const prec = css.indexOf('.precursor-section {');
   assert.ok(prec === -1 || start < prec, 'блок Hero media не должен быть внутри precursor-скоупа');
 
-  for (const sel of ['.hero-media {', '.hero-media__video', '.hero-media__poster', '.hero-media__caption']) {
+  for (const sel of [
+    '.hero-bg {', '.hero-bg__video', '.hero-bg__poster', '.hero .global-index', '.hero .region-card',
+    '.hero-scale__track', '.hero-scale__tick',
+  ]) {
     assert.ok(block.includes(sel), `в блоке Hero media нет правила ${sel}`);
   }
-  assert.match(block, /aspect-ratio:\s*16\s*\/\s*9/);
-  assert.match(block, /max-width:\s*100%/);
-  assert.match(block, /border:\s*1px solid var\(--border\)/);
-  assert.match(block, /border-radius:\s*12px/);
-  assert.match(block, /background:\s*var\(--surface\)/);
+  const bgRule = block.match(/\.hero-bg\s*\{([^}]*)\}/);
+  assert.ok(bgRule, 'нет правила .hero-bg');
+  assert.match(bgRule[1], /mask-image\s*:/, 'края фона должны растворяться маской в фоне страницы');
+  assert.match(block, /filter:\s*blur\(/, 'фоновое видео должно быть размыто (без читаемого текста и меню)');
   assert.match(block, /object-fit:\s*cover/);
-  assert.ok((block.match(/pointer-events:\s*none/g) || []).length >= 2, 'pointer-events: none нужен видео и постеру');
-  assert.ok(block.includes('var(--text-secondary)'), 'подпись должна использовать --text-secondary');
+  assert.ok((block.match(/pointer-events:\s*none/g) || []).length >= 2, 'pointer-events: none нужен фону');
   assert.ok(!/#[0-9a-fA-F]{3,8}\b/.test(block), 'в блоке Hero media не должно быть сырых hex-цветов');
-  assert.match(block, /\.hero-media__poster\s*\{[^}]*display:\s*none;/, 'постер скрыт по умолчанию');
+  assert.match(block, /\.hero\s+\.global-index\s*\{[^}]*backdrop-filter:\s*blur\(/, 'стеклянная карточка индекса');
+  assert.match(block, /\.hero\s+\.region-card\s*\{[^}]*backdrop-filter:\s*blur\(/, 'стеклянная карточка региона');
   assert.match(
     block,
-    /@media\s*\(prefers-reduced-motion:\s*reduce\)\s*\{[\s\S]*?\.hero-media__video\s*\{[^}]*display:\s*none;[\s\S]*?\.hero-media__poster\s*\{[^}]*display:\s*block;/,
+    /@media\s*\(prefers-reduced-motion:\s*reduce\)\s*\{[\s\S]*?\.hero-bg__video\s*\{[^}]*display:\s*none;[\s\S]*?\.hero-bg__poster\s*\{[^}]*display:\s*block;/,
     '@media (prefers-reduced-motion: reduce) должен скрывать видео и показывать постер',
   );
-});
-
-test('css/styles.css: .hero-media__poster и .hero-media__video имеют height: auto (атрибут height="1440" не растягивает блок)', () => {
-  const { block } = heroMediaCss();
-  for (const sel of ['.hero-media__video', '.hero-media__poster']) {
-    const rule = block.match(new RegExp(`\\${sel}\\s*\\{([^}]*)\\}`));
-    assert.ok(rule, `в блоке Hero media нет правила ${sel}`);
-    assert.match(
-      rule[1],
-      /(?:^|[;\s])height:\s*auto\s*(?:;|$)/,
-      `${sel} должен иметь height: auto: иначе HTML-атрибут height="1440" задаёт высоту 1440px`,
-    );
-  }
 });
 
 test('heroMediaAllowed: reduced motion запрещает запуск, иначе разрешает', async () => {
@@ -309,15 +303,6 @@ test('initHeroMedia: отклонённый play() гасится через .ca
   } finally {
     process.off('unhandledRejection', onUnhandled);
   }
-});
-
-test('i18n: hero.media.caption в DICTS.ru совпадает с подписью в разметке', () => {
-  assert.equal(DICTS.ru['hero.media.caption'], CAPTION);
-  assert.equal(t('ru', 'hero.media.caption'), CAPTION);
-  const overview = overviewHtml();
-  const cap = overview.match(/<figcaption\b[^>]*data-i18n="hero\.media\.caption"[^>]*>([^<]*)<\/figcaption>/);
-  assert.ok(cap, 'нет figcaption[data-i18n="hero.media.caption"]');
-  assert.equal(cap[1], DICTS.ru['hero.media.caption']);
 });
 
 test('deploy.yml: velsvisual-output копируется в _site отдельной строкой после blog', () => {

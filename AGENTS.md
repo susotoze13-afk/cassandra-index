@@ -127,11 +127,12 @@ prevGlobal; публичный файл `data/public/countries/<неделя>.js
 ## Структура
 
 ```
-index.html                главная страница; hero — только моушен-блок figure.hero-media
-                          в #overview (video[data-role="hero-video"] +
-                          img.hero-media__poster + figcaption[data-i18n="hero.media.caption"]),
-                          статичная вёрстка hero убрана, h1#hero-title — sr-only; рядом
-                          .hero-actions (share-btn, how-to-read) и .hero-legal (дисклеймер);
+index.html                главная страница; hero — нативная разметка с живыми данными
+                          (h1#hero-title, .subtitle, .meta, .hero-numbers: .global-index со
+                          шкалой .hero-scale + .region-card/CTA) на фоне размытого видео
+                          .hero-bg (video[data-role="hero-video"] + img.hero-bg__poster,
+                          без читаемого текста и меню); .hero-actions (share-btn, how-to-read)
+                          и .hero-legal (дисклеймер); #region-picker — в секции #regions;
                           блок «История и источники» скрыт (секция #sources и ссылка
                           навигации удалены — пинит tests/page-structure.test.js)
 privacy.html              политика приватности
@@ -146,11 +147,13 @@ robots.txt                статика SEO; в deploy-whitelist
 sitemap.xml               ГЕНЕРИРУЕТСЯ blog-build.js --write (корень + blog/ + выпуски)
 llms.txt                  ГЕНЕРИРУЕТСЯ blog-build.js --write (GEO-индекс для LLM-поиска)
 icon.svg                  favicon
-velsvisual-output/        медиа hero: variant-A-final-motion.mp4 (1080p, 5 с, без звука) и
-                          variant-A-final.png (постер 2560×1440); побайтовые исходники,
-                          имена не менять; в _site/ — строкой cp -r velsvisual-output _site/
+velsvisual-output/        медиа hero: variant-A-final-motion.mp4 (1920×990, 5 с, без звука, H.264;
+                          верхняя полоса с шапкой макета = дублем меню обрезана, 90 px) и
+                          variant-A-final.png (постер 2560×1320, обрезка 120 px); имена не менять;
+                          в _site/ — строкой cp -r velsvisual-output _site/
 css/styles.css            все токены палитры и стили; блок /* ---------- Hero media ---------- */
-                          (.hero-media, .hero-media__video/__poster/__caption, 16/9,
+                          (.hero-bg с mask-image + размытые .hero-bg__video/__poster,
+                          стеклянные .hero .global-index/.hero .region-card, .hero-scale,
                           prefers-reduced-motion: видео скрыто, постер показан)
 js/                       сайт: app (оркестрация), data (контракт снапшотов), i18n, risk,
                           region (две таксономии v1/v2 + поиск), render, sections/* (10
@@ -692,27 +695,39 @@ design/cassandra-index.pen макет pen.dev (текстовый JSON), чит�
   (~12 414) и `countries.js` (252 ISO2). Дамп GeoNames в .gitignore.
 - `js/sections/regions.js` (секция «Что это значит для моего региона?») — `rankedRegions
   (snapshot)` берёт набор `region.regionForTaxonomy(snapshot.regions_taxonomy)` (6/12 строк),
-  сортировка по |Δ|; `render` пиннит личный регион классом `.region-row--pinned`, слепой
+  сортировка по индексу; `render` пиннит личный регион классом `.region-row--pinned`, слепой
   регион — пометкой `region.background` вместо Δ. Страновой под-блок «По странам»
   (ADR 0067): чистый шов `countryRows(snapshot)` → `[{iso, index, delta, background,
   region, name}]` | null (null без блока); строка — имя страны, индекс, Δ (для
   background — пометка `country.background`), сортировка по |Δ|, ключи i18n `country.*`.
+  Выбор региона (перенесён из hero 2026-12-20): `personalChooseView(state)` →
+  `{mode:'card'|'cta', id, reg, data}`; над списком — `.region-choose` (CTA
+  `[data-role="region-cta"]` или карточка личного региона `[data-role="region-change"]`),
+  хост пикера `#region-picker[data-role="region-picker"]` — в секции `#regions` вне
+  `[data-section]` (переживает перерендер списка); чипы/поиск (`region.search` + ленивый
+  `loadGeo`)/геолокация/«запомнить»/consent-toast (`region.consent`), выбор шлёт
+  `ci:regionchange` (app.js: `region.choose`, `renderApp`, announce). Выбранное место
+  (город/столица) — `js/place.js` (`getChosenPlace`/`setChosenPlace`), общий для regions и hero.
 - `js/sections/hero.js` — чистые швы `isBackgroundRegion(rdata)` (true только при
   `background === true`) — импортируется в js/sections/regions.js, `refineRegionFromCoords
   (lat,lon)` (грубые bounding-box → v2-id, порядок боксов = приоритет, вне — null),
-  `formatDelta`, `deltaArrow`, `displayedPlace` (тесты tests/hero.test.js); плюс `render`,
-  который только вызывает `initHeroMedia(root)` из `js/sections/hero-media.js` и
-  `maybeShowBanner({ lang, regionAnswered: true })` из analytics (повторные вызовы безопасны).
-  Статичная вёрстка hero (живые карточки индекса, выбор региона, пикер, consent-toast)
-  удалена по слову пользователя 2026-12-20 — hero состоит только из моушен-блока.
-- `js/sections/hero-media.js` — политика медиа-блока hero: `heroMediaAllowed(reducedMotion)`
+  `formatDelta`, `deltaArrow`, `displayedPlace` (тесты tests/hero.test.js); плюс `render`:
+  живые данные недели (глобальный индекс, статус, дельта, даты, шкала `.hero-scale`,
+  карточка региона или CTA, preliminary-note, history-banner), `initHeroMedia(root)` и
+  `maybeShowBanner({ lang, regionAnswered: region.consent.status().status !== null })`.
+  Кнопки региона в hero (`region-cta`/`region-change`) скроллят к `#regions` и открывают
+  пикер её кнопкой. Дублирующего текста/меню из видео в hero нет — видео только размытый фон.
+- `js/place.js` — сессионное выбранное место (`getChosenPlace`/`setChosenPlace`), общее
+  для regions (пикер) и hero (`displayedPlace`), без DOM.
+- `js/sections/hero-media.js` — политика фонового видео hero: `heroMediaAllowed(reducedMotion)`
   → boolean (false только при `reducedMotion === true`), `initHeroMedia(root)` → void
   (идемпотентна по `root.dataset.heroMediaBound`, ищет `[data-role="hero-video"]`, слушает
   `matchMedia('(prefers-reduced-motion: reduce)')`, при разрешении `video.play().catch(() => {})`,
-  иначе `video.pause()`; guard на отсутствие document/window, без innerHTML). Ключ i18n
-  `hero.media.caption` = «Макет оформления · числа иллюстративные». Стили — блок
-  `/* ---------- Hero media ---------- */` в `css/styles.css`; у `.hero-media__poster` и
-  `.hero-media__video` обязателен `height: auto`. Тесты: `tests/hero-media.test.js`.
+  иначе `video.pause()`; guard на отсутствие document/window, без innerHTML). Стили — блок
+  `/* ---------- Hero media ---------- */` в `css/styles.css`: `.hero-bg` (absolute, 100vw,
+  mask-image), `.hero-bg__video`/`.hero-bg__poster` (размытие `blur(46px)`, opacity .6),
+  стеклянные `.hero .global-index`/`.hero .region-card`, `.hero-scale`; при reduce видео
+  скрыто и показан постер. Тесты: `tests/hero-media.test.js`.
 - `js/criteria.js` — статический `CRITERIA_LIST` (46 критериев: id, драйвер, RU/EN название
   и описание; порядок = Object.keys(engine.CRITERIA), паритет пинит tests/methodology-criteria.test.js).
 - `js/sections/history.js` — модуль скрытой секции «История и источники»: регистрация 'history'
@@ -891,7 +906,7 @@ URL в тексте выпуска), `DIGEST_CHART_URL` (ссылка на ка�
 ## Тесты
 
 `node --test` без аргументов (92 файла, 1016 passed / 0 fail — подтверждено прогоном
-2026-12-20). Один файл: `node --test tests/<имя>.test.js` (`tests/hero-media.test.js` — 14/0). Покрыты только чистые модули
+2026-12-20). Один файл: `node --test tests/<имя>.test.js` (`tests/hero-media.test.js` — 12/0). Покрыты только чистые модули
 без DOM, тест-фреймворков нет. Таксономия регионов: `tests/region.test.js` (две версии,
 `regionForTaxonomy`, поиск) и `tests/geo.test.js` (генератор/форма `data/geo/*`,
 `loadGeo`/`resolveRegion` над инъекцией — без сети). Расчётное ядро: `tests/calc-engine.test.js` (включая
@@ -971,13 +986,14 @@ what_would_change, минимальный JSON-Schema-валидатор на в
 поле `intersection`: `tests/intersection.test.js` (покрытие считается, скор — нет,
 `collectIntersections`, снапшот не меняется); паритет шкалы §9/§1.2/`js/risk.js`:
 `tests/risk-scale-methodology.test.js`.
-медиа-блок hero: `tests/hero-media.test.js` (14 проверок: наличие/размеры/сигнатуры файлов
-`velsvisual-output/*`, `#overview` — только моушен-hero без статичного дубля (нет
-`.hero-numbers`/`.region-card`/CTA/пикера, `h1#hero-title` — sr-only, `share-btn`/`a11y-live`/
-`disclaimer.full` на месте), атрибуты видео/источника/постера/подписи, CSS-блок и
-`height: auto` у видео/постера, `prefers-reduced-motion`, `heroMediaAllowed`/`initHeroMedia`,
-ключ `hero.media.caption`, строка `cp -r velsvisual-output _site/` в deploy.yml, наличие
-модуля в `js/bundle.js`).
+hero (медиа-фон + живые данные): `tests/hero-media.test.js` (12 проверок: наличие/размеры/
+сигнатуры обрезанных файлов `velsvisual-output/*`, `#overview` — видимый `h1`, живые
+`.hero-numbers`/`.global-index`/`.region-card`/`.region-cta`, шкала, размытый фон `.hero-bg`
+(video + постер), нет технических надписей (`figcaption`/`hero.media.caption` удалены),
+атрибуты видео/источника/постера, CSS-блок (маска, blur, стеклянные карточки, шкала,
+`prefers-reduced-motion`), `heroMediaAllowed`/`initHeroMedia`, строка
+`cp -r velsvisual-output _site/` в deploy.yml, наличие модуля в `js/bundle.js`);
+выбор региона — `tests/regions.test.js` (`personalChooseView`, хост пикера в `#regions`).
 
 ## Подводные камни
 
@@ -1127,18 +1143,18 @@ what_would_change, минимальный JSON-Schema-валидатор на в
   старым. bundle руками не править; тесты идут против исходников. `node build.js` пересобирает
   оба бандла и обновляет `?v=` в `index.html` и `privacy.html` (в этой сборке `bundle-privacy.js`
   и `?v=` в `privacy.html` обновились из-за нового ключа в `js/i18n.js` — это ожидаемо).
-- Медиа hero (`index.html`, `#overview`): `figure.hero-media` — единственный видимый контент
-  hero (после sr-only `h1#hero-title`, до `.hero-actions`); статичные `.hero-numbers`,
-  `.region-card`, `.cta-btn`, `#region-picker` из разметки удалены (2026-12-20), `hero.js`
-  больше не рендерит живые карточки и пикер, а только `initHeroMedia(root)` +
-  `maybeShowBanner`; видео декоративное (`muted loop playsinline preload="none"`,
-  `aria-hidden="true" tabindex="-1"`, без `controls`), автозапуск только из JS
-  (`initHeroMedia`, идемпотентна по `root.dataset.heroMediaBound`); при
-  `prefers-reduced-motion: reduce` `heroMediaAllowed` даёт false → `video.pause()`, CSS
-  прячет видео и показывает постер; смена режима подхватывается слушателем `matchMedia`.
-- `.hero-media__poster` и `.hero-media__video` обязаны нести `height: auto` в `css/styles.css`:
-  иначе HTML-атрибут `height="1440"` у постера растягивает блок при reduced-motion (баг F1,
-  поймала слепая приёмка); тест пинит `height: auto` у обоих селекторов.
+- Hero (`index.html`, `#overview`): нативная разметка с живыми данными недели (видимый
+  `h1#hero-title`, `.subtitle`, `.meta`, `.hero-numbers`: `.global-index` со шкалой
+  `.hero-scale` + `.region-card`/`.cta-btn`, `.hero-actions`, `.hero-legal`) поверх фона
+  `.hero-bg` (absolute, 100vw, mask-image, `z-index: -1` при `isolation: isolate` на `.hero`);
+  фон — размытое видео `[data-role="hero-video"]` (`muted loop playsinline preload="none"`,
+  `filter: blur(46px)`, opacity .6) + `img.hero-bg__poster` при `prefers-reduced-motion:
+  reduce` (CSS прячет видео и показывает постер; JS `initHeroMedia` ставит паузу/play).
+  Видео и постер обрезаны без верхней полосы с шапкой макета (дубль меню) — не возвращать;
+  в hero нет `figcaption` и технических надписей «Макет оформления» (удалены 2026-12-20).
+  Кнопки региона в hero ведут к пикеру в `#regions` (скролл + клик по её кнопке).
+  Баг F1 (постер растягивался по атрибуту height при reduced-motion) решался `height: auto`
+  в прежней раскладке; теперь фон позиционируется `inset: -12%; width/height: 124%`.
 - Среда проверки (Node 24): если клонировать репозиторий в папку, у которой выше по дереву
   есть `package.json` с `"type": "commonjs"` (например, `C:\Users\1\oc-temp\opencode\...`),
   `node --test` падает с `SyntaxError: Cannot use import statement outside a module` —

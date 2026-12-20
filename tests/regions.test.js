@@ -8,6 +8,7 @@ import {
   formatIndex,
   needsSignalsNote,
   statusLabel,
+  personalChooseView,
 } from '../js/sections/regions.js';
 import { validate } from '../js/data.js';
 import { DICTS } from '../js/i18n.js';
@@ -215,4 +216,48 @@ test('statusLabel: слово статуса по индексу', () => {
   assert.equal(statusLabel('ru', NaN), '');
   // верхний регистр — для автономной подписи в карточке
   assert.equal(statusLabel('ru', 88, false), 'Критически опасно');
+});
+
+// Выбор региона вернулся в секцию «Регионы» после того, как hero стал моушен-блоком:
+// чистый шов personalChooseView решает, что показать над списком — карточку личного
+// региона или CTA выбора; хост пикера живёт в #regions, а не в #overview.
+test('personalChooseView: карточка личного региона или CTA выбора', () => {
+  const v2 = { ...V2, regions_taxonomy: '2.0' };
+  const ctaNull = personalChooseView({ region: null, snapshot: v2 });
+  assert.equal(ctaNull.mode, 'cta');
+  assert.equal(ctaNull.id, null);
+  // регион вне набора недели (легаси 'europe' на v2-неделе) — тоже CTA
+  assert.equal(personalChooseView({ region: 'europe', snapshot: v2 }).mode, 'cta');
+  const card = personalChooseView({ region: 'baltic', snapshot: v2 });
+  assert.equal(card.mode, 'card');
+  assert.equal(card.id, 'baltic');
+  assert.equal(card.data.index, 71.6);
+  // регион в наборе, но данных нет — карточка с «нет данных», не CTA
+  const missing = personalChooseView({ region: 'baltic', snapshot: { regions_taxonomy: '2.0', regions: {} } });
+  assert.equal(missing.mode, 'card');
+  assert.equal(missing.data, null);
+});
+
+test('index.html и regions.js: хост пикера — в секции «Регионы», не в hero', () => {
+  const root = path.resolve(import.meta.dirname, '..');
+  const html = readFileSync(path.join(root, 'index.html'), 'utf8');
+  const regionsStart = html.indexOf('<section id="regions"');
+  const regionsEnd = html.indexOf('</section>', regionsStart);
+  const regionsHtml = html.slice(regionsStart, regionsEnd);
+  assert.ok(regionsHtml.includes('id="region-picker"'), 'в #regions нет хоста #region-picker');
+  assert.ok(regionsHtml.includes('data-role="region-picker"'), 'в #regions нет [data-role="region-picker"]');
+  const heroStart = html.indexOf('<section id="overview"');
+  const heroEnd = html.indexOf('</section>', heroStart);
+  const heroHtml = html.slice(heroStart, heroEnd);
+  assert.ok(!heroHtml.includes('id="region-picker"'), 'в #overview не должно быть хоста #region-picker');
+  assert.ok(!heroHtml.includes('data-role="region-picker"'), 'в #overview не должно быть [data-role="region-picker"]');
+  // модуль секции: выбор региона вернулся, без innerHTML
+  const src = readFileSync(path.join(root, 'js', 'sections', 'regions.js'), 'utf8');
+  assert.ok(!src.includes('innerHTML'), 'regions.js: innerHTML запрещён');
+  for (const marker of ['ci:regionchange', 'region-cta', 'region-change', 'region.toast.text', 'loadGeo']) {
+    assert.ok(src.includes(marker), `regions.js: нет ${marker}`);
+  }
+  // стили блока выбора на месте
+  const css = readFileSync(path.join(root, 'css', 'styles.css'), 'utf8');
+  assert.match(css, /\.region-choose\s*\{/, 'нет стиля .region-choose');
 });
