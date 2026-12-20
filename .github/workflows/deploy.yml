@@ -39,6 +39,7 @@ jobs:
              compare-crisiswatch.html validation.html indices-audit.html icon.svg robots.txt sitemap.xml llms.txt _site/
           cp -r css js data _site/
           cp -r blog _site/
+          cp -r velsvisual-output _site/
           # Внутренний журнал аудита не публикуется — раскрывал бы governance-след
           # (docs/security-review.md, F-02).
           rm -f _site/data/audit.jsonl

@@ -9,6 +9,7 @@ import * as analytics from '../analytics.js';
 import { loadGeo } from '../geo.js';
 import { createToast, deltaClass } from '../ui.js';
 import { visibleSnapshotOf, needsPreliminaryNote } from './states.js';
+import { initHeroMedia } from './hero-media.js';
 
 // Δ со знаком: +6 / -3 / 0 (значения не только цветом — §12).
 // Не-число (null/NaN) → '0': изменение неизвестно, показываем нейтральное значение.
@@ -411,6 +412,8 @@ export function render(appState) {
     $('[data-role="region-change"]').addEventListener('click', (e) => openPanel(current, e.currentTarget));
     $('[data-role="region-cta"]').addEventListener('click', (e) => openPanel(current, e.currentTarget));
   }
+  // Медиа-блок hero: идемпотентная привязка (root.dataset.heroMediaBound), безопасна при каждом render.
+  initHeroMedia(root);
 
   // R14/R59.1: неделя без публикации (insufficient) — числа и даты hero берутся
   // из последнего валидного снапшота (баннер «Historical snapshot» — states.js);

@@ -32,4 +32,15 @@
 
 ## Что построили готовые таски
 
-(заполняется по мере выполнения тасков)
+### T01 — медиа-блок hero (готов)
+
+- **Файлы медиа:** `velsvisual-output/variant-A-final-motion.mp4` (3 165 292 байт) и `velsvisual-output/variant-A-final.png` (1 685 352 байт) — побайтовые копии исходников.
+- **JS-контракт (`js/sections/hero-media.js`):** `heroMediaAllowed(reducedMotion)` → boolean (`false` при `reducedMotion === true`); `initHeroMedia(root)` → `void`, идемпотентна по `root.dataset.heroMediaBound`, слушает `matchMedia('(prefers-reduced-motion: reduce)')`, вызывает `video.play()` с `.catch(() => {})` или `video.pause()`. Импортируется и вызывается в `js/sections/hero.js`.
+- **DOM-контракт:** `figure.hero-media[data-role="hero-media"]` внутри `#overview` после `.hero-numbers` и до `.hero-actions`; `video.hero-media__video[data-role="hero-video"]` (`muted`, `loop`, `playsinline`, `preload="none"`, `poster="velsvisual-output/variant-A-final.png"`, `aria-hidden="true"`, `tabindex="-1"`, без `controls`) + `source[src="velsvisual-output/variant-A-final-motion.mp4"][type="video/mp4"]`; `img.hero-media__poster[src="velsvisual-output/variant-A-final.png"]`; `figcaption.hero-media__caption[data-i18n="hero.media.caption"]`.
+- **CSS-контракт:** блок `/* ---------- Hero media ---------- */` в `css/styles.css`; классы `.hero-media`, `.hero-media__video`, `.hero-media__poster`, `.hero-media__caption`; `aspect-ratio: 16 / 9`, токены `--border`/`--surface`/`--text-secondary`, `pointer-events: none`; `@media (prefers-reduced-motion: reduce)` скрывает видео и показывает постер.
+- **i18n:** ключ `hero.media.caption` = «Макет оформления · числа иллюстративные».
+- **Деплой:** в `.github/workflows/deploy.yml` добавлена строка `cp -r velsvisual-output _site/`; строка `cp -r css js data _site/` не изменена.
+- **Побочный вывод `node build.js`:** `js/bundle.js` включает новый модуль; `js/bundle-privacy.js` и `?v=` в `privacy.html` обновлены автоматически (в `bundle-privacy` входит `js/i18n.js` с новым ключом). Это ожидаемо.
+- **Тесты:** `tests/hero-media.test.js` — 13 проверок; полный `node --test` — 1015/0.
+- **Уборка:** throwaway-прототип `prototype-hero.html` (создан ранее, не входил в репозиторий) убран из корня проекта в `C:\Users\1\oc-temp\opencode\ui-research-cassandra\prototype-hero.html`, чтобы не ломать `site-pages`/`blog`/`indices-audit` тесты.
+

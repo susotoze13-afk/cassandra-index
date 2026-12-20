@@ -106,6 +106,14 @@
         </div>
       </div>
 
+      <figure class="hero-media" data-role="hero-media">
+        <video class="hero-media__video" data-role="hero-video" muted loop playsinline preload="none" poster="velsvisual-output/variant-A-final.png" aria-hidden="true" tabindex="-1">
+          <source src="velsvisual-output/variant-A-final-motion.mp4" type="video/mp4">
+        </video>
+        <img class="hero-media__poster" src="velsvisual-output/variant-A-final.png" alt="" width="2560" height="1440" loading="lazy" decoding="async">
+        <figcaption class="hero-media__caption" data-i18n="hero.media.caption">Макет оформления · числа иллюстративные</figcaption>
+      </figure>
+
       <!-- История 27: дисклеймер §17 дословно рядом с данными, без модалки.
            История 21: кнопка «Поделиться» → карточка 1200×630 (js/share.js). -->
       <div class="hero-actions">
@@ -236,6 +244,6 @@
   <script src="data/regions/reference.js"></script>
   <!-- ES-модули Chrome блокирует по CORS на file:// — подключаем classic script,
        собранный build.js из js/** (пересборка: node build.js). Тесты — против исходников. -->
-  <script src="js/bundle.js?v=769c2f3c50" defer></script>
+  <script src="js/bundle.js?v=bae4e59490" defer></script>
 </body>
 </html>

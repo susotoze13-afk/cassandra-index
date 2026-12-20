@@ -441,6 +441,48 @@ main {
   margin-top: 16px;
 }
 
+/* ---------- Hero media ---------- */
+.hero-media {
+  margin: 24px 0 0;
+  max-width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.hero-media__video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  pointer-events: none;
+  border: 0;
+}
+
+.hero-media__poster {
+  display: none;
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.hero-media__caption {
+  margin: 0;
+  padding: 10px 14px;
+  border-top: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-media__video { display: none; }
+  .hero-media__poster { display: block; }
+}
+
 .picker {
   background: var(--surface);
   border: 1px solid var(--border);

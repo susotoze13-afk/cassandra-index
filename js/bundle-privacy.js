@@ -40,6 +40,7 @@ const DICTS = {
     'meta.through': 'Данные по',
     'hero.index.of': 'из 100',
     'hero.week.change': 'за неделю',
+    'hero.media.caption': 'Макет оформления · числа иллюстративные',
     'status.calm': 'Спокойно',
     'status.tense': 'Напряжённо',
     'status.danger': 'Опасно',

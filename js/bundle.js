@@ -1,5 +1,5 @@
 // js/bundle.js — СГЕНЕРИРОВАН build.js, не править вручную.
-// Исходники: js/criteria.js, js/data.js, js/region.js, js/risk.js, js/ui.js, js/i18n.js, js/analytics.js, js/geo.js, js/sections/states.js, js/sections/hero.js, js/sections/precursor.js, js/sections/trust.js, js/sections/contribution.js, js/sections/drivers.js, js/sections/trend.js, js/sections/regions.js, js/sections/history.js, js/sections/methodology.js, js/sections/feedback.js, js/render.js, js/demo.js, js/app.js, js/share.js. Пересборка: node build.js
+// Исходники: js/criteria.js, js/data.js, js/region.js, js/risk.js, js/ui.js, js/i18n.js, js/analytics.js, js/geo.js, js/sections/states.js, js/sections/hero-media.js, js/sections/hero.js, js/sections/precursor.js, js/sections/trust.js, js/sections/contribution.js, js/sections/drivers.js, js/sections/trend.js, js/sections/regions.js, js/sections/history.js, js/sections/methodology.js, js/sections/feedback.js, js/render.js, js/demo.js, js/app.js, js/share.js. Пересборка: node build.js
 (function () {
 'use strict';
 const modules = {};
@@ -1620,6 +1620,7 @@ const DICTS = {
     'meta.through': 'Данные по',
     'hero.index.of': 'из 100',
     'hero.week.change': 'за неделю',
+    'hero.media.caption': 'Макет оформления · числа иллюстративные',
     'status.calm': 'Спокойно',
     'status.tense': 'Напряжённо',
     'status.danger': 'Опасно',
@@ -2744,6 +2745,48 @@ exports["visibleSnapshotOf"] = visibleSnapshotOf;
 exports["render"] = render;
 return exports;
 }]);
+factories.push(["js/sections/hero-media.js", function (exports) {
+// Медиа-блок hero: декоративное видео с автозапуском через JS и статичный постер
+// при prefers-reduced-motion. Чистый шов heroMediaAllowed(reducedMotion) — без DOM;
+// initHeroMedia(root) идемпотентна по root.dataset.heroMediaBound.
+
+function heroMediaAllowed(reducedMotion) {
+  return reducedMotion !== true;
+}
+
+function initHeroMedia(root) {
+  if (!root || typeof document === 'undefined' || typeof window === 'undefined') return;
+  if (root.dataset && root.dataset.heroMediaBound) return;
+  const video = root.querySelector('[data-role="hero-video"]');
+  if (!video) return;
+  if (root.dataset) root.dataset.heroMediaBound = '1';
+
+  const query = typeof window.matchMedia === 'function'
+    ? window.matchMedia('(prefers-reduced-motion: reduce)')
+    : null;
+
+  const apply = () => {
+    const reduced = query ? query.matches === true : false;
+    if (heroMediaAllowed(reduced)) {
+      if (typeof video.play === 'function') {
+        const started = video.play();
+        if (started && typeof started.catch === 'function') started.catch(() => {});
+      }
+    } else if (typeof video.pause === 'function') {
+      video.pause();
+    }
+  };
+
+  apply();
+  if (query && typeof query.addEventListener === 'function') {
+    query.addEventListener('change', apply);
+  }
+}
+
+exports["heroMediaAllowed"] = heroMediaAllowed;
+exports["initHeroMedia"] = initHeroMedia;
+return exports;
+}]);
 factories.push(["js/sections/hero.js", function (exports) {
 const { t, date } = __ci_require("js/i18n.js");
 const risk = __ci_require("js/risk.js");
@@ -2752,6 +2795,7 @@ const analytics = __ci_require("js/analytics.js");
 const { loadGeo } = __ci_require("js/geo.js");
 const { createToast, deltaClass } = __ci_require("js/ui.js");
 const { visibleSnapshotOf, needsPreliminaryNote } = __ci_require("js/sections/states.js");
+const { initHeroMedia } = __ci_require("js/sections/hero-media.js");
 // Секция hero (js/render.js регистрирует render как 'hero'): глобальный индекс,
 // персональная строка региона, inline-панель выбора региона.
 // Чистые функции (formatDelta, deltaArrow, refineRegionFromCoords) — без DOM, тестируются.
@@ -3158,6 +3202,8 @@ function render(appState) {
     $('[data-role="region-change"]').addEventListener('click', (e) => openPanel(current, e.currentTarget));
     $('[data-role="region-cta"]').addEventListener('click', (e) => openPanel(current, e.currentTarget));
   }
+  // Медиа-блок hero: идемпотентная привязка (root.dataset.heroMediaBound), безопасна при каждом render.
+  initHeroMedia(root);
 
   // R14/R59.1: неделя без публикации (insufficient) — числа и даты hero берутся
   // из последнего валидного снапшота (баннер «Historical snapshot» — states.js);
