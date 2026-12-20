@@ -2,9 +2,9 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
 (function () {
   var s = window.CI_DATA.snapshots["2026-12-20"] = window.CI_DATA.snapshots["2026-12-20"] || {};
   s.regions["ukraine-moldova"] = {
-  "index": 54.8,
-  "delta": -2.1,
-  "status": "danger",
+  "index": 66.4,
+  "delta": 9.5,
+  "status": "very",
   "background": false,
   "confidence": "high",
   "drivers": [

@@ -2,9 +2,9 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
 (function () {
   var s = window.CI_DATA.snapshots["2026-12-20"] = window.CI_DATA.snapshots["2026-12-20"] || {};
   s.regions["russia-belarus"] = {
-  "index": 55.1,
-  "delta": -2.3,
-  "status": "danger",
+  "index": 66.6,
+  "delta": 9.2,
+  "status": "very",
   "background": false,
   "confidence": "medium",
   "drivers": [

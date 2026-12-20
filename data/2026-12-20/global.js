@@ -2,8 +2,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
 (function () {
   var s = window.CI_DATA.snapshots["2026-12-20"] = window.CI_DATA.snapshots["2026-12-20"] || {};
   s.global = {
-  "index": 53,
-  "delta": -3
+  "index": 65,
+  "delta": 9
 };
   s.published = "2026-12-20";
   s.through = "2026-12-20";
@@ -19,7 +19,7 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   s.confidence = "full";
   s.sensitivity = 0;
   s.precursor = {
-  "value": 36,
+  "value": 40,
   "signalingSubgroups": 8
 };
   s.coverageCriteria = {
@@ -28,9 +28,9 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   "uncovered": []
 };
   s.recalc = {
-  "at": "2026-12-20T13:31:28.980Z",
+  "at": "2026-12-20T14:20:01.481Z",
   "reason": "Еженедельный пересчёт",
-  "previous": 56,
+  "previous": 57,
   "methodologyBefore": "4.0",
   "methodologyAfter": "4.0",
   "approvedBy": "Editor-in-Chief"

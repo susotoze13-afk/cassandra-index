@@ -6,8 +6,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   "published": 12,
   "rows": {
     "CN": {
-      "index": 54.5,
-      "delta": -1.4,
+      "index": 66,
+      "delta": 10.1,
       "background": false,
       "region": "east-asia",
       "signals": 5,
@@ -17,8 +17,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "IL": {
-      "index": 54.5,
-      "delta": -2.3,
+      "index": 66,
+      "delta": 9.2,
       "background": false,
       "region": "middle-east",
       "signals": 5,
@@ -28,8 +28,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "IN": {
-      "index": 53.4,
-      "delta": -2.1,
+      "index": 65.1,
+      "delta": 9.6,
       "background": false,
       "region": "south-asia",
       "signals": 1,
@@ -39,8 +39,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "IR": {
-      "index": 54.5,
-      "delta": -1.6,
+      "index": 66,
+      "delta": 9.9,
       "background": false,
       "region": "middle-east",
       "signals": 5,
@@ -50,8 +50,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "KP": {
-      "index": 53.4,
-      "delta": -2.2,
+      "index": 65.1,
+      "delta": 9.5,
       "background": false,
       "region": "east-asia",
       "signals": 1,
@@ -61,8 +61,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "KR": {
-      "index": 53.4,
-      "delta": -3.7,
+      "index": 65.1,
+      "delta": 8,
       "background": false,
       "region": "east-asia",
       "signals": 1,
@@ -72,8 +72,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "PK": {
-      "index": 53.4,
-      "delta": -1.6,
+      "index": 65.1,
+      "delta": 10.1,
       "background": false,
       "region": "south-asia",
       "signals": 1,
@@ -83,8 +83,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "RU": {
-      "index": 54.5,
-      "delta": -2.9,
+      "index": 66,
+      "delta": 8.6,
       "background": false,
       "region": "russia-belarus",
       "signals": 5,
@@ -94,8 +94,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "SA": {
-      "index": 53.4,
-      "delta": -2.1,
+      "index": 65.1,
+      "delta": 9.6,
       "background": false,
       "region": "middle-east",
       "signals": 1,
@@ -105,8 +105,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "TR": {
-      "index": 53.4,
-      "delta": -2.7,
+      "index": 65.1,
+      "delta": 9,
       "background": false,
       "region": "middle-east",
       "signals": 1,
@@ -116,8 +116,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "UA": {
-      "index": 54.5,
-      "delta": -2.5,
+      "index": 66,
+      "delta": 9,
       "background": false,
       "region": "ukraine-moldova",
       "signals": 5,
@@ -127,8 +127,8 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
       }
     },
     "US": {
-      "index": 54.5,
-      "delta": -1.2,
+      "index": 66,
+      "delta": 10.3,
       "background": false,
       "region": "north-america",
       "signals": 5,

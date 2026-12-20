@@ -2,9 +2,9 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
 (function () {
   var s = window.CI_DATA.snapshots["2026-12-20"] = window.CI_DATA.snapshots["2026-12-20"] || {};
   s.regions["north-america"] = {
-  "index": 57.1,
-  "delta": 1.2,
-  "status": "danger",
+  "index": 67.5,
+  "delta": 11.6,
+  "status": "very",
   "background": false,
   "confidence": "medium",
   "drivers": [

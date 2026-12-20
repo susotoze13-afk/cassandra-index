@@ -2,9 +2,9 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
 (function () {
   var s = window.CI_DATA.snapshots["2026-12-20"] = window.CI_DATA.snapshots["2026-12-20"] || {};
   s.regions["balkans"] = {
-  "index": 53.7,
-  "delta": -2.5,
-  "status": "danger",
+  "index": 64.6,
+  "delta": 8.4,
+  "status": "very",
   "background": false,
   "confidence": "medium",
   "drivers": [

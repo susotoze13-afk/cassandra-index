@@ -269,12 +269,12 @@
       "verified": true,
       "expectedCluster": "danger",
       "expectedDirection": "flat",
-      "actualIndex": 53,
-      "actualCluster": "danger",
-      "actualDelta": -3,
-      "actualDirection": "down",
+      "actualIndex": 65,
+      "actualCluster": "very",
+      "actualDelta": 9,
+      "actualDirection": "up",
       "outcome": {
-        "cluster": "hit",
+        "cluster": "miss",
         "direction": "miss"
       }
     }
@@ -283,7 +283,7 @@
     "baseline": {
       "entries": 16,
       "cluster": {
-        "hits": 14,
+        "hits": 13,
         "total": 16
       },
       "direction": {
@@ -406,9 +406,16 @@
     {
       "week": "2026-12-20",
       "kind": "baseline",
+      "field": "cluster",
+      "expected": "danger",
+      "actual": "very"
+    },
+    {
+      "week": "2026-12-20",
+      "kind": "baseline",
       "field": "direction",
       "expected": "flat",
-      "actual": "down"
+      "actual": "up"
     }
   ]
 }

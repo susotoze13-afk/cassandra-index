@@ -39,7 +39,7 @@
     },
     "D1.2": {
       "covered": true,
-      "value": 0.33,
+      "value": 0.67,
       "regions": [
         "eu-north-europe",
         "baltic",
@@ -283,7 +283,7 @@
     },
     "D2.3": {
       "covered": true,
-      "value": 0.33,
+      "value": 0.67,
       "regions": [
         "ukraine-moldova",
         "eu-north-europe"
@@ -383,7 +383,7 @@
     },
     "D3.1": {
       "covered": true,
-      "value": 0.33,
+      "value": 0.67,
       "regions": [
         "middle-east",
         "south-caucasus",
@@ -518,7 +518,7 @@
     },
     "D3.5": {
       "covered": true,
-      "value": 0.33,
+      "value": 0.67,
       "regions": [
         "balkans",
         "eu-north-europe",
@@ -653,7 +653,7 @@
     },
     "D4.4": {
       "covered": true,
-      "value": 0.67,
+      "value": 1,
       "regions": [
         "middle-east",
         "south-asia"
@@ -719,7 +719,7 @@
     },
     "D4.6": {
       "covered": true,
-      "value": 0.33,
+      "value": 0.67,
       "regions": [
         "north-america",
         "middle-east",
@@ -786,7 +786,7 @@
     },
     "D5.2": {
       "covered": true,
-      "value": 0.33,
+      "value": 0.67,
       "regions": [
         "east-asia",
         "south-asia"
@@ -885,7 +885,7 @@
     },
     "D6.1": {
       "covered": true,
-      "value": 0.33,
+      "value": 0.67,
       "regions": [
         "ukraine-moldova",
         "russia-belarus",
@@ -952,7 +952,7 @@
     },
     "D6.3": {
       "covered": true,
-      "value": 0.33,
+      "value": 0.67,
       "regions": [
         "north-america",
         "eu-north-europe"
@@ -1017,7 +1017,7 @@
     },
     "D7.1": {
       "covered": true,
-      "value": 0.67,
+      "value": 1,
       "regions": [
         "baltic",
         "north-america",
@@ -1092,7 +1092,7 @@
     },
     "D7.3": {
       "covered": true,
-      "value": 0.67,
+      "value": 1,
       "regions": [
         "middle-east",
         "east-asia",
@@ -1126,7 +1126,7 @@
     },
     "D7.4": {
       "covered": true,
-      "value": 0.67,
+      "value": 0.33,
       "regions": [
         "middle-east",
         "south-asia"
@@ -1159,7 +1159,7 @@
     },
     "D8.1": {
       "covered": true,
-      "value": 0.33,
+      "value": 0.67,
       "regions": [
         "south-caucasus",
         "middle-east",
@@ -1359,7 +1359,7 @@
     },
     "D9.3": {
       "covered": true,
-      "value": 0.33,
+      "value": 0.67,
       "regions": [
         "middle-east",
         "south-asia"
