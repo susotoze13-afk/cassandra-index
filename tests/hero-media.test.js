@@ -144,6 +144,19 @@ test('css/styles.css: блок Hero media с токенами, 16/9 и reduced-m
   );
 });
 
+test('css/styles.css: .hero-media__poster и .hero-media__video имеют height: auto (атрибут height="1440" не растягивает блок)', () => {
+  const { block } = heroMediaCss();
+  for (const sel of ['.hero-media__video', '.hero-media__poster']) {
+    const rule = block.match(new RegExp(`\\${sel}\\s*\\{([^}]*)\\}`));
+    assert.ok(rule, `в блоке Hero media нет правила ${sel}`);
+    assert.match(
+      rule[1],
+      /(?:^|[;\s])height:\s*auto\s*(?:;|$)/,
+      `${sel} должен иметь height: auto: иначе HTML-атрибут height="1440" задаёт высоту 1440px`,
+    );
+  }
+});
+
 test('heroMediaAllowed: reduced motion запрещает запуск, иначе разрешает', async () => {
   const { heroMediaAllowed } = await import('../js/sections/hero-media.js');
   assert.equal(typeof heroMediaAllowed, 'function');

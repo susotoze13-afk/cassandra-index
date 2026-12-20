@@ -455,6 +455,7 @@ main {
   display: block;
   width: 100%;
   max-width: 100%;
+  height: auto;
   aspect-ratio: 16 / 9;
   object-fit: cover;
   pointer-events: none;
@@ -465,6 +466,7 @@ main {
   display: none;
   width: 100%;
   max-width: 100%;
+  height: auto;
   aspect-ratio: 16 / 9;
   object-fit: cover;
   pointer-events: none;

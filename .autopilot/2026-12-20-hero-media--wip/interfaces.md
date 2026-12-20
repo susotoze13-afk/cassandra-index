@@ -41,6 +41,7 @@
 - **i18n:** ключ `hero.media.caption` = «Макет оформления · числа иллюстративные».
 - **Деплой:** в `.github/workflows/deploy.yml` добавлена строка `cp -r velsvisual-output _site/`; строка `cp -r css js data _site/` не изменена.
 - **Побочный вывод `node build.js`:** `js/bundle.js` включает новый модуль; `js/bundle-privacy.js` и `?v=` в `privacy.html` обновлены автоматически (в `bundle-privacy` входит `js/i18n.js` с новым ключом). Это ожидаемо.
-- **Тесты:** `tests/hero-media.test.js` — 13 проверок; полный `node --test` — 1015/0.
+- **Тесты:** `tests/hero-media.test.js` — 14 проверок; полный `node --test` — 1016/0.
+- **F1 (ремонт ветки):** `.hero-media__poster` и `.hero-media__video` получили `height: auto` — при `prefers-reduced-motion: reduce` постер сохраняет 16:9 (высота `figure.hero-media` ≈ 649px при ширине 1080px) и не растягивается по HTML-атрибуту `height="1440"`; тест пинит `height: auto` у обоих селекторов.
 - **Уборка:** throwaway-прототип `prototype-hero.html` (создан ранее, не входил в репозиторий) убран из корня проекта в `C:\Users\1\oc-temp\opencode\ui-research-cassandra\prototype-hero.html`, чтобы не ломать `site-pages`/`blog`/`indices-audit` тесты.
 
