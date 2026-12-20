@@ -1,0 +1,86 @@
+{
+  "week": "2026-12-20",
+  "criteria": {
+    "D1.4": {
+      "basis": "«Актуальные боевые действия»: War in Ukraine: In Zaporizhzhia, 'we realize just how much the Russians want to destroy us'; 4 dead after Gaza buildings partially collapse, and more Mideast news.: атрибуция по странам на основе источников недели.",
+      "sources": [
+        "https://www.reuters.com/world/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say-20261217/",
+        "https://www.thestar.com.my/news/world/2026/12/10/hunger-monitor-says-eight-areas-in-south-sudan-face-risk-of-famine-in-april-july-2027"
+      ],
+      "countries": [
+        "RU",
+        "UA",
+        "US",
+        "CN",
+        "IR",
+        "IL",
+        "IN",
+        "PK",
+        "KP",
+        "KR",
+        "SA",
+        "TR"
+      ]
+    },
+    "D5.2": {
+      "basis": "«Кибероперации»: Cyberattack on Changi airport exposes data of 1.7 million passengers; LG halts global battery production after cyberattack, suspects a wider breach.: атрибуция по странам на основе источников недели.",
+      "sources": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+        "https://www.wsj.com/world/asia/china-concludes-military-exercises-encircling-taiwan-1041"
+      ],
+      "countries": [
+        "RU",
+        "UA",
+        "US",
+        "CN",
+        "IR",
+        "IL"
+      ]
+    },
+    "D7.2": {
+      "basis": "«Атаки за пределами театра»: Fresh fighting in DR Congo raises fears of civilian attacks after M23 launches new offensive; The 2027 Taiwan Question: Is China Moving Closer to Military Action?.: атрибуция по странам на основе источников недели.",
+      "sources": [
+        "https://www.wsj.com/world/asia/china-concludes-military-exercises-encircling-taiwan-1041",
+        "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-into-silo-as-kremlin-warns"
+      ],
+      "countries": [
+        "RU",
+        "UA",
+        "US",
+        "CN",
+        "IR",
+        "IL"
+      ]
+    },
+    "D3.3": {
+      "basis": "«Санкции и международно-правовые решения»: Why Economic Sanctions are just As Ugly As War; Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits.: атрибуция по странам на основе источников недели.",
+      "sources": [
+        "https://www.reuters.com/world/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say-20261217/",
+        "https://www.lemonde.fr/en/international/article/20261220/israeli-forces-kill-11-as-hamas-accuses-eisenkot-of-gaza-cea_1016_4.html"
+      ],
+      "countries": [
+        "RU",
+        "UA",
+        "US",
+        "CN",
+        "IR",
+        "IL"
+      ]
+    },
+    "D9.3": {
+      "basis": "«Транспорт и страхование»: Ports, gold and power: Inside the UAE’s expanding role in Africa; Reuters reports IDB approved $2.87bn Venezuela loan, but public record conflicts.: атрибуция по странам на основе источников недели.",
+      "sources": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+        "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-into-silo-as-kremlin-warns"
+      ],
+      "countries": [
+        "RU",
+        "UA",
+        "US",
+        "CN",
+        "IR",
+        "IL"
+      ]
+    }
+  }
+}

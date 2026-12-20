@@ -1,0 +1,2235 @@
+{
+  "week": "2026-12-20",
+  "params": "calc/params.js",
+  "criteria": {
+    "D1.1": {
+      "covered": true,
+      "value": 0.67,
+      "regions": [
+        "middle-east",
+        "baltic",
+        "east-asia",
+        "north-america"
+      ],
+      "sources": [
+        {
+          "url": "https://www.nytimes.com/2026/12/15/world/top-trump-advisers-split-on-russia-s-intentions-for-ukraine.html",
+          "date": "2026-12-15",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-19-2026",
+          "date": "2026-12-19",
+          "cluster": "C-registries",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.ohchr.org/en/news/20261215/independent-international-commission-of-inquiry-on-ukraine-1",
+          "date": "2026-12-15",
+          "cluster": "E-field-osint",
+          "type": "OSINT"
+        }
+      ],
+      "basis": "«Перемещения войск и военных колонн»: Iran war updates: US unveils new sanctions on Iran; France’s UN Ambassador Says Iran Has No Right To Control Hormuz, Backs Efforts For Just Peace In Ukraine.：Top Trump Advisers Split on Russia's Intentions for Ukraine; Russian Offensive Campaign Assessment, December 19, 2026 (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.nytimes.com/2026/12/15/world/top-trump-advisers-split-on-russia-s-intentions-for-ukraine.html",
+        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-19-2026"
+      ]
+    },
+    "D1.2": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "eu-north-europe",
+        "baltic",
+        "east-asia",
+        "north-america"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/09/north-korea-fires-possible-ballistic-missile-into-the-sea",
+          "date": "2026-12-09",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.world-nuclear-news.org/articles/zaporizhzhias-external-power-supply-restored",
+          "date": "2026-12-11",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-18-2026",
+          "date": "2026-12-18",
+          "cluster": "C-registries",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Учения необычного масштаба»: Readout of December 2026 U.S.-China Defense Policy Coordination Talks; Would Russia overrun the Baltic states in days? Two war games give opposite answers.：North Korea fires possible ballistic missile into the sea; Ukraine, Cuba and Venezuela: Prisoner releases bring hope at Christmas (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.aljazeera.com/news/2026/12/09/north-korea-fires-possible-ballistic-missile-into-the-sea"
+      ]
+    },
+    "D1.3": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "north-america",
+        "east-asia",
+        "ukraine-moldova",
+        "south-asia"
+      ],
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/zelenskiy-says-he-is-ready-to-step-aside-if-russia-stops-war-20261215/",
+          "date": "2026-12-15",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/world/china-stages-military-drills-around-taiwan-to-warn-external",
+          "date": "2026-12-15",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight",
+          "date": "2026-12-10",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Наращивание военной логистики»: Ukraine reports sixfold rise in interceptions of Russia’s Kh-101 missiles; Russia has begun attacking Ukraine with an upgraded Geran jet-powered drone-missile.：Zelenskiy says he is ready to step aside if Russia stops war; China stages military drills around Taiwan to warn external forces (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.reuters.com/world/zelenskiy-says-he-is-ready-to-step-aside-if-russia-stops-war-20261215/",
+        "https://www.pbs.org/newshour/world/china-stages-military-drills-around-taiwan-to-warn-external"
+      ]
+    },
+    "D1.4": {
+      "covered": true,
+      "regions": [
+        "ukraine-moldova",
+        "middle-east",
+        "africa",
+        "balkans"
+      ],
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say-20261217/",
+          "date": "2026-12-17",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.thestar.com.my/news/world/2026/12/10/hunger-monitor-says-eight-areas-in-south-sudan-face-risk-of-famine-in-april-july-2027",
+          "date": "2026-12-10",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.aa.com.tr/en/world/iran-says-4-oil-tankers-struck-mines-near-strait-of-hormuz/1012",
+          "date": "2026-12-17",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Актуальные боевые действия»: War in Ukraine: In Zaporizhzhia, 'we realize just how much the Russians want to destroy us'; 4 dead after Gaza buildings partially collapse, and more Mideast news.：Iran hits at least eight oil tankers in a day, sources say; Pakistan and India in diplomatic spat over border killing (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.reuters.com/world/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say-20261217/"
+      ],
+      "events": [
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    "D1.5": {
+      "covered": true,
+      "value": 0.67,
+      "regions": [
+        "east-asia",
+        "middle-east",
+        "russia-belarus",
+        "north-america"
+      ],
+      "sources": [
+        {
+          "url": "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-18-2026",
+          "date": "2026-12-18",
+          "cluster": "C-registries",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+          "date": "2026-12-14",
+          "cluster": "F-financial",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/15/world/top-trump-advisers-split-on-russia-s-intentions-for-ukraine.html",
+          "date": "2026-12-15",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Развёртывание стратегических систем»: North Korea fires ballistic missiles for second consecutive day; North Korea Fires Ballistic Missiles Into Sea for Second Straight Day.：Russian Offensive Campaign Assessment, December 18, 2026; UK says Russia almost certainly behind energy cyberattack (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-18-2026",
+        "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html"
+      ]
+    },
+    "D1.6": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "south-caucasus",
+        "central-asia",
+        "middle-east"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wsj.com/world/asia/china-concludes-military-exercises-encircling-taiwan-1041",
+          "date": "2026-12-15",
+          "cluster": "F-financial",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.timesofisrael.com/at-least-200-ship-attacks-in-hormuz-since-start-of-war/",
+          "date": "2026-12-14",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.france24.com/en/live-news/20261214-uk-accuses-russia-of-cyberattack-on-energy-sector",
+          "date": "2026-12-14",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Разведение сил»: Israel’s new leader offers Trump openings on Gaza, Iran diplomacy; Analysis-Israel's new leader offers Trump openings on Gaza, Iran diplomacy.：China Concludes Military Exercises Encircling Taiwan; At least 200 ship attacks in Hormuz since start of war (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.wsj.com/world/asia/china-concludes-military-exercises-encircling-taiwan-1041",
+        "https://www.timesofisrael.com/at-least-200-ship-attacks-in-hormuz-since-start-of-war/"
+      ]
+    },
+    "D2.1": {
+      "covered": true,
+      "value": 0.67,
+      "regions": [
+        "east-asia",
+        "middle-east",
+        "north-america"
+      ],
+      "sources": [
+        {
+          "url": "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-15-2026",
+          "date": "2026-12-15",
+          "cluster": "C-registries",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.ohchr.org/en/news/20261215/independent-international-commission-of-inquiry-on-ukraine-1",
+          "date": "2026-12-15",
+          "cluster": "E-field-osint",
+          "type": "OSINT"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/world/china-stages-military-drills-around-taiwan-to-warn-external",
+          "date": "2026-12-15",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Публичные ядерные угрозы»: The Growing Debate over Iran’s Withdrawal from the NPT; North Korea once again rejects abandoning nuclear weapons.：Russian Offensive Campaign Assessment, December 15, 2026; Independent International Commission of Inquiry on Ukraine — 15 December 2026 (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-15-2026",
+        "https://www.ohchr.org/en/news/20261215/independent-international-commission-of-inquiry-on-ukraine-1"
+      ]
+    },
+    "D2.2": {
+      "covered": true,
+      "value": 0.67,
+      "regions": [
+        "east-asia",
+        "middle-east",
+        "north-america"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
+          "date": "2026-12-20",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.thestar.com.my/news/world/2026/12/10/hunger-monitor-says-eight-areas-in-south-sudan-face-risk-of-famine-in-april-july-2027",
+          "date": "2026-12-10",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-18-2026",
+          "date": "2026-12-18",
+          "cluster": "C-registries",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Смена доктрины и договоров»: North Korea's nuclear arsenal close to 100: IAEA chief; Could Saudi Arabia Build a Nuclear Bomb? Trump's Deal Clears Key Senate Hurdle.：Pakistan and India summon diplomats over border incident; Pakistan and India in diplomatic spat over border killing (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident"
+      ]
+    },
+    "D2.3": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "ukraine-moldova",
+        "eu-north-europe"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/09/north-korea-fires-possible-ballistic-missile-into-the-sea",
+          "date": "2026-12-09",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-into-silo-as-kremlin-warns",
+          "date": "2026-12-17",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://indianexpress.com/article/world/global-conflicts-2026-year-ender-iran-ukraine-sudan-strait-of-hormuz-indian-seafarers-11000052/",
+          "date": "2026-12-13",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Технические ядерные сигналы»: Foreign media on Kazakhstan: Kazakhstan backs civilian protection declaration in Jordan; construction of 1st nuclear plant to begin in summe; Nuclear ban treaty declaration condemns attacks on nuclear power plants.：North Korea fires possible ballistic missile into the sea; Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.aljazeera.com/news/2026/12/09/north-korea-fires-possible-ballistic-missile-into-the-sea",
+        "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-into-silo-as-kremlin-warns"
+      ]
+    },
+    "D2.4": {
+      "covered": true,
+      "value": 0.67,
+      "regions": [
+        "east-asia",
+        "russia-belarus",
+        "ukraine-moldova"
+      ],
+      "sources": [
+        {
+          "url": "https://www.thestar.com.my/news/world/2026/12/10/hunger-monitor-says-eight-areas-in-south-sudan-face-risk-of-famine-in-april-july-2027",
+          "date": "2026-12-10",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://koreajoongangdaily.joins.com/2026/12/16/1020.html",
+          "date": "2026-12-16",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.brookings.edu/articles/initial-thoughts-on-the-north-korean-missile-test/",
+          "date": "2026-12-16",
+          "cluster": "C-registries",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Повышение готовности ядерных сил»: North Korea fires multiple ballistic missiles: Seoul; Friday, December 11. Russia’s War On Ukraine: News And Information From Ukraine.：Pakistan and India in diplomatic spat over border killing; North Korea fires ballistic missile toward East Sea (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://koreajoongangdaily.joins.com/2026/12/16/1020.html"
+      ]
+    },
+    "D2.5": {
+      "covered": true,
+      "value": 0.67,
+      "regions": [
+        "middle-east",
+        "north-america",
+        "east-asia"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aa.com.tr/en/world/iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines/1013",
+          "date": "2026-12-18",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.timesofisrael.com/at-least-200-ship-attacks-in-hormuz-since-start-of-war/",
+          "date": "2026-12-14",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.thestar.com.my/news/world/2026/12/10/hunger-monitor-says-eight-areas-in-south-sudan-face-risk-of-famine-in-april-july-2027",
+          "date": "2026-12-10",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Отход от ядерной риторики»: Russia-Ukraine War Persists Despite Nearly Two Years Of U.S.-Led Talks; Putin claims Ukraine conquests as CIA chief says ‘Russia’s not doing well’.：Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz; At least 200 ship attacks in Hormuz since start of war (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.aa.com.tr/en/world/iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines/1013",
+        "https://www.timesofisrael.com/at-least-200-ship-attacks-in-hormuz-since-start-of-war/"
+      ]
+    },
+    "D3.1": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "middle-east",
+        "south-caucasus",
+        "ukraine-moldova"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight",
+          "date": "2026-12-10",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.wsj.com/world/asia/china-concludes-military-exercises-encircling-taiwan-1041",
+          "date": "2026-12-15",
+          "cluster": "F-financial",
+          "type": "secondary"
+        },
+        {
+          "url": "https://mil.in.ua/en/news/russia-has-nuclear-satellite-ready-for-launch-by-end-of-2026/",
+          "date": "2026-12-17",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Разрыв дипломатических отношений»: Inside Israel’s diplomatic reset: Eisenkot government looks to rebuild US ties, reshape Middle East alliances; Trump invites Israel’s Eisenkot to the White House as both sides seek to mend ties.：Iran says 4 oil tankers hit by explosions, catch fire near Strait of Hormuz; China Concludes Military Exercises Encircling Taiwan (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.wsj.com/world/asia/china-concludes-military-exercises-encircling-taiwan-1041"
+      ]
+    },
+    "D3.2": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "africa",
+        "east-asia",
+        "middle-east"
+      ],
+      "sources": [
+        {
+          "url": "https://indianexpress.com/article/world/global-conflicts-2026-year-ender-iran-ukraine-sudan-strait-of-hormuz-indian-seafarers-11000052/",
+          "date": "2026-12-13",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-18-2026",
+          "date": "2026-12-18",
+          "cluster": "C-registries",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-chris",
+          "date": "2026-12-14",
+          "cluster": "F-financial",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Ультиматумы»: China’s Confidence It Can Take Taiwan Is Growing, Top U.S. Commander In The Pacific Warns; North Korea's Back-To-Back Missile Tests Raise Tensions, Japan Warns Ships After Fresh Launch.：Inside Iran's front line in the battle for the Strait of Hormuz; Russian Offensive Campaign Assessment, December 18, 2026 (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-18-2026"
+      ]
+    },
+    "D3.3": {
+      "covered": true,
+      "value": 0.67,
+      "regions": [
+        "middle-east",
+        "north-america",
+        "eu-north-europe"
+      ],
+      "sources": [
+        {
+          "url": "https://www.reuters.com/world/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say-20261217/",
+          "date": "2026-12-17",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.lemonde.fr/en/international/article/20261220/israeli-forces-kill-11-as-hamas-accuses-eisenkot-of-gaza-cea_1016_4.html",
+          "date": "2026-12-20",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+          "date": "2026-12-13",
+          "cluster": "C-registries",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Санкции и международно-правовые решения»: Why Economic Sanctions are just As Ugly As War; Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits.：Iran hits at least eight oil tankers in a day, sources say; Israeli forces kill 11 as Hamas accuses Eisenkot of Gaza ceasefire disregard (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.reuters.com/world/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say-20261217/",
+        "https://www.lemonde.fr/en/international/article/20261220/israeli-forces-kill-11-as-hamas-accuses-eisenkot-of-gaza-cea_1016_4.html"
+      ]
+    },
+    "D3.4": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "south-caucasus",
+        "central-asia",
+        "middle-east",
+        "north-america"
+      ],
+      "sources": [
+        {
+          "url": "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-15-2026",
+          "date": "2026-12-15",
+          "cluster": "C-registries",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/09/north-korea-fires-possible-ballistic-missile-into-the-sea",
+          "date": "2026-12-09",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.thestar.com.my/news/world/2026/12/10/hunger-monitor-says-eight-areas-in-south-sudan-face-risk-of-famine-in-april-july-2027",
+          "date": "2026-12-10",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Переговоры и посредничество»: Trump to host leaders of Azerbaijan, Armenia, Kazakhstan and Uzbekistan on December 15; Trump to host leaders of Armenia, Azerbaijan, Kazakhstan and Uzbekistan for multilateral TRIPP signing ceremony.：Russian Offensive Campaign Assessment, December 15, 2026; North Korea fires possible ballistic missile into the sea (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-15-2026",
+        "https://www.aljazeera.com/news/2026/12/09/north-korea-fires-possible-ballistic-missile-into-the-sea"
+      ]
+    },
+    "D3.5": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "balkans",
+        "eu-north-europe",
+        "ukraine-moldova"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aerotime.aero/articles/north-korea-ballistic-missile-launches-december-2026",
+          "date": "2026-12-13",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.theguardian.com/world/20261214/uk-accuses-russia-of-launching-major-cyber-attack-on-energy",
+          "date": "2026-12-14",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.france24.com/en/live-news/20261214-uk-accuses-russia-of-cyberattack-on-energy-sector",
+          "date": "2026-12-14",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Гуманитарные договорённости»: ANALYSIS - Anti-government protests make Albania's EU bid a three-party cause; Brazil Unions to Protest High Interest Rates.：Army tests new US tanks in drills; UK accuses Russia of launching major cyber-attack on energy sector (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.theguardian.com/world/20261214/uk-accuses-russia-of-launching-major-cyber-attack-on-energy"
+      ]
+    },
+    "D4.1": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "north-america",
+        "middle-east",
+        "eu-north-europe"
+      ],
+      "sources": [
+        {
+          "url": "https://news.un.org/en/story/2026/12/1035",
+          "date": "2026-12-18",
+          "cluster": "E-field-osint",
+          "type": "OSINT"
+        },
+        {
+          "url": "https://www.theguardian.com/world/20261214/uk-accuses-russia-of-launching-major-cyber-attack-on-energy",
+          "date": "2026-12-14",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+          "date": "2026-12-12",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Новые санкции и контрсанкции»: Israeli parliament set to vote on Eisenkot coalition government, and other Mideast news; In the Middle East, leaders watch what a new Israeli government could mean for them.：Security Council LIVE: From Golan to Gaza, Middle East remains on edge; UK accuses Russia of launching major cyber-attack on energy sector (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://news.un.org/en/story/2026/12/1035",
+        "https://www.theguardian.com/world/20261214/uk-accuses-russia-of-launching-major-cyber-attack-on-energy"
+      ]
+    },
+    "D4.2": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "north-america",
+        "eu-north-europe",
+        "ukraine-moldova"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aa.com.tr/en/world/iran-says-4-oil-tankers-struck-mines-near-strait-of-hormuz/1012",
+          "date": "2026-12-17",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-18-2026",
+          "date": "2026-12-18",
+          "cluster": "C-registries",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.france24.com/en/live-news/20261214-uk-accuses-russia-of-cyberattack-on-energy-sector",
+          "date": "2026-12-14",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Военные расходы»: North Korea says it will keep nuclear weapons ‘under any circumstances’; UK Soldiers on Russia’s Border Build NATO’s First Line of Defense.：Iran says 4 oil tankers struck mines near Strait of Hormuz; Russian Offensive Campaign Assessment, December 18, 2026 (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.aa.com.tr/en/world/iran-says-4-oil-tankers-struck-mines-near-strait-of-hormuz/1012",
+        "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-18-2026"
+      ]
+    },
+    "D4.3": {
+      "covered": true,
+      "value": 0.67,
+      "regions": [
+        "middle-east",
+        "eu-north-europe",
+        "south-asia"
+      ],
+      "sources": [
+        {
+          "url": "https://www.timesofisrael.com/at-least-200-ship-attacks-in-hormuz-since-start-of-war/",
+          "date": "2026-12-14",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.france24.com/en/live-news/20261214-uk-accuses-russia-of-cyberattack-on-energy-sector",
+          "date": "2026-12-14",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://mil.in.ua/en/news/russia-has-nuclear-satellite-ready-for-launch-by-end-of-2026/",
+          "date": "2026-12-17",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Разрыв цепочек поставок»: Red Sea Rising: The Houthi Challenge to Saudi Arabia, the Gulf, and Global Shipping; New Direct India–Jeddah Shipping Services Announced Amid Rising Red Sea Port Threats.：At least 200 ship attacks in Hormuz since start of war; UK accuses Russia of cyberattack on energy sector (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.timesofisrael.com/at-least-200-ship-attacks-in-hormuz-since-start-of-war/",
+        "https://www.france24.com/en/live-news/20261214-uk-accuses-russia-of-cyberattack-on-energy-sector"
+      ]
+    },
+    "D4.4": {
+      "covered": true,
+      "value": 0.67,
+      "regions": [
+        "middle-east",
+        "south-asia"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/world/20261214/uk-accuses-russia-of-launching-major-cyber-attack-on-energy",
+          "date": "2026-12-14",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.straitstimes.com/asia/east-asia/north-korea-says-it-will-keep-nuclear-weapons-under-any-circumstances",
+          "date": "2026-12-13",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-1015",
+          "date": "2026-12-19",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Конфискации и блокировка торговли»: Ethiopia reportedly seeks US, European support for Red Sea access talks with Eritrea; Ethiopia seeks negotiations with Eritrea over Red Sea access, alleged diplomatic letter reveals.：UK accuses Russia of launching major cyber-attack on energy sector; US-Iran war: Strait of Hormuz tensions rise as tanker attacks fuel regional concerns (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.theguardian.com/world/20261214/uk-accuses-russia-of-launching-major-cyber-attack-on-energy"
+      ]
+    },
+    "D4.5": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "north-america",
+        "central-asia",
+        "eu-north-europe"
+      ],
+      "sources": [
+        {
+          "url": "https://asiatimes.com/2026/12/sentinel-icbm-cost-surge-tests-deterrence-in-tripolar-nuclea/",
+          "date": "2026-12-18",
+          "cluster": "F-financial",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.theguardian.com/world/20261214/uk-accuses-russia-of-launching-major-cyber-attack-on-energy",
+          "date": "2026-12-14",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.hindustantimes.com/ht-explainers/us-iran-war-2026-trump-strategy-blockade-2027-outlook-101796644255402.html",
+          "date": "2026-12-13",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Снятие экономических ограничений»: Azerbaijan's G20 invitation highlights South Caucasus' strategic importance - professor of King’s College London; Trump To Join Armenia, Azerbaijan, Central Asian Leaders For Peace Declaration Signing At G20 Summit.：Sentinel ICBM cost surge tests deterrence in tripolar nuclear era; UK accuses Russia of launching major cyber-attack on energy sector (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://asiatimes.com/2026/12/sentinel-icbm-cost-surge-tests-deterrence-in-tripolar-nuclea/",
+        "https://www.theguardian.com/world/20261214/uk-accuses-russia-of-launching-major-cyber-attack-on-energy"
+      ]
+    },
+    "D4.6": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "north-america",
+        "middle-east",
+        "eu-north-europe"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ohchr.org/en/news/20261215/independent-international-commission-of-inquiry-on-ukraine-1",
+          "date": "2026-12-15",
+          "cluster": "E-field-osint",
+          "type": "OSINT"
+        },
+        {
+          "url": "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-18-2026",
+          "date": "2026-12-18",
+          "cluster": "C-registries",
+          "type": "secondary"
+        },
+        {
+          "url": "https://apnews.com/article/korea-south-north-launch-projectile-65dd6b7732aff84d1dcbe4ee7421bd8f",
+          "date": "2026-12-10",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Стресс на финансовых и сырьевых рынках»: Crude Oil Prices Fall Globally, 12 Dec 2026 — CMB News; Why Is Brent Oil Down Today? December 11, 2026 — 6% Drop and Next-Session Outlook.：Independent International Commission of Inquiry on Ukraine — 15 December 2026; Russian Offensive Campaign Assessment, December 18, 2026 (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.ohchr.org/en/news/20261215/independent-international-commission-of-inquiry-on-ukraine-1",
+        "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-18-2026"
+      ]
+    },
+    "D5.1": {
+      "covered": true,
+      "value": 0.67,
+      "regions": [
+        "north-america",
+        "eu-north-europe",
+        "baltic"
+      ],
+      "sources": [
+        {
+          "url": "https://www.eadaily.com/en/news/2026/12/11/drone-hell-and-a-bridgehead-beyond-narva-how-western-experts-lost-estonia-to-russia",
+          "date": "2026-12-11",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-19-2026",
+          "date": "2026-12-19",
+          "cluster": "C-registries",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.theguardian.com/world/20261214/uk-accuses-russia-of-launching-major-cyber-attack-on-energy",
+          "date": "2026-12-14",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Эскалация военной риторики»: AI cyberattack could paralyse Britain in seven minutes, MoD technology chief warns; In Next 60 Days AI-Related Cyberattack Could Hit Critical Infrastructure, Microsoft's Brad Smith Warns: 'We're Living on Borrowed Time,' as .：India Strikes Pakistan Over Kashmir Killings, Raising Fears of War; Russian Offensive Campaign Assessment, December 19, 2026 (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-19-2026"
+      ]
+    },
+    "D5.2": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "east-asia",
+        "south-asia"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+          "date": "2026-12-12",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.wsj.com/world/asia/china-concludes-military-exercises-encircling-taiwan-1041",
+          "date": "2026-12-15",
+          "cluster": "F-financial",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.theguardian.com/world/20261214/uk-accuses-russia-of-launching-major-cyber-attack-on-energy",
+          "date": "2026-12-14",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Кибероперации»: Cyberattack on Changi airport exposes data of 1.7 million passengers; LG halts global battery production after cyberattack, suspects a wider breach.：Putin hails Russia's test launch of most powerful missile in the world; China Concludes Military Exercises Encircling Taiwan (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.wsj.com/world/asia/china-concludes-military-exercises-encircling-taiwan-1041"
+      ]
+    },
+    "D5.3": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "eu-north-europe",
+        "baltic",
+        "north-america"
+      ],
+      "sources": [
+        {
+          "url": "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-18-2026",
+          "date": "2026-12-18",
+          "cluster": "C-registries",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-chris",
+          "date": "2026-12-14",
+          "cluster": "F-financial",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.world-nuclear-news.org/articles/zaporizhzhias-external-power-supply-restored",
+          "date": "2026-12-11",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Дезинформационные кампании»: France and Baltics team up to counter Russia's increasingly gonzo hybrid efforts; Israel's New PM Gadi Eisenkot Faces Gaza War On Day One, Plans IDF Expansion.：Russian Offensive Campaign Assessment, December 18, 2026; Russia Agrees to Another Holiday Ceasefire on Catholic Christmas (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-18-2026",
+        "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-chris"
+      ]
+    },
+    "D5.4": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "east-asia",
+        "baltic"
+      ],
+      "sources": [
+        {
+          "url": "https://www.eadaily.com/en/news/2026/12/11/drone-hell-and-a-bridgehead-beyond-narva-how-western-experts-lost-estonia-to-russia",
+          "date": "2026-12-11",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight",
+          "date": "2026-12-10",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.reuters.com/world/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say-20261217/",
+          "date": "2026-12-17",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Снижение пропаганды»: China-Taiwan Update, December 8, 2026: Cyberespionage, Philippine Sea Confrontation and New Drones; Australia's December cyber incidents: key learnings for OT/CPS operators.：India Strikes Pakistan Over Kashmir Killings, Raising Fears of War; Iran says 4 oil tankers hit by explosions, catch fire near Strait of Hormuz (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.eadaily.com/en/news/2026/12/11/drone-hell-and-a-bridgehead-beyond-narva-how-western-experts-lost-estonia-to-russia",
+        "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight"
+      ]
+    },
+    "D6.1": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "ukraine-moldova",
+        "russia-belarus",
+        "east-asia"
+      ],
+      "sources": [
+        {
+          "url": "https://www.france24.com/en/live-news/20261214-uk-accuses-russia-of-cyberattack-on-energy-sector",
+          "date": "2026-12-14",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.theguardian.com/world/20261214/uk-accuses-russia-of-launching-major-cyber-attack-on-energy",
+          "date": "2026-12-14",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.crisisgroup.org/global-conflict-tracker",
+          "date": "2026-12-14",
+          "cluster": "C-registries",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Военное положение и мобилизация»: Trump embraces new Israeli leadership after growing tired of Netanyahu; A world at war: From Iran to Ukraine, the conflicts that shaped 2026 | Interactive.：UK accuses Russia of cyberattack on energy sector; UK accuses Russia of launching major cyber-attack on energy sector (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.france24.com/en/live-news/20261214-uk-accuses-russia-of-cyberattack-on-energy-sector",
+        "https://www.theguardian.com/world/20261214/uk-accuses-russia-of-launching-major-cyber-attack-on-energy"
+      ]
+    },
+    "D6.2": {
+      "covered": true,
+      "value": 0.2,
+      "regions": [
+        "south-asia",
+        "north-america"
+      ],
+      "sources": [
+        {
+          "url": "https://www.france24.com/en/live-news/20261214-uk-accuses-russia-of-cyberattack-on-energy-sector",
+          "date": "2026-12-14",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://news.un.org/en/story/2026/12/1035",
+          "date": "2026-12-18",
+          "cluster": "E-field-osint",
+          "type": "OSINT"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+          "date": "2026-12-14",
+          "cluster": "F-financial",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Эвакуация населения»: AAPI Presents $60,000 for Nepal Flood Relief; Haiti evacuates thousands from city near capital as forces battle gangs.：UK accuses Russia of cyberattack on energy sector; Security Council LIVE: From Golan to Gaza, Middle East remains on edge (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.france24.com/en/live-news/20261214-uk-accuses-russia-of-cyberattack-on-energy-sector",
+        "https://news.un.org/en/story/2026/12/1035"
+      ]
+    },
+    "D6.3": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "north-america",
+        "eu-north-europe"
+      ],
+      "sources": [
+        {
+          "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+          "date": "2026-12-13",
+          "cluster": "F-financial",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/09/north-korea-fires-possible-ballistic-missile-into-the-sea",
+          "date": "2026-12-09",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.straitstimes.com/asia/east-asia/north-korea-says-it-will-keep-nuclear-weapons-under-any-circumstances",
+          "date": "2026-12-13",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Военная переориентация экономики»: US-Iran war, at 2026-end: Trump’s wait-and-watch strategy and the year ahead; Year-Ender 2026: From US-Iran War To Ukraine And Gaza, Why Global Peace Remains Elusive.：Oil prices spike as Hormuz tanker attacks disrupt global shipping; North Korea fires possible ballistic missile into the sea (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.aljazeera.com/news/2026/12/09/north-korea-fires-possible-ballistic-missile-into-the-sea"
+      ]
+    },
+    "D6.4": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "balkans",
+        "eu-north-europe"
+      ],
+      "sources": [
+        {
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-19-2026",
+          "date": "2026-12-19",
+          "cluster": "C-registries",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.nytimes.com/2026/12/15/world/top-trump-advisers-split-on-russia-s-intentions-for-ukraine.html",
+          "date": "2026-12-15",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/world/china-stages-military-drills-around-taiwan-to-warn-external",
+          "date": "2026-12-15",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Отмена мобилизационных мер»: Serbia Factory Blasts: Death Toll Rises to 11, More Than 1,600 Injured; China flexes military muscle at Zhuhai air show as US rivalry intensifies.：Russian Offensive Campaign Assessment, December 19, 2026; Top Trump Advisers Split on Russia's Intentions for Ukraine (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-19-2026",
+        "https://www.nytimes.com/2026/12/15/world/top-trump-advisers-split-on-russia-s-intentions-for-ukraine.html"
+      ]
+    },
+    "D7.1": {
+      "covered": true,
+      "value": 0.67,
+      "regions": [
+        "baltic",
+        "north-america",
+        "east-asia",
+        "middle-east"
+      ],
+      "sources": [
+        {
+          "url": "https://koreajoongangdaily.joins.com/2026/12/16/1020.html",
+          "date": "2026-12-16",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-15-2026",
+          "date": "2026-12-15",
+          "cluster": "C-registries",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.aa.com.tr/en/world/iran-says-4-oil-tankers-struck-mines-near-strait-of-hormuz/1012",
+          "date": "2026-12-17",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Вовлечение новых государств»: Turkey revives military pact with Serbia despite warnings over Kosovo and Bosnia; China’s Aircraft Carrier Liaoning Sets New Record With 60-Day Deployment, Expanding Far Seas Operational Capabilities.：North Korea fires ballistic missile toward East Sea; Russian Offensive Campaign Assessment, December 15, 2026 (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://koreajoongangdaily.joins.com/2026/12/16/1020.html",
+        "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-15-2026"
+      ]
+    },
+    "D7.2": {
+      "covered": true,
+      "regions": [
+        "ukraine-moldova",
+        "middle-east",
+        "africa",
+        "balkans"
+      ],
+      "sources": [
+        {
+          "url": "https://www.wsj.com/world/asia/china-concludes-military-exercises-encircling-taiwan-1041",
+          "date": "2026-12-15",
+          "cluster": "F-financial",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-into-silo-as-kremlin-warns",
+          "date": "2026-12-17",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight",
+          "date": "2026-12-10",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Атаки за пределами театра»: Fresh fighting in DR Congo raises fears of civilian attacks after M23 launches new offensive; The 2027 Taiwan Question: Is China Moving Closer to Military Action?.：China Concludes Military Exercises Encircling Taiwan; Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.wsj.com/world/asia/china-concludes-military-exercises-encircling-taiwan-1041",
+        "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-into-silo-as-kremlin-warns"
+      ],
+      "events": [
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    "D7.3": {
+      "covered": true,
+      "value": 0.67,
+      "regions": [
+        "middle-east",
+        "east-asia",
+        "baltic"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
+          "date": "2026-12-20",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.aa.com.tr/en/world/iran-says-4-oil-tankers-struck-mines-near-strait-of-hormuz/1012",
+          "date": "2026-12-17",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.theguardian.com/world/20261214/uk-accuses-russia-of-launching-major-cyber-attack-on-energy",
+          "date": "2026-12-14",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Новые фронты»: Sudan alerts U.N. rights chief to RSF troop buildup on Ethiopian border; US Urges Ethiopia and Eritrea to Begin Border Demarcation on 26th Anniversary of Algiers Peace Agreement.：Pakistan and India summon diplomats over border incident; Iran says 4 oil tankers struck mines near Strait of Hormuz (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
+        "https://www.aa.com.tr/en/world/iran-says-4-oil-tankers-struck-mines-near-strait-of-hormuz/1012"
+      ]
+    },
+    "D7.4": {
+      "covered": true,
+      "value": 0.67,
+      "regions": [
+        "middle-east",
+        "south-asia"
+      ],
+      "sources": [
+        {
+          "url": "https://www.ohchr.org/en/news/20261215/independent-international-commission-of-inquiry-on-ukraine-1",
+          "date": "2026-12-15",
+          "cluster": "E-field-osint",
+          "type": "OSINT"
+        },
+        {
+          "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-19-2026",
+          "date": "2026-12-19",
+          "cluster": "C-registries",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-chris",
+          "date": "2026-12-14",
+          "cluster": "F-financial",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Выход третьих сторон»: U.S. Company Kratos and Taiwan Advance Affordable Mass Deterrence With Mighty Hornet IV Attack Drone.; Korean Peninsula Update, December 9, 2026.：Independent International Commission of Inquiry on Ukraine — 15 December 2026; Russian Offensive Campaign Assessment, December 19, 2026 (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.ohchr.org/en/news/20261215/independent-international-commission-of-inquiry-on-ukraine-1",
+        "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-19-2026"
+      ]
+    },
+    "D8.1": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "south-caucasus",
+        "middle-east",
+        "ukraine-moldova"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-chris",
+          "date": "2026-12-14",
+          "cluster": "F-financial",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/09/north-korea-fires-possible-ballistic-missile-into-the-sea",
+          "date": "2026-12-09",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.reuters.com/world/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say-20261217/",
+          "date": "2026-12-17",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Прекращение огня»: Azerbaijan’s Peace Mission: The Rising Star Of The South Caucasus – OpEd; Pashinyan says Armenia-Azerbaijan peace opens new chapter.：Russia Agrees to Another Holiday Ceasefire on Catholic Christmas; North Korea fires possible ballistic missile into the sea (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-chris",
+        "https://www.aljazeera.com/news/2026/12/09/north-korea-fires-possible-ballistic-missile-into-the-sea"
+      ]
+    },
+    "D8.2": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "middle-east",
+        "north-america",
+        "ukraine-moldova"
+      ],
+      "sources": [
+        {
+          "url": "https://www.thestar.com.my/news/world/2026/12/10/hunger-monitor-says-eight-areas-in-south-sudan-face-risk-of-famine-in-april-july-2027",
+          "date": "2026-12-10",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/world/china-stages-military-drills-around-taiwan-to-warn-external",
+          "date": "2026-12-15",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-18-2026",
+          "date": "2026-12-18",
+          "cluster": "C-registries",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Мирные договорённости»: North Korea Fires Missiles As South Korea Sounds Alarm: Why Kim Jong Un Is Defying Trump; North Korea resumes missile tests, days after leader Kim’s visit to China.：Pakistan and India in diplomatic spat over border killing; China stages military drills around Taiwan to warn external forces (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.pbs.org/newshour/world/china-stages-military-drills-around-taiwan-to-warn-external"
+      ]
+    },
+    "D8.3": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "africa",
+        "middle-east",
+        "eu-north-europe"
+      ],
+      "sources": [
+        {
+          "url": "https://www.theguardian.com/world/20261214/uk-accuses-russia-of-launching-major-cyber-attack-on-energy",
+          "date": "2026-12-14",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.pbs.org/newshour/world/china-stages-military-drills-around-taiwan-to-warn-external",
+          "date": "2026-12-15",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+          "date": "2026-12-12",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Наблюдение и верификация»: Conflict, hunger overshadow International Human Rights Day across Africa; Hunger monitor says eight areas in South Sudan face risk of famine in April-July 2027.：UK accuses Russia of launching major cyber-attack on energy sector; China stages military drills around Taiwan to warn external forces (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.theguardian.com/world/20261214/uk-accuses-russia-of-launching-major-cyber-attack-on-energy",
+        "https://www.pbs.org/newshour/world/china-stages-military-drills-around-taiwan-to-warn-external"
+      ]
+    },
+    "D8.4": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "east-asia",
+        "north-america"
+      ],
+      "sources": [
+        {
+          "url": "https://www.euronews.com/2026/12/14/uk-blames-russia-s-fsb-for-first-known-state-cyberattack-on",
+          "date": "2026-12-14",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.france24.com/en/live-news/20261214-uk-accuses-russia-of-cyberattack-on-energy-sector",
+          "date": "2026-12-14",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.reuters.com/world/zelenskiy-says-he-is-ready-to-step-aside-if-russia-stops-war-20261215/",
+          "date": "2026-12-15",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Снижение интенсивности событий»: Gjinali: Kosovo should use Serbia's new reality to recover strategic dialogue with the US; North Korea's First Nuclear-Powered Submarine Resembles Soviet Delta-Class Design, But Carries Just 10 Missiles.：UK blames Russia's FSB for first known state cyberattack on its energy sector; UK accuses Russia of cyberattack on energy sector (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.euronews.com/2026/12/14/uk-blames-russia-s-fsb-for-first-known-state-cyberattack-on",
+        "https://www.france24.com/en/live-news/20261214-uk-accuses-russia-of-cyberattack-on-energy-sector"
+      ]
+    },
+    "D9.1": {
+      "covered": true,
+      "value": 0.67,
+      "regions": [
+        "africa",
+        "middle-east",
+        "ukraine-moldova"
+      ],
+      "sources": [
+        {
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-chris",
+          "date": "2026-12-14",
+          "cluster": "F-financial",
+          "type": "secondary"
+        },
+        {
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+          "date": "2026-12-13",
+          "cluster": "C-registries",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+          "date": "2026-12-14",
+          "cluster": "F-financial",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Медицинская подготовка»: Myanmar's Opium Nightmare: War, Hunger Fuel 21-Year High In Poppy Cultivation, Reveals UN Report; DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence.：Russia Agrees to Another Holiday Ceasefire on Catholic Christmas; North Korea Tests Cruise Missiles with Cluster Munitions (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-chris"
+      ]
+    },
+    "D9.2": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "north-america",
+        "middle-east",
+        "africa"
+      ],
+      "sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+          "date": "2026-12-14",
+          "cluster": "F-financial",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.eadaily.com/en/news/2026/12/11/drone-hell-and-a-bridgehead-beyond-narva-how-western-experts-lost-estonia-to-russia",
+          "date": "2026-12-11",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-18-2026",
+          "date": "2026-12-18",
+          "cluster": "C-registries",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Финансовая изоляция»: ING forecasts Brent crude oil decline to $77, European gas drop to €48 in 2027; FII sell Rs 1,500 crore worth of Indian shares last week. Will falling oil prices offer a year-end reprieve?.：UK says Russia almost certainly behind energy cyberattack; India Strikes Pakistan Over Kashmir Killings, Raising Fears of War (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html"
+      ]
+    },
+    "D9.3": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "middle-east",
+        "south-asia"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+          "date": "2026-12-12",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-into-silo-as-kremlin-warns",
+          "date": "2026-12-17",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.brookings.edu/articles/initial-thoughts-on-the-north-korean-missile-test/",
+          "date": "2026-12-16",
+          "cluster": "C-registries",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Транспорт и страхование»: Ports, gold and power: Inside the UAE’s expanding role in Africa; Reuters reports IDB approved $2.87bn Venezuela loan, but public record conflicts.：Putin hails Russia's test launch of most powerful missile in the world; Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-into-silo-as-kremlin-warns"
+      ]
+    },
+    "D9.4": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "ukraine-moldova",
+        "eu-north-europe"
+      ],
+      "sources": [
+        {
+          "url": "https://koreajoongangdaily.joins.com/2026/12/16/1020.html",
+          "date": "2026-12-16",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-into-silo-as-kremlin-warns",
+          "date": "2026-12-17",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://apnews.com/article/eisenkot-knesset-israel-netanyahu-gaza-iran-hamas-98f50807e9e2bd59c347516d4854ce88",
+          "date": "2026-12-13",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-18-2026",
+          "date": "2026-12-18",
+          "cluster": "C-registries",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Стратегическое накопление»: ‘Extremely Vulnerable’: Zaporizhzhia Nuclear Plant in Occupied Ukraine Loses Power Again; Africa Intelligence Brief — Tuesday, December 8, 2026.：North Korea fires ballistic missile toward East Sea; Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://koreajoongangdaily.joins.com/2026/12/16/1020.html",
+        "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-into-silo-as-kremlin-warns"
+      ]
+    },
+    "D9.5": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "russia-belarus",
+        "ukraine-moldova"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aerotime.aero/articles/north-korea-ballistic-missile-launches-december-2026",
+          "date": "2026-12-13",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.aa.com.tr/en/world/iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines/1013",
+          "date": "2026-12-18",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.theguardian.com/world/20261214/uk-accuses-russia-of-launching-major-cyber-attack-on-energy",
+          "date": "2026-12-14",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Кадровые и мобилизационные меры»: Central African Republic confronts Sudan war fallout; Trump to Meet with Leaders of Armenia and Azerbaijan in Miami.：Army tests new US tanks in drills; Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.aa.com.tr/en/world/iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines/1013"
+      ]
+    },
+    "D9.6a": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "east-asia",
+        "middle-east"
+      ],
+      "sources": [
+        {
+          "url": "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-into-silo-as-kremlin-warns",
+          "date": "2026-12-17",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.timesofisrael.com/at-least-200-ship-attacks-in-hormuz-since-start-of-war/",
+          "date": "2026-12-14",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://asiatimes.com/2026/12/sentinel-icbm-cost-surge-tests-deterrence-in-tripolar-nuclea/",
+          "date": "2026-12-18",
+          "cluster": "F-financial",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Информационный суверенитет»: Trump to receive leaders of Azerbaijan, Armenia, Kazakhstan and Uzbekistan, documents to be signed; What The U.S.-Azerbaijan Charter Means For Russia And Ukraine.：Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed; At least 200 ship attacks in Hormuz since start of war (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-into-silo-as-kremlin-warns",
+        "https://www.timesofisrael.com/at-least-200-ship-attacks-in-hormuz-since-start-of-war/"
+      ]
+    },
+    "D9.6b": {
+      "covered": true,
+      "value": 0.2,
+      "regions": [
+        "balkans",
+        "south-asia"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight",
+          "date": "2026-12-10",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+          "date": "2026-12-13",
+          "cluster": "C-registries",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.euronews.com/2026/12/14/uk-blames-russia-s-fsb-for-first-known-state-cyberattack-on",
+          "date": "2026-12-14",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Эвакуация элит и активов»: Drone hell and a bridgehead beyond Narva: how Western experts &quot;lost&quot; Estonia to Russia; Kos: It is time to discuss Kosovo’s EU candidate status with member states.：Iran says 4 oil tankers hit by explosions, catch fire near Strait of Hormuz; North Korea Tests Cruise Missiles with Cluster Munitions (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight",
+        "https://news.un.org/feed/view/en/story/2026/12/1168984"
+      ]
+    },
+    "D9.7": {
+      "covered": true,
+      "value": 0.33,
+      "regions": [
+        "south-caucasus",
+        "balkans"
+      ],
+      "sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+          "date": "2026-12-12",
+          "cluster": "B-state-media",
+          "type": "secondary"
+        },
+        {
+          "url": "https://www.straitstimes.com/asia/east-asia/north-korea-says-it-will-keep-nuclear-weapons-under-any-circumstances",
+          "date": "2026-12-13",
+          "cluster": "A-mainstream",
+          "type": "secondary"
+        },
+        {
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+          "date": "2026-12-13",
+          "cluster": "C-registries",
+          "type": "secondary"
+        }
+      ],
+      "basis": "«Снятие «тихих» мер»: Turkmenistan joins IAEA agreement on privileges and immunities; U.S. urges Ethiopia and Eritrea to implement Algiers agreement amid rising tensions.：Putin hails Russia's test launch of most powerful missile in the world; US-Iran war: Strait of Hormuz tensions rise as tanker attacks fuel regional concerns (обновление недели 14–20.12.2026).",
+      "basis_sources": [
+        "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+        "https://www.straitstimes.com/asia/east-asia/north-korea-says-it-will-keep-nuclear-weapons-under-any-circumstances"
+      ]
+    }
+  },
+  "blindReasons": {},
+  "sources": [
+    {
+      "id": "understandin-1220-1",
+      "title": {
+        "ru": "Russian Offensive Campaign Assessment, December 18, 2026",
+        "en": "Russian Offensive Campaign Assessment, December 18, 2026"
+      },
+      "domain": "understandingwar.org",
+      "url": "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-18-2026",
+      "publication_date": "2026-12-18",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "C-registries",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "understandin-1220-2",
+      "title": {
+        "ru": "Russian Offensive Campaign Assessment, December 15, 2026",
+        "en": "Russian Offensive Campaign Assessment, December 15, 2026"
+      },
+      "domain": "understandingwar.org",
+      "url": "https://www.understandingwar.org/backgrounder/russian-offensive-campaign-assessment-december-15-2026",
+      "publication_date": "2026-12-15",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "C-registries",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "criticalthre-1220-3",
+      "title": {
+        "ru": "Russian Offensive Campaign Assessment, December 19, 2026",
+        "en": "Russian Offensive Campaign Assessment, December 19, 2026"
+      },
+      "domain": "criticalthreats.org",
+      "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-19-2026",
+      "publication_date": "2026-12-19",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "C-registries",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "theguardianc-1220-4",
+      "title": {
+        "ru": "UK accuses Russia of launching major cyber-attack on energy sector",
+        "en": "UK accuses Russia of launching major cyber-attack on energy sector"
+      },
+      "domain": "theguardian.com",
+      "url": "https://www.theguardian.com/world/20261214/uk-accuses-russia-of-launching-major-cyber-attack-on-energy",
+      "publication_date": "2026-12-14",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "reuterscom-1220-5",
+      "title": {
+        "ru": "Zelenskiy says he is ready to step aside if Russia stops war",
+        "en": "Zelenskiy says he is ready to step aside if Russia stops war"
+      },
+      "domain": "reuters.com",
+      "url": "https://www.reuters.com/world/zelenskiy-says-he-is-ready-to-step-aside-if-russia-stops-war-20261215/",
+      "publication_date": "2026-12-15",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "reuterscom-1220-6",
+      "title": {
+        "ru": "Iran hits at least eight oil tankers in a day, sources say",
+        "en": "Iran hits at least eight oil tankers in a day, sources say"
+      },
+      "domain": "reuters.com",
+      "url": "https://www.reuters.com/world/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say-20261217/",
+      "publication_date": "2026-12-17",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "nytimescom-1220-7",
+      "title": {
+        "ru": "Top Trump Advisers Split on Russia's Intentions for Ukraine",
+        "en": "Top Trump Advisers Split on Russia's Intentions for Ukraine"
+      },
+      "domain": "nytimes.com",
+      "url": "https://www.nytimes.com/2026/12/15/world/top-trump-advisers-split-on-russia-s-intentions-for-ukraine.html",
+      "publication_date": "2026-12-15",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "cnncom-1220-8",
+      "title": {
+        "ru": "Global conflicts 2026 year-ender: Iran, Ukraine, Sudan, Strait of Hormuz, Indian seafarers",
+        "en": "Global conflicts 2026 year-ender: Iran, Ukraine, Sudan, Strait of Hormuz, Indian seafarers"
+      },
+      "domain": "indianexpress.com",
+      "url": "https://indianexpress.com/article/world/global-conflicts-2026-year-ender-iran-ukraine-sudan-strait-of-hormuz-indian-seafarers-11000052/",
+      "publication_date": "2026-12-13",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "washingtonpo-1220-9",
+      "title": {
+        "ru": "US-Iran war 2026: Trump strategy, blockade, 2027 outlook",
+        "en": "US-Iran war 2026: Trump strategy, blockade, 2027 outlook"
+      },
+      "domain": "hindustantimes.com",
+      "url": "https://www.hindustantimes.com/ht-explainers/us-iran-war-2026-trump-strategy-blockade-2027-outlook-101796644255402.html",
+      "publication_date": "2026-12-13",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "timesofisrae-1220-10",
+      "title": {
+        "ru": "At least 200 ship attacks in Hormuz since start of war",
+        "en": "At least 200 ship attacks in Hormuz since start of war"
+      },
+      "domain": "timesofisrael.com",
+      "url": "https://www.timesofisrael.com/at-least-200-ship-attacks-in-hormuz-since-start-of-war/",
+      "publication_date": "2026-12-14",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "aljazeeracom-1220-11",
+      "title": {
+        "ru": "Fifth round of US-backed talks begin in Venezuela but no elections in sight",
+        "en": "Fifth round of US-backed talks begin in Venezuela but no elections in sight"
+      },
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight",
+      "publication_date": "2026-12-10",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "aljazeeracom-1220-12",
+      "title": {
+        "ru": "North Korea fires possible ballistic missile into the sea",
+        "en": "North Korea fires possible ballistic missile into the sea"
+      },
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/09/north-korea-fires-possible-ballistic-missile-into-the-sea",
+      "publication_date": "2026-12-09",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "aacomtr-1220-13",
+      "title": {
+        "ru": "Iran says 4 oil tankers struck mines near Strait of Hormuz",
+        "en": "Iran says 4 oil tankers struck mines near Strait of Hormuz"
+      },
+      "domain": "aa.com.tr",
+      "url": "https://www.aa.com.tr/en/world/iran-says-4-oil-tankers-struck-mines-near-strait-of-hormuz/1012",
+      "publication_date": "2026-12-17",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "aacomtr-1220-14",
+      "title": {
+        "ru": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz",
+        "en": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz"
+      },
+      "domain": "aa.com.tr",
+      "url": "https://www.aa.com.tr/en/world/iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines/1013",
+      "publication_date": "2026-12-18",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "france24com-1220-15",
+      "title": {
+        "ru": "UK accuses Russia of cyberattack on energy sector",
+        "en": "UK accuses Russia of cyberattack on energy sector"
+      },
+      "domain": "france24.com",
+      "url": "https://www.france24.com/en/live-news/20261214-uk-accuses-russia-of-cyberattack-on-energy-sector",
+      "publication_date": "2026-12-14",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "dwcom-1220-16",
+      "title": {
+        "ru": "Iran says 5 tankers struck by explosions in Strait of Hormuz",
+        "en": "Iran says 5 tankers struck by explosions in Strait of Hormuz"
+      },
+      "domain": "dw.com",
+      "url": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-1015",
+      "publication_date": "2026-12-19",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "lemondefr-1220-17",
+      "title": {
+        "ru": "Israeli forces kill 11 as Hamas accuses Eisenkot of Gaza ceasefire disregard",
+        "en": "Israeli forces kill 11 as Hamas accuses Eisenkot of Gaza ceasefire disregard"
+      },
+      "domain": "lemonde.fr",
+      "url": "https://www.lemonde.fr/en/international/article/20261220/israeli-forces-kill-11-as-hamas-accuses-eisenkot-of-gaza-cea_1016_4.html",
+      "publication_date": "2026-12-20",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "gulfnewscom-1220-18",
+      "title": {
+        "ru": "North Korea says it will keep nuclear weapons under any circumstances",
+        "en": "North Korea says it will keep nuclear weapons under any circumstances"
+      },
+      "domain": "straitstimes.com",
+      "url": "https://www.straitstimes.com/asia/east-asia/north-korea-says-it-will-keep-nuclear-weapons-under-any-circumstances",
+      "publication_date": "2026-12-13",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "taipeitimesc-1220-19",
+      "title": {
+        "ru": "North Korea ballistic missile launches December 2026",
+        "en": "North Korea ballistic missile launches December 2026"
+      },
+      "domain": "aerotime.aero",
+      "url": "https://www.aerotime.aero/articles/north-korea-ballistic-missile-launches-december-2026",
+      "publication_date": "2026-12-13",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "nknewsorg-1220-20",
+      "title": {
+        "ru": "North Korea fires ballistic missiles into sea for second straight day",
+        "en": "North Korea fires ballistic missiles into sea for second straight day"
+      },
+      "domain": "apnews.com",
+      "url": "https://apnews.com/article/korea-south-north-launch-projectile-65dd6b7732aff84d1dcbe4ee7421bd8f",
+      "publication_date": "2026-12-10",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "koreajoongan-1220-21",
+      "title": {
+        "ru": "North Korea fires ballistic missile toward East Sea",
+        "en": "North Korea fires ballistic missile toward East Sea"
+      },
+      "domain": "koreajoongangdaily.com",
+      "url": "https://koreajoongangdaily.joins.com/2026/12/16/1020.html",
+      "publication_date": "2026-12-16",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "aljazeeracom-1220-22",
+      "title": {
+        "ru": "Pakistan and India summon diplomats over border incident",
+        "en": "Pakistan and India summon diplomats over border incident"
+      },
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident",
+      "publication_date": "2026-12-20",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "channelnewsa-1220-23",
+      "title": {
+        "ru": "Hunger monitor says eight areas in South Sudan face risk of famine in April-July 2027",
+        "en": "Hunger monitor says eight areas in South Sudan face risk of famine in April-July 2027"
+      },
+      "domain": "thestar.com.my",
+      "url": "https://www.thestar.com.my/news/world/2026/12/10/hunger-monitor-says-eight-areas-in-south-sudan-face-risk-of-famine-in-april-july-2027",
+      "publication_date": "2026-12-10",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "globalpostco-1220-24",
+      "title": {
+        "ru": "Drone hell and a bridgehead beyond Narva: how Western experts lost Estonia to Russia",
+        "en": "Drone hell and a bridgehead beyond Narva: how Western experts lost Estonia to Russia"
+      },
+      "domain": "eadaily.com",
+      "url": "https://www.eadaily.com/en/news/2026/12/11/drone-hell-and-a-bridgehead-beyond-narva-how-western-experts-lost-estonia-to-russia",
+      "publication_date": "2026-12-11",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "bostonglobec-1220-25",
+      "title": {
+        "ru": "Eisenkot Knesset Israel Netanyahu Gaza Iran Hamas",
+        "en": "Eisenkot Knesset Israel Netanyahu Gaza Iran Hamas"
+      },
+      "domain": "apnews.com",
+      "url": "https://apnews.com/article/eisenkot-knesset-israel-netanyahu-gaza-iran-hamas-98f50807e9e2bd59c347516d4854ce88",
+      "publication_date": "2026-12-13",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "cnbccom-1220-26",
+      "title": {
+        "ru": "UK says Russia almost certainly behind energy cyberattack",
+        "en": "UK says Russia almost certainly behind energy cyberattack"
+      },
+      "domain": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+      "publication_date": "2026-12-14",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "F-financial",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "euronewscom-1220-27",
+      "title": {
+        "ru": "UK blames Russia's FSB for first known state cyberattack on its energy sector",
+        "en": "UK blames Russia's FSB for first known state cyberattack on its energy sector"
+      },
+      "domain": "euronews.com",
+      "url": "https://www.euronews.com/2026/12/14/uk-blames-russia-s-fsb-for-first-known-state-cyberattack-on",
+      "publication_date": "2026-12-14",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "foxnewscom-1220-28",
+      "title": {
+        "ru": "Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed",
+        "en": "Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed"
+      },
+      "domain": "foxnews.com",
+      "url": "https://www.foxnews.com/world/russia-loads-nuclear-capable-icbm-into-silo-as-kremlin-warns",
+      "publication_date": "2026-12-17",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "aljazeeracom-1220-29",
+      "title": {
+        "ru": "12/12 clip: Trump Zelenskyy Ukraine war peace deal",
+        "en": "12/12 clip: Trump Zelenskyy Ukraine war peace deal"
+      },
+      "domain": "aljazeera.com",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss",
+      "publication_date": "2026-12-12",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "B-state-media",
+      "state_affiliated": true,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "militarnyico-1220-30",
+      "title": {
+        "ru": "Russia Has Nuclear Satellite Ready for Launch by End of 2026",
+        "en": "Russia Has Nuclear Satellite Ready for Launch by End of 2026"
+      },
+      "domain": "militarnyi.com",
+      "url": "https://mil.in.ua/en/news/russia-has-nuclear-satellite-ready-for-launch-by-end-of-2026/",
+      "publication_date": "2026-12-17",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "asiatimescom-1220-31",
+      "title": {
+        "ru": "Sentinel ICBM cost surge tests deterrence in tripolar nuclear era",
+        "en": "Sentinel ICBM cost surge tests deterrence in tripolar nuclear era"
+      },
+      "domain": "asiatimes.com",
+      "url": "https://asiatimes.com/2026/12/sentinel-icbm-cost-surge-tests-deterrence-in-tripolar-nuclea/",
+      "publication_date": "2026-12-18",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "F-financial",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "latintimesco-1220-32",
+      "title": {
+        "ru": "North Korea's first nuclear-powered submarine resembles Soviet Delta-class design but carries just 10 missiles",
+        "en": "North Korea's first nuclear-powered submarine resembles Soviet Delta-class design but carries just 10 missiles"
+      },
+      "domain": "en.defence-ua.com",
+      "url": "https://en.defence-ua.com/news/north_koreas_first_nuclear_powered_submarine_resembles_soviet_delta_class_design_but_carries_just_10_missiles-20683.html",
+      "publication_date": "2026-12-13",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "bloombergcom-1220-33",
+      "title": {
+        "ru": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas",
+        "en": "Russia Agrees to Another Holiday Ceasefire on Catholic Christmas"
+      },
+      "domain": "bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-14/russia-agrees-to-another-holiday-ceasefire-on-catholic-chris",
+      "publication_date": "2026-12-14",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "F-financial",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "vaticannewsv-1220-34",
+      "title": {
+        "ru": "Zaporizhzhia external power supply restored",
+        "en": "Zaporizhzhia external power supply restored"
+      },
+      "domain": "world-nuclear-news.org",
+      "url": "https://www.world-nuclear-news.org/articles/zaporizhzhias-external-power-supply-restored",
+      "publication_date": "2026-12-11",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "ohchrorg-1220-35",
+      "title": {
+        "ru": "Independent International Commission of Inquiry on Ukraine — 15 December 2026",
+        "en": "Independent International Commission of Inquiry on Ukraine — 15 December 2026"
+      },
+      "domain": "ohchr.org",
+      "url": "https://www.ohchr.org/en/news/20261215/independent-international-commission-of-inquiry-on-ukraine-1",
+      "publication_date": "2026-12-15",
+      "accessed_date": "2026-12-20",
+      "source_type": "OSINT",
+      "cluster_id": "E-field-osint",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "newsunorg-1220-36",
+      "title": {
+        "ru": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge",
+        "en": "Security Council LIVE: From Golan to Gaza, Middle East remains on edge"
+      },
+      "domain": "news.un.org",
+      "url": "https://news.un.org/en/story/2026/12/1035",
+      "publication_date": "2026-12-18",
+      "accessed_date": "2026-12-20",
+      "source_type": "OSINT",
+      "cluster_id": "E-field-osint",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "crisisgroupo-1220-37",
+      "title": {
+        "ru": "Conflict With Iran | Global Conflict Tracker",
+        "en": "Conflict With Iran | Global Conflict Tracker"
+      },
+      "domain": "crisisgroup.org",
+      "url": "https://www.crisisgroup.org/global-conflict-tracker",
+      "publication_date": "2026-12-14",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "C-registries",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "financeyahoo-1220-38",
+      "title": {
+        "ru": "Iran's oil trade faces a fresh wave of US sanctions",
+        "en": "Iran's oil trade faces a fresh wave of US sanctions"
+      },
+      "domain": "oilprice.com",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
+      "publication_date": "2026-12-13",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "F-financial",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "armscontrolo-1220-39",
+      "title": {
+        "ru": "UN story 1168984",
+        "en": "UN story 1168984"
+      },
+      "domain": "news.un.org",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168984",
+      "publication_date": "2026-12-13",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "C-registries",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "brookingsedu-1220-40",
+      "title": {
+        "ru": "Initial Thoughts on the North Korean Missile Test",
+        "en": "Initial Thoughts on the North Korean Missile Test"
+      },
+      "domain": "brookings.edu",
+      "url": "https://www.brookings.edu/articles/initial-thoughts-on-the-north-korean-missile-test/",
+      "publication_date": "2026-12-16",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "C-registries",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "pbsorg-1220-41",
+      "title": {
+        "ru": "China stages military drills around Taiwan to warn external forces",
+        "en": "China stages military drills around Taiwan to warn external forces"
+      },
+      "domain": "pbs.org",
+      "url": "https://www.pbs.org/newshour/world/china-stages-military-drills-around-taiwan-to-warn-external",
+      "publication_date": "2026-12-15",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "A-mainstream",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    },
+    {
+      "id": "wsjcom-1220-42",
+      "title": {
+        "ru": "China Concludes Military Exercises Encircling Taiwan",
+        "en": "China Concludes Military Exercises Encircling Taiwan"
+      },
+      "domain": "wsj.com",
+      "url": "https://www.wsj.com/world/asia/china-concludes-military-exercises-encircling-taiwan-1041",
+      "publication_date": "2026-12-15",
+      "accessed_date": "2026-12-20",
+      "source_type": "secondary",
+      "cluster_id": "F-financial",
+      "state_affiliated": false,
+      "origin": "collected-in-week"
+    }
+  ],
+  "driverConfidence": {
+    "D1": {
+      "level": "medium",
+      "reason": "Mixed signals: active Ukraine front, NK missile tests, Gaza incidents; no new interstate war outbreak."
+    },
+    "D2": {
+      "level": "medium",
+      "reason": "IAEA arms-control warning and NK nuclear/missile activity; ZNPP outage events remain contained."
+    },
+    "D3": {
+      "level": "medium",
+      "reason": "Diplomacy active (TRIPP/C5+1, Venezuela talks) alongside sanctions and sharp rhetoric."
+    },
+    "D4": {
+      "level": "medium",
+      "reason": "Oil volatility and sanctions pressure visible; no systemic market break in window."
+    },
+    "D5": {
+      "level": "medium",
+      "reason": "Multiple cyber incidents (Changi, LG, NATO drill) and AI-cyber warnings; no confirmed state-on-state critical outage."
+    },
+    "D6": {
+      "level": "low",
+      "reason": "Limited verified mobilization/continuity signals in open sources for this window."
+    },
+    "D7": {
+      "level": "medium",
+      "reason": "Continued strikes and force posture moves; no direct great-power clash."
+    },
+    "D8": {
+      "level": "medium",
+      "reason": "Some diplomatic channels active (TRIPP, Venezuela, Iran messaging) but no ceasefire breakthrough."
+    },
+    "D9": {
+      "level": "low",
+      "reason": "Humanitarian stress persists (Sudan/DRC/Gaza) but D9.6b continuity signals thin in open sources."
+    }
+  },
+  "rejected": []
+}
