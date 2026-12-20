@@ -1,0 +1,106 @@
+{
+  "schema": "cassandra-index-countries",
+  "schema_version": 2,
+  "site": "https://cassindex.ru",
+  "license": {
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "attribution": "Cassandra Index — https://cassindex.ru, лицензия CC BY 4.0",
+    "note": "Атрибуция обязательна: при переиспользовании укажите «Cassandra Index, версия, дата недели, https://cassindex.ru» и лицензию CC BY 4.0.",
+    "placeholder": false
+  },
+  "week": "2026-12-20",
+  "methodology": "4.0",
+  "countries": {
+    "total": 152,
+    "published": 12,
+    "rows": {
+      "CN": {
+        "index": 54.5,
+        "delta": -1.4,
+        "background": false,
+        "region": "east-asia",
+        "signals": 5
+      },
+      "IL": {
+        "index": 54.5,
+        "delta": -2.3,
+        "background": false,
+        "region": "middle-east",
+        "signals": 5
+      },
+      "IN": {
+        "index": 53.4,
+        "delta": -2.1,
+        "background": false,
+        "region": "south-asia",
+        "signals": 1
+      },
+      "IR": {
+        "index": 54.5,
+        "delta": -1.6,
+        "background": false,
+        "region": "middle-east",
+        "signals": 5
+      },
+      "KP": {
+        "index": 53.4,
+        "delta": -2.2,
+        "background": false,
+        "region": "east-asia",
+        "signals": 1
+      },
+      "KR": {
+        "index": 53.4,
+        "delta": -3.7,
+        "background": false,
+        "region": "east-asia",
+        "signals": 1
+      },
+      "PK": {
+        "index": 53.4,
+        "delta": -1.6,
+        "background": false,
+        "region": "south-asia",
+        "signals": 1
+      },
+      "RU": {
+        "index": 54.5,
+        "delta": -2.9,
+        "background": false,
+        "region": "russia-belarus",
+        "signals": 5
+      },
+      "SA": {
+        "index": 53.4,
+        "delta": -2.1,
+        "background": false,
+        "region": "middle-east",
+        "signals": 1
+      },
+      "TR": {
+        "index": 53.4,
+        "delta": -2.7,
+        "background": false,
+        "region": "middle-east",
+        "signals": 1
+      },
+      "UA": {
+        "index": 54.5,
+        "delta": -2.5,
+        "background": false,
+        "region": "ukraine-moldova",
+        "signals": 5
+      },
+      "US": {
+        "index": 54.5,
+        "delta": -1.2,
+        "background": false,
+        "region": "north-america",
+        "signals": 5
+      }
+    }
+  },
+  "sensitivity": 0,
+  "note": "Страновой слой наследует sensitivity недели: чувствительность страновых индексов к исключению доменов/кластеров источников раскрывается числом недели, отдельной метрики по странам не считается."
+}

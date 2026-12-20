@@ -11,9 +11,9 @@ window.STATE =
   "memoryFile": "AGENTS.md",
   "memoryOwner": "autopilot",
   "skillDir": "C:/Users/1/.agents/skills/autopilot",
-  "baseCommit": null,
+  "baseCommit": "b4b03c0",
   "startedAt": "2026-12-20T09:05:48+03:00",
-  "updatedAt": "2026-12-20T09:36:48+03:00",
+  "updatedAt": "2026-12-20T09:38:07+03:00",
   "finishedAt": null,
   "stages": [
     {
@@ -85,9 +85,10 @@ window.STATE =
       ],
       "review": "да — фундамент",
       "model": "сильная",
-      "status": "pending",
+      "status": "in-progress",
       "retries": 0,
-      "repairs": 0
+      "repairs": 0,
+      "startedAt": "2026-12-20T09:38:07+03:00"
     },
     {
       "id": "02",
@@ -168,9 +169,11 @@ window.STATE =
     "2026-12-20T09:34:17+03:00",
     "2026-12-20T09:35:58+03:00",
     "2026-12-20T09:35:59+03:00",
-    "2026-12-20T09:36:48+03:00"
+    "2026-12-20T09:36:48+03:00",
+    "2026-12-20T09:37:20+03:00",
+    "2026-12-20T09:38:07+03:00"
   ],
-  "rev": 13,
+  "rev": 15,
   "waiting": null,
   "waits": [],
   "log": [
@@ -248,6 +251,14 @@ window.STATE =
       "g": "G3",
       "ok": true,
       "problems": 0
+    },
+    {
+      "t": "2026-12-20T09:38:07+03:00",
+      "k": "ticket",
+      "ids": [
+        "01"
+      ],
+      "act": "start"
     }
   ],
   "reqList": [
