@@ -28,9 +28,9 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   "uncovered": []
 };
   s.recalc = {
-  "at": "2026-12-20T14:20:01.481Z",
+  "at": "2026-12-20T15:16:45.977Z",
   "reason": "Еженедельный пересчёт",
-  "previous": 57,
+  "previous": 65,
   "methodologyBefore": "4.0",
   "methodologyAfter": "4.0",
   "approvedBy": "Editor-in-Chief"
@@ -2367,11 +2367,6 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
 };
   s.trend = [
   {
-    "date": "2026-09-27",
-    "value": 47,
-    "methodology": "4.0"
-  },
-  {
     "date": "2026-10-04",
     "value": 46,
     "methodology": "4.0"
@@ -2424,6 +2419,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   {
     "date": "2026-12-13",
     "value": 56,
+    "methodology": "4.0"
+  },
+  {
+    "date": "2026-12-20",
+    "value": 65,
     "methodology": "4.0"
   }
 ];

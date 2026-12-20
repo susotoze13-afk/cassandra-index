@@ -3,11 +3,6 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   var s = window.CI_DATA.snapshots["2026-12-20"] = window.CI_DATA.snapshots["2026-12-20"] || {};
   s.trend = [
   {
-    "date": "2026-09-27",
-    "value": 47,
-    "methodology": "4.0"
-  },
-  {
     "date": "2026-10-04",
     "value": 46,
     "methodology": "4.0"
@@ -60,6 +55,11 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   {
     "date": "2026-12-13",
     "value": 56,
+    "methodology": "4.0"
+  },
+  {
+    "date": "2026-12-20",
+    "value": 65,
     "methodology": "4.0"
   }
 ];

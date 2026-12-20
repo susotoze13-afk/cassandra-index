@@ -719,6 +719,24 @@ export function runWeek(week, state) {
     return typeof v === 'number' ? { date: p.date, value: v, ...m } : { date: p.date, value: p.value };
   });
 
+  // Если текущая неделя отсутствует в prevTrend (например, сид-заглушка
+  // скопировала предыдущее окно без сдвига), добавить её в конец и сдвинуть
+  // окно до 12 точек. Без этого новая неделя не появится на графике тренда.
+  if (
+    prevTrend &&
+    Array.isArray(prevTrend.trend) &&
+    prevTrend.trend.length &&
+    !trend.some((p) => p.date === week)
+  ) {
+    const m = PARAMS.methodology ? { methodology: PARAMS.methodology } : {};
+    if (classification.dataState === 'insufficient') {
+      trend.push({ date: week, value: null, ...m });
+    } else {
+      trend.push({ date: week, value: g.index, ...m });
+    }
+    while (trend.length > 12) trend.shift();
+  }
+
   return {
     week,
     errors: [],

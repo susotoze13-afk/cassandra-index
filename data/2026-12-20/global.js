@@ -28,9 +28,9 @@ window.CI_DATA = window.CI_DATA || { snapshots: {}, latest: null };
   "uncovered": []
 };
   s.recalc = {
-  "at": "2026-12-20T14:20:01.481Z",
+  "at": "2026-12-20T15:16:45.977Z",
   "reason": "Еженедельный пересчёт",
-  "previous": 57,
+  "previous": 65,
   "methodologyBefore": "4.0",
   "methodologyAfter": "4.0",
   "approvedBy": "Editor-in-Chief"
