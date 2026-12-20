@@ -2,7 +2,7 @@ window.STATE =
 {
   "version": 2,
   "slug": "hero-media",
-  "dir": "2026-12-20-hero-media--wip",
+  "dir": "2026-12-20-hero-media",
   "title": "Видео и макет hero на сайте Cassandra Index",
   "mode": "full",
   "depth": "normal",
@@ -13,8 +13,8 @@ window.STATE =
   "skillDir": "C:/Users/1/.agents/skills/autopilot",
   "baseCommit": "251d9ad",
   "startedAt": "2026-12-20T20:20:49+03:00",
-  "updatedAt": "2026-12-20T21:55:14+03:00",
-  "finishedAt": null,
+  "updatedAt": "2026-12-20T21:57:47+03:00",
+  "finishedAt": "2026-12-20T21:57:47+03:00",
   "stages": [
     {
       "id": "preflight",
@@ -61,8 +61,9 @@ window.STATE =
     },
     {
       "id": "final",
-      "status": "active",
-      "startedAt": "2026-12-20T21:51:59+03:00"
+      "status": "done",
+      "startedAt": "2026-12-20T21:51:59+03:00",
+      "finishedAt": "2026-12-20T21:57:47+03:00"
     }
   ],
   "requirements": {
@@ -200,9 +201,11 @@ window.STATE =
     "2026-12-20T21:53:22+03:00",
     "2026-12-20T21:53:48+03:00",
     "2026-12-20T21:54:28+03:00",
-    "2026-12-20T21:55:14+03:00"
+    "2026-12-20T21:55:14+03:00",
+    "2026-12-20T21:57:43+03:00",
+    "2026-12-20T21:57:47+03:00"
   ],
-  "rev": 27,
+  "rev": 29,
   "waiting": null,
   "waits": [],
   "log": [
@@ -372,6 +375,17 @@ window.STATE =
         "passed": 1016,
         "failed": 0
       }
+    },
+    {
+      "t": "2026-12-20T21:57:43+03:00",
+      "k": "tests",
+      "passed": 1016,
+      "failed": 0
+    },
+    {
+      "t": "2026-12-20T21:57:47+03:00",
+      "k": "finish",
+      "result": "В hero главной добавлен медиа-блок с видео и постером (autoplay, reduced-motion fallback), деплой-whitelist и тесты 1016/0 — готово к выкату"
     }
   ],
   "reqList": [
@@ -452,7 +466,7 @@ window.STATE =
       "matched": 5
     }
   },
-  "result": null,
+  "result": "В hero главной добавлен медиа-блок с видео и постером (autoplay, reduced-motion fallback), деплой-whitelist и тесты 1016/0 — готово к выкату",
   "peRouting": {
     "items": [
       "Stack: `pure-static` (чистый HTML/CSS/JS, ноль зависимостей; Node только для тестов и сборки бандлов)",

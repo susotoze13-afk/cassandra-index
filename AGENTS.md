@@ -64,7 +64,7 @@ prevGlobal; публичный файл `data/public/countries/<неделя>.js
 | Пересборка справочника geo | `node data/geo/generate.js [--zip <p> \| --cities-json <p>] [--country-info <p>] [--ru-labels <p>] [--out <dir>]` — пишет `data/geo/cities.js` + `countries.js`; `--zip` берёт дамп GeoNames (сеть только здесь), `--cities-json` — экспорт-зеркало opendatasoft, когда download.geonames.org недоступен; без них берёт дамп из системного temp |
 | Еженедельный автозапуск | GitHub Actions `.github/workflows/weekly-calc.yml`: cron вс 08:00 МСК + `workflow_dispatch [week]`; при готовых входе и сидах сам добивает `RECALC_WEEKS`/`latest.js`, считает, пересобирает публичный слой и дайджест (`public-export.js --write`, `digest-export.js --write`), тестирует, собирает, коммитит в master и запускает `deploy.yml`; иначе тихий skip |
 | Автозапуск дайджеста | `.github/workflows/weekly-digest.yml`: cron пн 06:00 UTC + `workflow_dispatch [week]`; job `prepare` пишет выпуск/архив и шлёт `--preview` в чат редактора, job `publish` висит на environment `digest-approval` (required reviewer) и только после одобрения делает `--reserve`, коммит `sent.json`, затем `--send`; без секретов — тихий skip |
-| Сайт | открыть `index.html` (работает с `file://`, подключены бандлы) или любой статический сервер |
+| Сайт | открыть `index.html` в браузере (работает с `file://`, подключены бандлы; медиа hero — `velsvisual-output/` рядом с `index.html`) или любой статический сервер; зависимости не нужны (Node ≥ 18, npm-пакеты не ставятся) |
 
 `node calc/calc.js --write` требует сети: перед записью собранный снапшот гоняется
 через linkcheck (ворота R03) — хотя бы один битый URL → запись отклонена, диск не тронут.
@@ -102,10 +102,13 @@ prevGlobal; публичный файл `data/public/countries/<неделя>.js
 ## Публикация
 
 - Выкат — GitHub Actions `.github/workflows/deploy.yml` на push в `master`; публикуется
-  только то, что перечислено в `cp`-строке шага «Stage site files» (сейчас: `index.html`,
+  только то, что перечислено в `cp`-строках шага «Stage site files» (сейчас: `index.html`,
   `privacy.html`, `how-to-read.html`, `changelog.html`, `digest.html`, `articles.html`
   (алиас → `blog/`), `compare*.html`, `icon.svg`, `robots.txt`, `sitemap.xml`, `llms.txt`,
-  `css/`, `js/`, `data/`, `blog/`) — остальное наружу не уходит.
+  `css/`, `js/`, `data/`, `blog/`, `velsvisual-output/`) — остальное наружу не уходит.
+  `velsvisual-output/` копируется отдельной строкой `cp -r velsvisual-output _site/` после
+  `cp -r blog _site/`; строку `cp -r css js data _site/` не менять — её пинят регексы
+  `tests/site-pages.test.js`.
 - Пуш в master = автоматический выкат; коммитить только готовое к публикации, коммит и пуш — только за оркестратором (агенты-исполнители НЕ коммитят — был инцидент).
 - Автопуш по расписанию — `.github/workflows/weekly-calc.yml` (cron вс 08:00 МСК + `workflow_dispatch`): ЕДИНСТВЕННОЕ исключение правила выше — коммитит от `github-actions[bot]` и пушит в master только при готовом входе и сидах, после зелёных `node --test`; деплой запускается явно (`gh workflow run deploy.yml`, т.к. push от `GITHUB_TOKEN` не триггерит другие workflow). Подготовка входа и сидов остаётся ручной (§10.1); ворот на «не публиковать» нет — если вход/сиды не готовы, неделя тихо пропускается.
 - Еженедельный дайджест — `.github/workflows/weekly-digest.yml` (cron пн 06:00 UTC): job `prepare` собирает выпуск, коммитит архив и шлёт превью в `TELEGRAM_EDITOR_CHAT_ID`; job `publish` объявлен с `environment: digest-approval` и ждёт одобрения required reviewer, только после этого резервирует каналы и отправляет. Резерв до запроса и повторная отправка не меняются. Настройка environment — в репозитории (Settings → Environments), не в файле; reviewer — `susotoze13-afk`, `prevent_self_review` выключен (редактор может одобрить и свой dispatch).
@@ -124,8 +127,11 @@ prevGlobal; публичный файл `data/public/countries/<неделя>.js
 ## Структура
 
 ```
-index.html                главная страница; RU-разметка hero в HTML; блок
-                          «История и источники» скрыт (секция #sources и ссылка
+index.html                главная страница; RU-разметка hero в HTML; медиа-блок
+                          figure.hero-media в #overview (после .hero-numbers, до
+                          .hero-actions: video[data-role="hero-video"] +
+                          img.hero-media__poster + figcaption[data-i18n="hero.media.caption"]);
+                          блок «История и источники» скрыт (секция #sources и ссылка
                           навигации удалены — пинит tests/page-structure.test.js)
 privacy.html              политика приватности
 how-to-read.html          «как читать индекс» (статика, без JS; tests/seo-pages.test.js)
@@ -139,14 +145,21 @@ robots.txt                статика SEO; в deploy-whitelist
 sitemap.xml               ГЕНЕРИРУЕТСЯ blog-build.js --write (корень + blog/ + выпуски)
 llms.txt                  ГЕНЕРИРУЕТСЯ blog-build.js --write (GEO-индекс для LLM-поиска)
 icon.svg                  favicon
-css/styles.css            все токены палитры и стили
+velsvisual-output/        медиа hero: variant-A-final-motion.mp4 (1080p, 5 с, без звука) и
+                          variant-A-final.png (постер 2560×1440); побайтовые исходники,
+                          имена не менять; в _site/ — строкой cp -r velsvisual-output _site/
+css/styles.css            все токены палитры и стили; блок /* ---------- Hero media ---------- */
+                          (.hero-media, .hero-media__video/__poster/__caption, 16/9,
+                          prefers-reduced-motion: видео скрыто, постер показан)
 js/                       сайт: app (оркестрация), data (контракт снапшотов), i18n, risk,
                           region (две таксономии v1/v2 + поиск), render, sections/* (10
                           зарегистрированных секций, на странице видимых 9 — history скрыта;
                           precursor — слой Д9, ADR 0047; trust — витрина доверия, ADR 0033),
                           geo (ленивый справочник городов/стран), share, demo, ui, criteria,
                           analytics (Cloudflare Web Analytics, beacon после согласия),
-                          sections/feedback (форма обратной связи)
+                          sections/feedback (форма обратной связи), sections/hero-media
+                          (политика видео hero — не секция, импортируется sections/hero.js;
+                          heroMediaAllowed/initHeroMedia)
 js/geo.js                 ленивая загрузка data/geo/* (ADR 0029): loadGeo(inject?) →
                           {cities,countries} (инжект <script>, кэш в памяти), resolveRegion
                           (ISO2/имя → region_v2/region_v1), resetGeoCache; поиск — единый
@@ -457,7 +470,7 @@ docs/articles/            черновики статей для внешних 
 docs/preproduction-decisions.md  сверху только нерешённые вопросы (P2 O1–O9),
                           всё решённое — в архиве «Решено» (v1.2); O7–O9 — отложенные
                           тикеты ADR 0033 (инфошум/действия → 3.1, RSS, форвард-пилот Jev)
-tests/*.test.js           89 файлов, node --test (983 passed)
+tests/*.test.js           92 файла, node --test (1016 passed)
 build.js                  CommonJS-сборщик ESM js/** → classic scripts js/bundle*.js
 design/cassandra-index.pen макет pen.dev (текстовый JSON), читается tests/pen.test.js
 ```
@@ -697,6 +710,16 @@ design/cassandra-index.pen макет pen.dev (текстовый JSON), чит�
   город, чип/геолокация — админцентр региона: чистый шов `displayedPlace(reg, chosen,
   lang)`; строка сессионная (в localStorage персистится только регион), `region.note`
   виден после выбора места, a11y-анонс `a11y.region.changed` берёт отрисованное место.
+  В конце `render` вызывает `initHeroMedia(root)` из `js/sections/hero-media.js` (повторные
+  вызовы безопасны).
+- `js/sections/hero-media.js` — политика медиа-блока hero: `heroMediaAllowed(reducedMotion)`
+  → boolean (false только при `reducedMotion === true`), `initHeroMedia(root)` → void
+  (идемпотентна по `root.dataset.heroMediaBound`, ищет `[data-role="hero-video"]`, слушает
+  `matchMedia('(prefers-reduced-motion: reduce)')`, при разрешении `video.play().catch(() => {})`,
+  иначе `video.pause()`; guard на отсутствие document/window, без innerHTML). Ключ i18n
+  `hero.media.caption` = «Макет оформления · числа иллюстративные». Стили — блок
+  `/* ---------- Hero media ---------- */` в `css/styles.css`; у `.hero-media__poster` и
+  `.hero-media__video` обязателен `height: auto`. Тесты: `tests/hero-media.test.js`.
 - `js/criteria.js` — статический `CRITERIA_LIST` (46 критериев: id, драйвер, RU/EN название
   и описание; порядок = Object.keys(engine.CRITERIA), паритет пинит tests/methodology-criteria.test.js).
 - `js/sections/history.js` — модуль скрытой секции «История и источники»: регистрация 'history'
@@ -874,8 +897,8 @@ URL в тексте выпуска), `DIGEST_CHART_URL` (ссылка на ка�
 
 ## Тесты
 
-`node --test` без аргументов (89 файлов, 983 passed / 0 fail — подтверждено прогоном
-2026-12-06). Один файл: `node --test tests/<имя>.test.js`. Покрыты только чистые модули
+`node --test` без аргументов (92 файла, 1016 passed / 0 fail — подтверждено прогоном
+2026-12-20). Один файл: `node --test tests/<имя>.test.js` (`tests/hero-media.test.js` — 14/0). Покрыты только чистые модули
 без DOM, тест-фреймворков нет. Таксономия регионов: `tests/region.test.js` (две версии,
 `regionForTaxonomy`, поиск) и `tests/geo.test.js` (генератор/форма `data/geo/*`,
 `loadGeo`/`resolveRegion` над инъекцией — без сети). Расчётное ядро: `tests/calc-engine.test.js` (включая
@@ -955,12 +978,22 @@ what_would_change, минимальный JSON-Schema-валидатор на в
 поле `intersection`: `tests/intersection.test.js` (покрытие считается, скор — нет,
 `collectIntersections`, снапшот не меняется); паритет шкалы §9/§1.2/`js/risk.js`:
 `tests/risk-scale-methodology.test.js`.
+медиа-блок hero: `tests/hero-media.test.js` (14 проверок: наличие/размеры/сигнатуры файлов
+`velsvisual-output/*`, разметка `.hero-media` в `#overview` и порядок после `.hero-numbers`
+до `.hero-actions`, атрибуты видео/источника/постера/подписи, CSS-блок и `height: auto`
+у видео/постера, `prefers-reduced-motion`, `heroMediaAllowed`/`initHeroMedia`, ключ
+`hero.media.caption`, строка `cp -r velsvisual-output _site/` в deploy.yml, наличие модуля
+в `js/bundle.js`).
 
 ## Подводные камни
 
 - `deploy.yml` собирает `_site` явным `cp` — новая страница без строки в whitelist не
   публикуется (локально всё работает). Ловит `tests/site-pages.test.js`: каждый `*.html`
   корня обязан быть в cp-строке (исключение зашито — `cassandra-index-prototype.html`).
+- `velsvisual-output/` — отдельная строка `cp -r velsvisual-output _site/` в `deploy.yml`
+  (после `cp -r blog _site/`), в общую строку `cp -r css js data _site/` не дописывать
+  (её пинят регексы `tests/site-pages.test.js`); без этой строки медиа hero локально
+  открывается с `file://`, а на проде даёт 404.
 - `data/public/*`, `changelog.html`, `digest.html`, `data/public/digest/*` — производные:
   руками не правятся, пересобираются CLI (`public-export.js --write`,
   `digest-export.js --write`; `validation.json` + `validation.html` — `backtest.js --write`,
@@ -1097,7 +1130,24 @@ what_would_change, минимальный JSON-Schema-валидатор на в
   обязательны (сторож tests/public-contract.test.js).
 - Страницы грузят СОБРАННЫЕ `js/bundle.js`/`js/bundle-privacy.js`, а не ES-модули (CORS на file://).
   После правки `js/**` обязателен `node build.js` — иначе коммиченный бандл молча останется
-  старым. bundle руками не править; тесты идут против исходников.
+  старым. bundle руками не править; тесты идут против исходников. `node build.js` пересобирает
+  оба бандла и обновляет `?v=` в `index.html` и `privacy.html` (в этой сборке `bundle-privacy.js`
+  и `?v=` в `privacy.html` обновились из-за нового ключа в `js/i18n.js` — это ожидаемо).
+- Медиа hero (`index.html`, `#overview`): `figure.hero-media` — после `.hero-numbers` и до
+  `.hero-actions`; видео декоративное (`muted loop playsinline preload="none"`,
+  `aria-hidden="true" tabindex="-1"`, без `controls`), автозапуск только из JS:
+  `initHeroMedia(root)` зовётся из `js/sections/hero.js::render` (идемпотентна по
+  `root.dataset.heroMediaBound`); при `prefers-reduced-motion: reduce` `heroMediaAllowed`
+  даёт false → `video.pause()`, CSS прячет видео и показывает постер; смена режима
+  подхватывается слушателем `matchMedia('(prefers-reduced-motion: reduce)')`.
+- `.hero-media__poster` и `.hero-media__video` обязаны нести `height: auto` в `css/styles.css`:
+  иначе HTML-атрибут `height="1440"` у постера растягивает блок при reduced-motion (баг F1,
+  поймала слепая приёмка); тест пинит `height: auto` у обоих селекторов.
+- Среда проверки (Node 24): если клонировать репозиторий в папку, у которой выше по дереву
+  есть `package.json` с `"type": "commonjs"` (например, `C:\Users\1\oc-temp\opencode\...`),
+  `node --test` падает с `SyntaxError: Cannot use import statement outside a module` —
+  для прогона клонировать в путь без такого родителя (рабочий корень
+  `C:\Users\1\Projects\Cassandra Index` чист).
 - Прогон source-selection-hardening (2026-10-07, ADR 0019/0020): ворота независимости
   `validateSourceIndependence` в calc/calc.js (≥2 кластеров ИЛИ ≥1 primary|OSINT на
   покрытый критерий, `PARAMS.independenceGateFrom = '2026-10-11'`, forward-only —
