@@ -11,9 +11,9 @@ window.STATE =
   "memoryFile": "AGENTS.md",
   "memoryOwner": "autopilot",
   "skillDir": "C:/Users/1/.agents/skills/autopilot",
-  "baseCommit": null,
+  "baseCommit": "251d9ad",
   "startedAt": "2026-12-20T20:20:49+03:00",
-  "updatedAt": "2026-12-20T21:47:08+03:00",
+  "updatedAt": "2026-12-20T21:50:42+03:00",
   "finishedAt": null,
   "stages": [
     {
@@ -43,12 +43,14 @@ window.STATE =
     },
     {
       "id": "plan",
-      "status": "active",
-      "startedAt": "2026-12-20T21:46:48+03:00"
+      "status": "done",
+      "startedAt": "2026-12-20T21:46:48+03:00",
+      "finishedAt": "2026-12-20T21:47:34+03:00"
     },
     {
       "id": "build",
-      "status": "pending"
+      "status": "active",
+      "startedAt": "2026-12-20T21:47:34+03:00"
     },
     {
       "id": "review",
@@ -61,8 +63,8 @@ window.STATE =
   ],
   "requirements": {
     "total": 10,
-    "done": 0,
-    "inTicket": 10,
+    "done": 10,
+    "inTicket": 0,
     "inSpec": 0,
     "placeholder": 0,
     "deferred": 0,
@@ -99,12 +101,22 @@ window.STATE =
       ],
       "review": "нет",
       "model": "обычная",
-      "status": "pending",
+      "status": "done",
       "retries": 0,
-      "repairs": 0
+      "repairs": 0,
+      "startedAt": "2026-12-20T21:47:35+03:00",
+      "finishedAt": "2026-12-20T21:50:40+03:00",
+      "tests": {
+        "passed": 1015,
+        "failed": 0
+      },
+      "commit": "9d152a3"
     }
   ],
-  "tests": null,
+  "tests": {
+    "passed": 1015,
+    "failed": 0
+  },
   "debt": {
     "placeholders": [],
     "assumptions": [
@@ -117,7 +129,9 @@ window.STATE =
     ],
     "emptyEnv": []
   },
-  "additions": [],
+  "additions": [
+    "A01 — подпись figcaption hero.media.caption под медиа-блоком (ради R01)"
+  ],
   "coverage": {
     "found": 6,
     "fixed": 6,
@@ -137,9 +151,14 @@ window.STATE =
     "2026-12-20T21:46:46+03:00",
     "2026-12-20T21:46:48+03:00",
     "2026-12-20T21:47:06+03:00",
-    "2026-12-20T21:47:08+03:00"
+    "2026-12-20T21:47:08+03:00",
+    "2026-12-20T21:47:26+03:00",
+    "2026-12-20T21:47:34+03:00",
+    "2026-12-20T21:47:35+03:00",
+    "2026-12-20T21:50:40+03:00",
+    "2026-12-20T21:50:42+03:00"
   ],
-  "rev": 14,
+  "rev": 19,
   "waiting": null,
   "waits": [],
   "log": [
@@ -217,58 +236,90 @@ window.STATE =
       "g": "G3",
       "ok": true,
       "problems": 0
+    },
+    {
+      "t": "2026-12-20T21:47:34+03:00",
+      "k": "stage",
+      "id": "build",
+      "act": "start"
+    },
+    {
+      "t": "2026-12-20T21:47:35+03:00",
+      "k": "ticket",
+      "ids": [
+        "01"
+      ],
+      "act": "start"
+    },
+    {
+      "t": "2026-12-20T21:50:40+03:00",
+      "k": "ticket",
+      "ids": [
+        "01"
+      ],
+      "act": "done",
+      "tests": {
+        "passed": 1015,
+        "failed": 0
+      }
+    },
+    {
+      "t": "2026-12-20T21:50:42+03:00",
+      "k": "add",
+      "key": "additions",
+      "n": 1
     }
   ],
   "reqList": [
     {
       "id": "R01",
       "text": "«обнови сайт -Индекс кассандры»",
-      "status": "in-ticket"
+      "status": "done"
     },
     {
       "id": "R02",
       "text": "«добавь velsvisual-output\\variant-A-final-motion.mp4»",
-      "status": "in-ticket"
+      "status": "done"
     },
     {
       "id": "R03",
       "text": "«добавь … velsvisual-output\\variant-A-final.png»",
-      "status": "in-ticket"
+      "status": "done"
     },
     {
       "id": "R04i",
       "text": "(подразумевается) источник файлов — velsvisual-output\\",
-      "status": "in-ticket"
+      "status": "done"
     },
     {
       "id": "R05i",
       "text": "(подразумевается) «обнови сайт» = медиа реально на главной",
-      "status": "in-ticket"
+      "status": "done"
     },
     {
       "id": "R06i",
       "text": "(подразумевается) видео корректно играет в браузере",
-      "status": "in-ticket"
+      "status": "done"
     },
     {
       "id": "R07i",
       "text": "(подразумевается) доступность и prefers-reduced-motion",
-      "status": "in-ticket"
+      "status": "done"
     },
     {
       "id": "R08i",
       "text": "(подразумевается) сайт остаётся рабочим",
-      "status": "in-ticket"
+      "status": "done"
     },
     {
       "id": "R09i",
       "text": "(подразумевается) медиа попадает в деплой-сборку",
-      "status": "in-ticket"
+      "status": "done"
     },
     {
       "id": "R10i",
       "text": "«Загрузи навык autopilot…», «режим по умолчанию (full)», «Действуй по фазам…», «состояние держи в .autopilot/», «не спрашивай разрешения на каждом шаге»",
-      "status": "in-ticket"
+      "status": "done"
     }
   ],
   "gates": {
