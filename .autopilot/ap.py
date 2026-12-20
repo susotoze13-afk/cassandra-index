@@ -225,6 +225,40 @@ def manifest_rows(state):
     return None if rows is None else [(r["id"], r["status"]) for r in rows]
 
 
+def manifest_routing(state):
+    """Извлекает раздел ## Product-Engineering routing из manifest.md.
+    Возвращает словарь со строками раздела или None, если раздела нет."""
+    try:
+        text = open(os.path.join(run_dir(state), "manifest.md"), encoding="utf-8").read()
+    except OSError:
+        return None
+    lines = text.splitlines()
+    in_section = False
+    items = []
+    for line in lines:
+        if line.startswith("## "):
+            if in_section:
+                break
+            if line.strip() == "## Product-Engineering routing":
+                in_section = True
+                continue
+        if in_section:
+            stripped = line.strip()
+            if stripped.startswith("- "):
+                items.append(stripped[2:].strip())
+            elif stripped:
+                items.append(stripped)
+    if not items:
+        return None
+    out = {"items": items}
+    for it in items:
+        if ":" in it:
+            k, v = it.split(":", 1)
+            key = k.strip().lower().replace(" ", "_")
+            out[key] = v.strip().strip("`")
+    return out
+
+
 def recount(state):
     table = manifest_table(state)
     if table is None:
@@ -243,6 +277,11 @@ def recount(state):
         if st in STATUS_KEY:
             r[STATUS_KEY[st]] += 1
     state["requirements"] = r
+    routing = manifest_routing(state)
+    if routing:
+        state["peRouting"] = routing
+    else:
+        state.pop("peRouting", None)
 
 
 def manifest_update(state, changes):
